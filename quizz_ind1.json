@@ -1,0 +1,701 @@
+{
+  "title": "Quizz IND 1 - ServiceNow CSA Zurich 2026",
+  "description": "50 questions uniques extraites des captures du dossier quizz_ind1. Une capture du dossier etait un doublon de la question sur les core tables.",
+  "total_questions": 50,
+  "questions": [
+    {
+      "id": 1,
+      "question": "On a related list, which buttons are commonly used for managing the records on the list? Select 3 answers.",
+      "type": "multi",
+      "options": [
+        "Add",
+        "Manage",
+        "New",
+        "Publish",
+        "Edit"
+      ],
+      "correct_answers": ["Add", "New", "Edit"],
+      "explanation": "Related lists commonly use Add, New, and Edit buttons to manage records associated with the current record.",
+      "domain": "Lists and Related Lists"
+    },
+    {
+      "id": 2,
+      "question": "Which one of the following statements is true about Column Context Menus?",
+      "type": "single",
+      "options": [
+        "It displays actions such as creating quick reports, configuring the list, and exporting data",
+        "It displays actions such as view form, view related task, and add relationship",
+        "It displays actions related to viewing and filtering the entire list",
+        "It displays actions related to filtering options, assigning tags, and search"
+      ],
+      "correct_answers": ["It displays actions such as creating quick reports, configuring the list, and exporting data"],
+      "explanation": "Column context menus provide actions for the selected list column, including quick reports, list configuration, and data export.",
+      "domain": "Lists and Menus"
+    },
+    {
+      "id": 3,
+      "question": "When looking at a long list of records, you want to quickly filter to show only those which have Category of Hardware. How might you do that?",
+      "type": "single",
+      "options": [
+        "Click Funnel icon, type Hardware and click enter",
+        "Right click on magnifier, type Hardware and click enter",
+        "On the Category column header, right click and select Show > Hardware",
+        "On Breadcrumb, click > icon, type Hardware and click enter",
+        "On the list, locate and right click on the value Hardware, select Show Matching"
+      ],
+      "correct_answers": ["On the list, locate and right click on the value Hardware, select Show Matching"],
+      "explanation": "Show Matching filters a list to records that share the selected field value.",
+      "domain": "Lists and Filters"
+    },
+    {
+      "id": 4,
+      "question": "Which modules can you use to create a new table? Select 2 answers.",
+      "type": "multi",
+      "options": [
+        "Tables",
+        "Schema Map",
+        "Database",
+        "Applications",
+        "Tables & Columns"
+      ],
+      "correct_answers": ["Tables", "Tables & Columns"],
+      "explanation": "Administrators can create tables from the Tables module or from Tables & Columns.",
+      "domain": "Tables"
+    },
+    {
+      "id": 5,
+      "question": "Which of the following is NOT a database setting on the Application Access section of a Table?",
+      "type": "single",
+      "options": [
+        "Can create",
+        "Can update",
+        "Can read",
+        "Can write",
+        "Can delete"
+      ],
+      "correct_answers": ["Can write"],
+      "explanation": "Application Access database settings include create, read, update, and delete controls; Can write is not listed as a separate setting in the source question.",
+      "domain": "Application Access"
+    },
+    {
+      "id": 6,
+      "question": "A task worker asks how they can monitor any updates occurring to records assigned to him, like responses from customers. What do you suggest?",
+      "type": "single",
+      "options": [
+        "Click on the eyeglass icon to expand the Monitor frame",
+        "Open an Agent workspace tab for each record he wants to monitor",
+        "On My Work list, select the Activity Stream icon to show a frame with live updates",
+        "Select Service Desk > My Work Dashboard"
+      ],
+      "correct_answers": ["On My Work list, select the Activity Stream icon to show a frame with live updates"],
+      "explanation": "The Activity Stream lets a user monitor live updates and activity for work records.",
+      "domain": "Lists and Workspaces"
+    },
+    {
+      "id": 7,
+      "question": "What will happen if you click 'Show Matching' on the 'Software' category on the incident list?",
+      "type": "single",
+      "options": [
+        "All incidents with Software category will remain visible",
+        "It will open a new window in your browser and display all the tickets other than Software",
+        "All incidents with Software category will disappear from the list",
+        "Nothing will happen"
+      ],
+      "correct_answers": ["All incidents with Software category will remain visible"],
+      "explanation": "Show Matching keeps records whose selected field value matches the value clicked in the list.",
+      "domain": "Lists and Filters"
+    },
+    {
+      "id": 8,
+      "question": "On the Form header, which element do you use to access form templates?",
+      "type": "single",
+      "options": [
+        "More Options (...)",
+        "Stamp",
+        "Paperclip",
+        "Pages"
+      ],
+      "correct_answers": ["More Options (...)"],
+      "explanation": "Form templates are accessed from the form header More Options menu.",
+      "domain": "Forms"
+    },
+    {
+      "id": 9,
+      "question": "The Report Designer contains different sections for configuring your report. Which section is used to adjust the look of your report, including colors, titles and legend layout?",
+      "type": "single",
+      "options": [
+        "Configure",
+        "Format",
+        "Layout",
+        "Style"
+      ],
+      "correct_answers": ["Style"],
+      "explanation": "The Style section controls visual formatting such as colors, titles, and legend layout.",
+      "domain": "Reporting"
+    },
+    {
+      "id": 10,
+      "question": "What happens if you select Publish when creating articles manually or by import?",
+      "type": "single",
+      "options": [
+        "It triggers the publish workflow assigned to the knowledge base",
+        "The articles are sent for review",
+        "The articles are automatically moved to a published state",
+        "The articles are sent for approvals"
+      ],
+      "correct_answers": ["It triggers the publish workflow assigned to the knowledge base"],
+      "explanation": "Publishing an article triggers the publishing workflow configured for the knowledge base.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 11,
+      "question": "Which module would you use to create a new automation of business logic such as approvals, tasks, and notifications?",
+      "type": "single",
+      "options": [
+        "Process Automation > Active Flows",
+        "Process Automation > Workflow Editor",
+        "Process Automation > Flow Administration",
+        "Process Automation > Process Flow",
+        "Process Automation > Flow Designer"
+      ],
+      "correct_answers": ["Process Automation > Flow Designer"],
+      "explanation": "Flow Designer is used to build process automation such as approvals, tasks, and notifications.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 12,
+      "question": "Which tab on the knowledge base record would you use to identify the sets of users who are able to read articles in that knowledge base?",
+      "type": "single",
+      "options": [
+        "Can Access",
+        "ACL",
+        "Accessible to",
+        "Can Read"
+      ],
+      "correct_answers": ["Can Read"],
+      "explanation": "The Can Read tab controls which user criteria can read articles in the knowledge base.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 13,
+      "question": "What sections do you need to fill in when creating a notification? Select 3 answers.",
+      "type": "multi",
+      "options": [
+        "Who will receive",
+        "Who will send",
+        "Notes",
+        "When to send",
+        "What it will contain"
+      ],
+      "correct_answers": ["Who will receive", "When to send", "What it will contain"],
+      "explanation": "A notification needs recipient configuration, trigger conditions, and message content.",
+      "domain": "Notifications"
+    },
+    {
+      "id": 14,
+      "question": "Knowledge Base Search results can be sorted by which of the following? Select 3 answers.",
+      "type": "multi",
+      "options": [
+        "Popularity",
+        "My group articles",
+        "Views",
+        "Relevance",
+        "Newest"
+      ],
+      "correct_answers": ["Views", "Relevance", "Newest"],
+      "explanation": "Knowledge search results can be sorted by relevance, newest, and views.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 15,
+      "question": "What ServiceNow feature can be triggered by events, and is used to inform users about activities or updates in ServiceNow?",
+      "type": "single",
+      "options": [
+        "Events",
+        "Business Rules",
+        "Alerts",
+        "Texts",
+        "Notifications"
+      ],
+      "correct_answers": ["Notifications"],
+      "explanation": "Notifications can be triggered by events to inform users about activity or updates.",
+      "domain": "Notifications"
+    },
+    {
+      "id": 16,
+      "question": "The Report Designer contains different sections for configuring your report. Which section is used to specify the name of the report, and the table or data source for the report?",
+      "type": "single",
+      "options": [
+        "Design",
+        "Configure",
+        "Name",
+        "Style",
+        "Data"
+      ],
+      "correct_answers": ["Data"],
+      "explanation": "The Data section specifies the report name and the table or data source used by the report.",
+      "domain": "Reporting"
+    },
+    {
+      "id": 17,
+      "question": "While showing a customer their Incident form, they ask to change the Priority field title to display their internal terminology. How would you do that? Select 2 answers.",
+      "type": "multi",
+      "options": [
+        "Right click on Priority and select Configure Dictionary",
+        "Right click on Priority and select Configure Label",
+        "Right click on Priority and select Configure Display Settings",
+        "Right click on Priority and select Configure Column"
+      ],
+      "correct_answers": ["Right click on Priority and select Configure Dictionary", "Right click on Priority and select Configure Label"],
+      "explanation": "Field labels can be changed through Configure Label or through the dictionary entry for the field.",
+      "domain": "Forms and Dictionary"
+    },
+    {
+      "id": 18,
+      "question": "Which of the following statement is TRUE about sys_dictionary?",
+      "type": "single",
+      "options": [
+        "sys_dictionary is a table where all the details about the fields are stored",
+        "sys_dictionary is a field and used to make field mandatory"
+      ],
+      "correct_answers": ["sys_dictionary is a table where all the details about the fields are stored"],
+      "explanation": "The sys_dictionary table stores metadata and definitions for tables and fields.",
+      "domain": "System Dictionary"
+    },
+    {
+      "id": 19,
+      "question": "You will see a text area widget where you can add conditional expressions to your ACL. It is known as?",
+      "type": "single",
+      "options": [
+        "Content Frame",
+        "Conditional Expressions",
+        "SLA Condition Evaluation"
+      ],
+      "correct_answers": ["Conditional Expressions"],
+      "explanation": "Conditional Expressions are used to add condition logic to access controls.",
+      "domain": "Security"
+    },
+    {
+      "id": 20,
+      "question": "In a workflow, what is the workflow timeline?",
+      "type": "single",
+      "options": [
+        "Defines unique key for record. If record found, import will update the record. If not found, import will create a new record",
+        "Shows the progress of a workflow. It provides a complete time-based display of activities associated with workflow context",
+        "An automation block such as approvals, conditions, notifications, tasks, timers and utilities"
+      ],
+      "correct_answers": ["Shows the progress of a workflow. It provides a complete time-based display of activities associated with workflow context"],
+      "explanation": "The workflow timeline visualizes the progress and activity history of a workflow context.",
+      "domain": "Workflow"
+    },
+    {
+      "id": 21,
+      "question": "What does a request number in Service Catalog represent?",
+      "type": "single",
+      "options": [
+        "It represents the order number",
+        "It represents the individual item in the order",
+        "It represents the task to complete"
+      ],
+      "correct_answers": ["It represents the order number"],
+      "explanation": "A request number identifies the overall catalog order.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 22,
+      "question": "An outbound SOAP message is defined. Which function can invoke the SOAP message?",
+      "type": "single",
+      "options": [
+        "UI Policy",
+        "Data Policy",
+        "UI Action"
+      ],
+      "correct_answers": ["UI Action"],
+      "explanation": "A UI Action can execute server-side logic that invokes an outbound SOAP message.",
+      "domain": "Integrations"
+    },
+    {
+      "id": 23,
+      "question": "Which one of the following statements describes the contents of the Configuration Management Database (CMDB)? A. The CMDB contains data about tangible and intangible business assets. B. The CMDB contains the Business Rules that direct the intangible, configurable assets used by a company. C. The CMDB archives all Service Management PaaS equipment metadata and usage statistics. D. The CMDB contains ITIL process data pertaining to configuration items.",
+      "type": "single",
+      "options": [
+        "Statement B",
+        "Statement D",
+        "Statement C",
+        "Statement A"
+      ],
+      "correct_answers": ["Statement A"],
+      "explanation": "The CMDB contains information about configuration items and assets, including tangible and intangible business assets.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 24,
+      "question": "Which of the following can be performed by inbound email action?",
+      "type": "single",
+      "options": [
+        "Create or update task record",
+        "Validate a form"
+      ],
+      "correct_answers": ["Create or update task record"],
+      "explanation": "Inbound email actions can process incoming email to create or update task records.",
+      "domain": "Email"
+    },
+    {
+      "id": 25,
+      "question": "Which one of the following is a true characteristic for workflows in Service Catalog?",
+      "type": "single",
+      "options": [
+        "The start & end activities in workflows can be changed",
+        "Workflows can have a maximum of five rounds of approval actions",
+        "Only one rollback activity is allowed in a workflow",
+        "Workflows can have multiple rounds of approval actions"
+      ],
+      "correct_answers": ["Workflows can have multiple rounds of approval actions"],
+      "explanation": "Service Catalog workflows can include multiple approval rounds as part of fulfillment.",
+      "domain": "Workflow"
+    },
+    {
+      "id": 26,
+      "question": "Which of the following statement is TRUE for a field on an audited table?",
+      "type": "single",
+      "options": [
+        "Add \"no_audit = true\" to attribute to exclude from auditing",
+        "Add \"no_audit = 0\" to attribute to exclude from auditing"
+      ],
+      "correct_answers": ["Add \"no_audit = true\" to attribute to exclude from auditing"],
+      "explanation": "The no_audit attribute can be used to exclude a field from auditing.",
+      "domain": "Auditing"
+    },
+    {
+      "id": 27,
+      "question": "_____ application menu has the details about the upgrades in the system.",
+      "type": "single",
+      "options": [
+        "Upgrade History",
+        "Documentation",
+        "Upgrades",
+        "History"
+      ],
+      "correct_answers": ["Upgrade History"],
+      "explanation": "Upgrade History contains information about upgrades performed on the instance.",
+      "domain": "Upgrades"
+    },
+    {
+      "id": 28,
+      "question": "Knowledge process consists of which of the below components?",
+      "type": "single",
+      "options": [
+        "Document creation, approval and review from SMEs and publishing",
+        "Document creation, approval and review from SMEs"
+      ],
+      "correct_answers": ["Document creation, approval and review from SMEs and publishing"],
+      "explanation": "The knowledge process includes creating, reviewing, approving, and publishing knowledge content.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 29,
+      "question": "Fill in the blank: _____ is any content created using the ServiceNow knowledge base.",
+      "type": "single",
+      "options": [
+        "Blog",
+        "News",
+        "Post",
+        "Article"
+      ],
+      "correct_answers": ["Article"],
+      "explanation": "Knowledge base content is stored and managed as articles.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 30,
+      "question": "Choose the table name where business rule information is stored in a ServiceNow instance.",
+      "type": "single",
+      "options": [
+        "sys_include table",
+        "sys_script table",
+        "sys_script_include table"
+      ],
+      "correct_answers": ["sys_script table"],
+      "explanation": "Business Rule records are stored in the sys_script table.",
+      "domain": "Business Rules"
+    },
+    {
+      "id": 31,
+      "question": "The MID Server initiates all communications with the ServiceNow instance. This communication is saved as records in _____. Fill in the blank with the correct option.",
+      "type": "single",
+      "options": [
+        "Transactions",
+        "Import Queue",
+        "Staging Table",
+        "ECC Queue"
+      ],
+      "correct_answers": ["ECC Queue"],
+      "explanation": "The ECC Queue stores input and output records used for MID Server communication.",
+      "domain": "MID Server"
+    },
+    {
+      "id": 32,
+      "question": "Only predefined roles can be migrated from one instance to another.",
+      "type": "single",
+      "options": [
+        "FALSE",
+        "TRUE"
+      ],
+      "correct_answers": ["FALSE"],
+      "explanation": "Roles are configuration records and can be moved between instances through standard configuration migration mechanisms.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 33,
+      "question": "When searching using the App Navigator search field, what can be returned? A. Names of Applications and Modules. B. Names of Modules. C. Names of Applications. D. Favorites. E. History Records. F. Titles of Dashboard Gauges.",
+      "type": "single",
+      "options": [
+        "A,B,C,D",
+        "A,C,D,E",
+        "B,D,E,F",
+        "A,B,D"
+      ],
+      "correct_answers": ["A,B,C,D"],
+      "explanation": "The screenshot presents combination choices; the selected correct combination is A,B,C,D.",
+      "domain": "Navigation"
+    },
+    {
+      "id": 34,
+      "question": "ServiceNow Virtual Agent provides assistance with a messaging interface. Which capability allows end users to configure Virtual Agent to intercept and help resolve submitted tickets?",
+      "type": "single",
+      "options": [
+        "Ticket resolver",
+        "Virtual Agent helper",
+        "Web Intelligence",
+        "Incident Auto-Resolution"
+      ],
+      "correct_answers": ["Incident Auto-Resolution"],
+      "explanation": "Incident Auto-Resolution allows Virtual Agent to intercept and help resolve submitted incidents.",
+      "domain": "Virtual Agent"
+    },
+    {
+      "id": 35,
+      "question": "In SLA, what attribute controls what is calculated as hours in a work day, number of work week days?",
+      "type": "single",
+      "options": [
+        "Schedule",
+        "Type",
+        "Duration"
+      ],
+      "correct_answers": ["Schedule"],
+      "explanation": "The SLA schedule defines the working hours and days used in SLA calculations.",
+      "domain": "Service Level Management"
+    },
+    {
+      "id": 36,
+      "question": "What enables you to track and aggregate data over time through elements called scorecards and indicators?",
+      "type": "single",
+      "options": [
+        "Performance Analytics",
+        "The workflow version",
+        "Update Sets",
+        "Task SLA [task_sla]"
+      ],
+      "correct_answers": ["Performance Analytics"],
+      "explanation": "Performance Analytics uses indicators and scorecards to track data over time.",
+      "domain": "Performance Analytics"
+    },
+    {
+      "id": 37,
+      "question": "From the below, choose all the possible ways by which a Service Catalog workflow can be attached.",
+      "type": "multi",
+      "options": [
+        "Through Transform map",
+        "Automatically on condition",
+        "Manually on catalog item form"
+      ],
+      "correct_answers": ["Automatically on condition", "Manually on catalog item form"],
+      "explanation": "A catalog workflow can be attached manually on the item form or selected automatically based on conditions.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 38,
+      "question": "Tables that exist in the base system are called ..........",
+      "type": "single",
+      "options": [
+        "core tables",
+        "custom tables",
+        "parent tables",
+        "default tables",
+        "fixed tables",
+        "base tables"
+      ],
+      "correct_answers": ["core tables"],
+      "explanation": "Tables included with the base system are referred to as core tables.",
+      "domain": "Tables"
+    },
+    {
+      "id": 39,
+      "question": "On Access Control Definitions, what are ways you can set the permissions on a Table? Select 3 answers.",
+      "type": "multi",
+      "options": [
+        "Groups",
+        "Script that sets the answer variable to true or false",
+        "Roles",
+        "CRUD",
+        "Conditional Expressions"
+      ],
+      "correct_answers": ["Groups", "Roles", "Conditional Expressions"],
+      "explanation": "The source screenshot marks Groups, Roles, and Conditional Expressions as the selected permissions controls.",
+      "domain": "Security"
+    },
+    {
+      "id": 40,
+      "question": "When designing a relationship between 2 configuration items, which of the following roles will the base CI take?",
+      "type": "single",
+      "options": [
+        "The base CI can be the parent or child CI depending on the relationship nature",
+        "The relationship doesn't involve parent-child roles",
+        "The base CI will be the parent CI",
+        "The base CI will be the child CI"
+      ],
+      "correct_answers": ["The base CI will be the child CI"],
+      "explanation": "The source screenshot marks the base CI as the child CI.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 41,
+      "question": "The Employee On-boarding team has asked for a way for managers to order computers, monitors, business cards, and cell phones for new employees. How would you proceed to meet the requirement?",
+      "type": "single",
+      "options": [
+        "Create Order Guide",
+        "Create Requested Item",
+        "Create Record Producer",
+        "Create On-boarding Bot"
+      ],
+      "correct_answers": ["Create Order Guide"],
+      "explanation": "An Order Guide supports ordering a set of related catalog items through one guided request.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 42,
+      "question": "Which field type displays as a checkbox on the Form? Select all that apply.",
+      "type": "multi",
+      "options": [
+        "Multiselect Choice",
+        "Choice",
+        "True/False",
+        "Checkbox",
+        "Checkbox list"
+      ],
+      "correct_answers": ["True/False", "Checkbox"],
+      "explanation": "True/False fields and Checkbox variables display as checkbox controls.",
+      "domain": "Forms and Fields"
+    },
+    {
+      "id": 43,
+      "question": "What happens when you change the order of columns using the Column Context Menu > Configure > List Layout?",
+      "type": "single",
+      "options": [
+        "The order of columns for this list changes for all users",
+        "The order of columns for this list changes only for the logged-in user",
+        "The order of columns for this list changes for all users except the users who personalized the list",
+        "None of the listed answers"
+      ],
+      "correct_answers": ["The order of columns for this list changes for all users"],
+      "explanation": "Configuring List Layout changes the list layout definition for users using that default layout.",
+      "domain": "Lists"
+    },
+    {
+      "id": 44,
+      "question": "Which resource would you use to determine if a specific user could contribute to a particular knowledge base?",
+      "type": "single",
+      "options": [
+        "sn_kb_author role",
+        "User Criteria Job Log",
+        "Knowledge Author Group",
+        "KB Author Checker",
+        "User Criteria Diagnostics"
+      ],
+      "correct_answers": ["User Criteria Diagnostics"],
+      "explanation": "User Criteria Diagnostics helps determine whether a user satisfies knowledge base user criteria.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 45,
+      "question": "Business rules are real time.",
+      "type": "single",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "correct_answers": ["FALSE"],
+      "explanation": "The source screenshot marks this statement as false.",
+      "domain": "Business Rules"
+    },
+    {
+      "id": 46,
+      "question": "ServiceNow provides customers with a dedicated database, application and data isolation using which one of the following models?",
+      "type": "single",
+      "options": [
+        "Multi-tenant",
+        "Single-tenant",
+        "Hybrid Cloud"
+      ],
+      "correct_answers": ["Single-tenant"],
+      "explanation": "The source screenshot identifies Single-tenant as the model for dedicated database, application, and data isolation.",
+      "domain": "Platform Architecture"
+    },
+    {
+      "id": 47,
+      "question": "How can administrators utilise the same content for different notification channels?",
+      "type": "single",
+      "options": [
+        "Provide default notification content",
+        "Enable actionable notification content",
+        "Set up related notification content",
+        "Provide common notification content"
+      ],
+      "correct_answers": ["Provide common notification content"],
+      "explanation": "Common notification content can be reused across different notification channels.",
+      "domain": "Notifications"
+    },
+    {
+      "id": 48,
+      "question": "Which fields can be configured in reporting to perform arithmetic, coalesce, concatenation and length?",
+      "type": "single",
+      "options": [
+        "Calculation fields",
+        "Sourcing fields",
+        "Function fields"
+      ],
+      "correct_answers": ["Function fields"],
+      "explanation": "Function fields can perform operations such as arithmetic, coalesce, concatenation, and length.",
+      "domain": "Reporting"
+    },
+    {
+      "id": 49,
+      "question": "How can administrators personalize access to applications and modules for users and groups in the Platform to complete their work more efficiently? Select 3 answers.",
+      "type": "multi",
+      "options": [
+        "Create homepages and dashboards and assign specific work to users and groups",
+        "Create a workspace with links to access the applications and modules",
+        "Configure a custom menu",
+        "Configure sidebars with links, specific to users and groups",
+        "Enable the user preference to specify the page that appears when they log in to the Next Experience user interface"
+      ],
+      "correct_answers": ["Create homepages and dashboards and assign specific work to users and groups", "Create a workspace with links to access the applications and modules", "Configure a custom menu"],
+      "explanation": "The source screenshot marks homepages/dashboards, workspaces, and custom menus as ways to personalize access.",
+      "domain": "User Experience"
+    },
+    {
+      "id": 50,
+      "question": "Users with the following role will have full view/edit/delete and share privileges of all dashboard on given ServiceNow instance.",
+      "type": "single",
+      "options": [
+        "homepage_admin",
+        "report_admin",
+        "dashboard_manager",
+        "dashboard_admin"
+      ],
+      "correct_answers": ["dashboard_admin"],
+      "explanation": "The dashboard_admin role provides full administrative privileges over dashboards.",
+      "domain": "Dashboards"
+    }
+  ]
+}

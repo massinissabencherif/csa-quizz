@@ -1,0 +1,514 @@
+{
+  "title": "Quizz IND 7 - ServiceNow CSA Zurich 2026",
+  "description": "33 questions extraites des captures du dossier quizz ind 7.",
+  "total_questions": 33,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What data formats can IntegrationHub parse?",
+      "type": "single",
+      "options": [
+        "Only XML responses",
+        "Both XML and JSON responses",
+        "Only JSON responses"
+      ],
+      "correct_answers": [
+        "Both XML and JSON responses"
+      ],
+      "explanation": "IntegrationHub can parse XML and JSON responses from API calls without writing code.",
+      "domain": "Integration Hub"
+    },
+    {
+      "id": 2,
+      "question": "Task table is a ____ table. Fill in the blank with the right option.",
+      "type": "single",
+      "options": [
+        "Base",
+        "Extended",
+        "Custom",
+        "Child"
+      ],
+      "correct_answers": [
+        "Base"
+      ],
+      "explanation": "The Task [task] table is a core base system table extended by tables such as Incident and Problem.",
+      "domain": "Tables"
+    },
+    {
+      "id": 3,
+      "question": "What is the purpose of a formatter in a ServiceNow instance?",
+      "type": "single",
+      "options": [
+        "Formatter allows you to populate fields automatically",
+        "Formatter is a form element used to display information that is not a field in the record",
+        "A formatter allows you to configure applications on your instance",
+        "Formatter is a set of conditions applied to a table to help find and work with data"
+      ],
+      "correct_answers": [
+        "Formatter is a form element used to display information that is not a field in the record"
+      ],
+      "explanation": "A formatter is a form element used to show non-field information on a record form.",
+      "domain": "Formatters"
+    },
+    {
+      "id": 4,
+      "question": "On the ServiceNow instance, where does the global text search appear?",
+      "type": "single",
+      "options": [
+        "Content Area",
+        "Left Navigation Pane",
+        "Banner"
+      ],
+      "correct_answers": [
+        "Banner"
+      ],
+      "explanation": "Global text search appears in the top-right area of the instance banner.",
+      "domain": "User Interface"
+    },
+    {
+      "id": 5,
+      "question": "Which of the below is not a list interface element?",
+      "type": "single",
+      "options": [
+        "Fields",
+        "Title bar",
+        "Column headings",
+        "Gauge"
+      ],
+      "correct_answers": [
+        "Gauge"
+      ],
+      "explanation": "A gauge is a dashboard or homepage content container, not a list interface element.",
+      "domain": "Lists"
+    },
+    {
+      "id": 6,
+      "question": "Which of the following is a best example of Contextual Security in ServiceNow?",
+      "type": "single",
+      "options": [
+        "Business rules",
+        "Data Policy",
+        "ACL"
+      ],
+      "correct_answers": [
+        "ACL"
+      ],
+      "explanation": "Contextual security is implemented through Access Control Lists that control access to records and data.",
+      "domain": "Security"
+    },
+    {
+      "id": 7,
+      "question": "Which protocol is used to send outbound emails from ServiceNow?",
+      "type": "single",
+      "options": [
+        "IMAP",
+        "SMTP"
+      ],
+      "correct_answers": [
+        "SMTP"
+      ],
+      "explanation": "Outbound email messages are sent using SMTP.",
+      "domain": "Email"
+    },
+    {
+      "id": 8,
+      "question": "A variable set is a modular unit of variables that can be shared between catalog items. True or False?",
+      "type": "single",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "correct_answers": [
+        "TRUE"
+      ],
+      "explanation": "Variable sets are reusable collections of variables for catalog items and order guides.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 9,
+      "question": "Which statement describes the relationship between the Incident table and Task table?",
+      "type": "single",
+      "options": [
+        "The incident table is the parent of the task",
+        "The incident table extends the task table",
+        "The task table extends the incident table",
+        "The task table is the child of the incident table"
+      ],
+      "correct_answers": [
+        "The incident table extends the task table"
+      ],
+      "explanation": "Incident is an extended table based on the Task table.",
+      "domain": "Tables"
+    },
+    {
+      "id": 10,
+      "question": "Which module in the Service Catalog application is responsible for creating items?",
+      "type": "single",
+      "options": [
+        "Maintain items",
+        "Maintain dynamic categories",
+        "Maintain category",
+        "Items"
+      ],
+      "correct_answers": [
+        "Maintain items"
+      ],
+      "explanation": "Catalog items are created and maintained from the Maintain Items module.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 11,
+      "question": "Which of the below components runs on the server side on a ServiceNow instance? Select all that apply.",
+      "type": "multi",
+      "options": [
+        "UI",
+        "Script Include",
+        "Business Rule",
+        "UI Policy",
+        "Client Script",
+        "Data Policy"
+      ],
+      "correct_answers": [
+        "Script Include",
+        "Business Rule",
+        "Data Policy"
+      ],
+      "explanation": "Script Includes and Business Rules are server-side scripts, and Data Policies primarily enforce rules on the server.",
+      "domain": "Scripting"
+    },
+    {
+      "id": 12,
+      "question": "Which out-of-box support will help you avoid creating duplicates while importing data?",
+      "type": "single",
+      "options": [
+        "Transform Script",
+        "Coalesce Field",
+        "Transform Field",
+        "sys_id"
+      ],
+      "correct_answers": [
+        "Coalesce Field"
+      ],
+      "explanation": "A coalesce field matches import rows with existing records to update instead of duplicate them.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 13,
+      "question": "Which technique is used to get information from a series of referenced fields from different tables?",
+      "type": "single",
+      "options": [
+        "Record-Hopping",
+        "Dot-Walking",
+        "Table-Walking"
+      ],
+      "correct_answers": [
+        "Dot-Walking"
+      ],
+      "explanation": "Dot-walking accesses fields through referenced records across related tables.",
+      "domain": "Tables"
+    },
+    {
+      "id": 14,
+      "question": "Which table stores information about CI relationships existing on a ServiceNow instance?",
+      "type": "single",
+      "options": [
+        "cmdb_ci_item_rel",
+        "cmdb_rel_ci",
+        "cmdb_rel",
+        "cmdb_ci_rel"
+      ],
+      "correct_answers": [
+        "cmdb_rel_ci"
+      ],
+      "explanation": "CI relationships are stored in the cmdb_rel_ci table.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 15,
+      "question": "Choose the correct definition of inactivity monitor in a ServiceNow instance.",
+      "type": "single",
+      "options": [
+        "It is used to enhance the system logs. It provides more information on the duration of transactions between the client and the server.",
+        "It triggers an event for a task record if the task is inactive for a certain period of time. If the task remains inactive, the monitor repeats at regular intervals."
+      ],
+      "correct_answers": [
+        "It triggers an event for a task record if the task is inactive for a certain period of time. If the task remains inactive, the monitor repeats at regular intervals."
+      ],
+      "explanation": "An inactivity monitor triggers events when task records remain inactive for configured intervals.",
+      "domain": "Automation"
+    },
+    {
+      "id": 16,
+      "question": "Can we coalesce multiple fields in a table for a given transform map?",
+      "type": "single",
+      "options": [
+        "No. Only 1 field per table can be coalesced",
+        "Yes"
+      ],
+      "correct_answers": [
+        "Yes"
+      ],
+      "explanation": "A transform map can use multiple coalesce fields.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 17,
+      "question": "Does ServiceNow support table rotation?",
+      "type": "single",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "correct_answers": [
+        "Yes"
+      ],
+      "explanation": "Table rotation preserves performance by separating growing data sets into multiple tables based on date.",
+      "domain": "Tables"
+    },
+    {
+      "id": 18,
+      "question": "Which statement holds true for Service Catalog categories?",
+      "type": "single",
+      "options": [
+        "Users with the admin or catalog_admin roles can view categories only if there is an active item in the category and Availability is set to either Desktop or Both.",
+        "Users with the admin or cat_admin roles can view categories only if there is an active item in the category and Availability is set to either Desktop or Both."
+      ],
+      "correct_answers": [
+        "Users with the admin or catalog_admin roles can view categories only if there is an active item in the category and Availability is set to either Desktop or Both."
+      ],
+      "explanation": "The correct role name in the marked answer is catalog_admin.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 19,
+      "question": "What purpose does the Client Transaction Time plugin serve in ServiceNow?",
+      "type": "single",
+      "options": [
+        "It enables logging a message in ServiceNow.",
+        "It enhances the system logs by providing additional information about the durations of transactions",
+        "It deletes client transaction details."
+      ],
+      "correct_answers": [
+        "It enhances the system logs by providing additional information about the durations of transactions"
+      ],
+      "explanation": "Client Transaction Time adds timing information for client/server transactions.",
+      "domain": "Platform Performance"
+    },
+    {
+      "id": 20,
+      "question": "Which statement is true about ServiceNow LDAP?",
+      "type": "single",
+      "options": [
+        "ServiceNow LDAP has only read access to customers AD",
+        "ServiceNow LDAP has read and write access to customers AD"
+      ],
+      "correct_answers": [
+        "ServiceNow LDAP has only read access to customers AD"
+      ],
+      "explanation": "The marked answer states that ServiceNow LDAP has only read access to customer Active Directory.",
+      "domain": "LDAP"
+    },
+    {
+      "id": 21,
+      "question": "Which of the following is not an example of a UI action?",
+      "type": "single",
+      "options": [
+        "Form buttons",
+        "List buttons",
+        "Search",
+        "Related links"
+      ],
+      "correct_answers": [
+        "Search"
+      ],
+      "explanation": "UI Actions can appear as form buttons, list buttons, and related links; Search is not a UI Action.",
+      "domain": "UI Actions"
+    },
+    {
+      "id": 22,
+      "question": "Which is the parent table for incident, problem, and change in a ServiceNow instance?",
+      "type": "single",
+      "options": [
+        "sla",
+        "task",
+        "cmdb_ci",
+        "cmdb"
+      ],
+      "correct_answers": [
+        "task"
+      ],
+      "explanation": "Incident, Problem, and Change extend the Task table.",
+      "domain": "Tables"
+    },
+    {
+      "id": 23,
+      "question": "What is the master table that contains a record for each table in the database?",
+      "type": "single",
+      "options": [
+        "sys_master_db table",
+        "sys_master_object table",
+        "sys_db_object table"
+      ],
+      "correct_answers": [
+        "sys_db_object table"
+      ],
+      "explanation": "The sys_db_object table stores table definitions.",
+      "domain": "Tables"
+    },
+    {
+      "id": 24,
+      "question": "How are users related to roles or groups in a ServiceNow instance?",
+      "type": "single",
+      "options": [
+        "One to One relationship",
+        "Many to many relationship",
+        "One to Many relationship",
+        "Many to one relationship"
+      ],
+      "correct_answers": [
+        "Many to many relationship"
+      ],
+      "explanation": "Users can have many roles and groups, and roles/groups can relate to many users.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 25,
+      "question": "Where are customizations done on a ServiceNow instance stored?",
+      "type": "single",
+      "options": [
+        "sys_update_xml",
+        "sys_update",
+        "sys_update_set"
+      ],
+      "correct_answers": [
+        "sys_update_xml"
+      ],
+      "explanation": "Customer updates are stored in the sys_update_xml table.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 26,
+      "question": "What is used to join two tables? Fill in the blank with the correct option.",
+      "type": "single",
+      "options": [
+        "Database Views",
+        "GlideRecord",
+        "Link Tables"
+      ],
+      "correct_answers": [
+        "Database Views"
+      ],
+      "explanation": "Database views join multiple tables for reporting or querying.",
+      "domain": "Tables"
+    },
+    {
+      "id": 27,
+      "question": "Is it true that a variable set can be used in multiple catalog items?",
+      "type": "single",
+      "options": [
+        "FALSE",
+        "TRUE"
+      ],
+      "correct_answers": [
+        "TRUE"
+      ],
+      "explanation": "Variable sets are reusable across multiple catalog items.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 28,
+      "question": "What defines conditions that are evaluated against users to determine which users can access Service Catalog items?",
+      "type": "single",
+      "options": [
+        "Palette Tabs",
+        "User Criteria",
+        "Tables and forms"
+      ],
+      "correct_answers": [
+        "User Criteria"
+      ],
+      "explanation": "User Criteria determine which users can access catalog content.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 29,
+      "question": "What is the sequence of conditions in a ServiceNow SLA definition?",
+      "type": "single",
+      "options": [
+        "Start, Hold, Halt",
+        "Start, In Progress, Stop",
+        "Begin, Hold, Halt",
+        "Start, Pause, Stop"
+      ],
+      "correct_answers": [
+        "Start, Pause, Stop"
+      ],
+      "explanation": "SLA condition sections are Start, Pause, and Stop.",
+      "domain": "SLA"
+    },
+    {
+      "id": 30,
+      "question": "Which statement is correct when referring to UI Actions?",
+      "type": "single",
+      "options": [
+        "UI Actions on the Task Table are not available to its extended tables.",
+        "UI Actions are only executed on the server.",
+        "Conditions can be specified to determine when a UI Action appears",
+        "UI Actions cannot use scripts or be scripted."
+      ],
+      "correct_answers": [
+        "Conditions can be specified to determine when a UI Action appears"
+      ],
+      "explanation": "UI Action conditions control when the action appears.",
+      "domain": "UI Actions"
+    },
+    {
+      "id": 31,
+      "question": "For a UI policy to be applied on all views, which option should be checked?",
+      "type": "single",
+      "options": [
+        "Condition",
+        "Run Script",
+        "On Load",
+        "Global"
+      ],
+      "correct_answers": [
+        "Global"
+      ],
+      "explanation": "Checking Global applies the UI Policy across all views.",
+      "domain": "UI Policies"
+    },
+    {
+      "id": 32,
+      "question": "Which role is required to manage UI policies?",
+      "type": "single",
+      "options": [
+        "Impersonator role",
+        "Specialized Administrator",
+        "service_user role",
+        "ITIL",
+        "ui_policy_admin role"
+      ],
+      "correct_answers": [
+        "ui_policy_admin role"
+      ],
+      "explanation": "The ui_policy_admin role is used to manage UI policies.",
+      "domain": "UI Policies"
+    },
+    {
+      "id": 33,
+      "question": "Which role will a user require to initiate the setup of Agent Intelligence?",
+      "type": "single",
+      "options": [
+        "security_admin",
+        "Admin or ml_admin",
+        "agent_admin"
+      ],
+      "correct_answers": [
+        "Admin or ml_admin"
+      ],
+      "explanation": "The marked answer for initiating Agent Intelligence setup is Admin or ml_admin.",
+      "domain": "Agent Intelligence"
+    }
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "title": "Practice Set 15 - ServiceNow CSA Zurich Exam Questions 2026",
+  "description": "39 questions extraites du PDF Practice Set - 15 | Total Question: 40 | Pass Marks: 30.pdf pour preparer la certification CSA ServiceNow.",
+  "total_questions": 39,
+  "questions": [
+    {
+      "id": 1,
+      "question": "In SLA, what attribute controls what is calculated as hours in a work day, number of work week days?",
+      "type": "single",
+      "options": [
+        "Schedule",
+        "Type",
+        "Duration"
+      ],
+      "correct_answers": ["Schedule"],
+      "explanation": "An SLA schedule defines business hours, working days, holidays, and other time windows used when calculating SLA elapsed time.",
+      "domain": "Service Level Management"
+    },
+    {
+      "id": 2,
+      "question": "What enables you to track and aggregate data over time through elements called scorecards and indicators?",
+      "type": "single",
+      "options": [
+        "The workflow version",
+        "Performance Analytics",
+        "Update Sets",
+        "Task SLA [task_sla]"
+      ],
+      "correct_answers": ["Performance Analytics"],
+      "explanation": "Performance Analytics uses indicators and scorecards to collect, aggregate, and trend data over time.",
+      "domain": "Performance Analytics"
+    },
+    {
+      "id": 3,
+      "question": "A Schema Map displays which of the following?",
+      "type": "multi",
+      "options": [
+        "Task Table",
+        "Extended Tables",
+        "Workflows",
+        "Reference Table",
+        "Extending Tables",
+        "Incidents"
+      ],
+      "correct_answers": ["Extended Tables", "Reference Table", "Extending Tables"],
+      "explanation": "A Schema Map helps visualize table relationships, including tables that extend a table, tables it extends, and reference relationships.",
+      "domain": "Data Model"
+    },
+    {
+      "id": 4,
+      "question": "What details does a knowledge article hold?",
+      "type": "single",
+      "options": [
+        "Known errors, User Solutions, Troubleshooting tips, User information",
+        "Known errors, User Solutions, Troubleshooting tips"
+      ],
+      "correct_answers": ["Known errors, User Solutions, Troubleshooting tips"],
+      "explanation": "Knowledge articles commonly document known errors, user solutions, and troubleshooting guidance for reuse.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 5,
+      "question": "From the below, choose all the possible ways by which a Service Catalog workflow can be attached.",
+      "type": "multi",
+      "options": [
+        "Through Transform map",
+        "Automatically on condition",
+        "Manually on catalog item form"
+      ],
+      "correct_answers": ["Automatically on condition", "Manually on catalog item form"],
+      "explanation": "A Service Catalog workflow can be associated directly on a catalog item or selected automatically based on conditions.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 6,
+      "question": "Which of the below rightly explains the relation between RITM, task and request?",
+      "type": "single",
+      "options": [
+        "REQ -> tasks -> RITM",
+        "REQ -> RITM -> tasks",
+        "RITM -> REQ -> tasks"
+      ],
+      "correct_answers": ["REQ -> RITM -> tasks"],
+      "explanation": "A catalog request (REQ) contains one or more requested items (RITMs), and each RITM can generate fulfillment tasks.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 7,
+      "question": "On Access Control Definitions, what are ways you can set the permissions on a Table? Select 3 answers.",
+      "type": "multi",
+      "options": [
+        "Groups",
+        "Script that sets the answer variable to true or false",
+        "Roles",
+        "CRUD",
+        "Conditional Expressions"
+      ],
+      "correct_answers": ["Groups", "Roles", "Conditional Expressions"],
+      "explanation": "The practice-set answer key marks Groups, Roles, and Conditional Expressions as the table permission options.",
+      "domain": "Security"
+    },
+    {
+      "id": 8,
+      "question": "What happens when you change the order of columns using the Column Context Menu > Configure > List Layout?",
+      "type": "single",
+      "options": [
+        "The order of columns for this list changes only for the logged-in user",
+        "The order of columns for this list changes for all users except the users who personalized the list",
+        "The order of columns for this list changes for all users",
+        "None of the listed answers"
+      ],
+      "correct_answers": ["The order of columns for this list changes for all users"],
+      "explanation": "Configuring List Layout changes the default list column layout for users who have not personalized their own list.",
+      "domain": "Lists and Forms"
+    },
+    {
+      "id": 9,
+      "question": "Different views can be created for a list to show different columns and records.",
+      "type": "single",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct_answers": ["True"],
+      "explanation": "Views can present different field layouts and list configurations for different audiences or workflows.",
+      "domain": "Lists and Forms"
+    },
+    {
+      "id": 10,
+      "question": "Tables that exist in the base system are called ........",
+      "type": "single",
+      "options": [
+        "custom tables",
+        "parent tables",
+        "default tables",
+        "core tables",
+        "fixed tables",
+        "base tables"
+      ],
+      "correct_answers": ["core tables"],
+      "explanation": "Core tables are tables included with the base ServiceNow platform and applications.",
+      "domain": "Data Model"
+    },
+    {
+      "id": 11,
+      "question": "Which field type displays as a checkbox on the Form? Select all that apply.",
+      "type": "multi",
+      "options": [
+        "Multiselect Choice",
+        "Choice",
+        "True/False",
+        "Checkbox",
+        "Checkbox list"
+      ],
+      "correct_answers": ["True/False", "Checkbox"],
+      "explanation": "True/False fields and Checkbox variables are displayed as checkbox controls on forms.",
+      "domain": "Forms and Fields"
+    },
+    {
+      "id": 12,
+      "question": "Which tool is used for creating dependencies between configuration items in the CMDB?",
+      "type": "single",
+      "options": [
+        "CMDB Builder",
+        "CI Class Manager",
+        "CI Relationship Editor",
+        "CI Service Manager"
+      ],
+      "correct_answers": ["CI Relationship Editor"],
+      "explanation": "The CI Relationship Editor is used to create and manage relationships between configuration items.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 13,
+      "question": "What are examples of Core tables in the ServiceNow platform?",
+      "type": "single",
+      "options": [
+        "Configuration, Connect, Chat",
+        "Work, Caller, Timecard",
+        "User, Task, Incident",
+        "Team, Party, Awards"
+      ],
+      "correct_answers": ["User, Task, Incident"],
+      "explanation": "User, Task, and Incident are common core tables in the ServiceNow platform.",
+      "domain": "Data Model"
+    },
+    {
+      "id": 14,
+      "question": "The Employee On-boarding team has asked for a way for managers to order computers, monitors, business cards, and cell phones for new employees. How would you proceed to meet the requirement?",
+      "type": "single",
+      "options": [
+        "Create Order Guide",
+        "Create Requested Item",
+        "Create Record Producer",
+        "Create On-boarding Bot"
+      ],
+      "correct_answers": ["Create Order Guide"],
+      "explanation": "An Order Guide helps users request a bundled set of related catalog items through one guided experience.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 15,
+      "question": "Which application is used primarily to load data into ServiceNow?",
+      "type": "single",
+      "options": [
+        "Import Hub",
+        "Import Management",
+        "System Import Sets",
+        "Import Set"
+      ],
+      "correct_answers": ["System Import Sets"],
+      "explanation": "System Import Sets is the ServiceNow application used to load external data into staging tables before transformation.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 16,
+      "question": "When designing a relationship between 2 configuration items, which of the following roles will the base CI take?",
+      "type": "single",
+      "options": [
+        "The base CI can be the parent or child CI depending on the relationship nature",
+        "The relationship doesn't involve parent-child roles",
+        "The base CI will be the parent CI",
+        "The base CI will be the child CI"
+      ],
+      "correct_answers": ["The base CI will be the child CI"],
+      "explanation": "The practice-set answer key marks the base CI as the child CI in this relationship-design scenario.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 17,
+      "question": "Your customer wants to update a notification, so it is sent to the Caller, and also to the Manager of the Caller. How would you approach this requirement?",
+      "type": "single",
+      "options": [
+        "Set Who will receive to Subscribable",
+        "On the Send to tab, add Caller field, dot walk to Caller's Manager to add Manager",
+        "Create workflow and include a notification in the workflow",
+        "On Who will receive tab, add Caller field, dot walk to Caller's Manager to add Manager",
+        "On Who will receive tab, select Copy Manager check box"
+      ],
+      "correct_answers": ["On Who will receive tab, add Caller field, dot walk to Caller's Manager to add Manager"],
+      "explanation": "Notification recipients are configured on the Who will receive tab, where fields can be dot-walked to related users such as the caller's manager.",
+      "domain": "Notifications"
+    },
+    {
+      "id": 18,
+      "question": "What type of rule specifies which user or groups are responsible to work on different types of tasks?",
+      "type": "single",
+      "options": [
+        "On-call",
+        "Assignment",
+        "Routing",
+        "Calendar",
+        "Escalation"
+      ],
+      "correct_answers": ["Assignment"],
+      "explanation": "Assignment rules determine which users or groups should be assigned to specific tasks.",
+      "domain": "Task Management"
+    },
+    {
+      "id": 19,
+      "question": "onCellEdit client script is executed when?",
+      "type": "single",
+      "options": [
+        "Any field is modified",
+        "A particular field is modified on Form",
+        "A particular field is modified on List"
+      ],
+      "correct_answers": ["A particular field is modified on List"],
+      "explanation": "An onCellEdit client script runs when a field value is edited directly from a list.",
+      "domain": "Client Scripting"
+    },
+    {
+      "id": 20,
+      "question": "When looking at a long list of records, you want to quickly filter to show only those which have Category = Hardware. How might you do that?",
+      "type": "single",
+      "options": [
+        "On Breadcrumb, click > icon, type Hardware and click enter",
+        "Right click on magnifier, type Hardware and click enter",
+        "Click Funnel icon, type Hardware and click enter",
+        "On the list, locate and right click on the value Hardware, select Show Matching",
+        "On the Category column header, right click and select Show > Hardware"
+      ],
+      "correct_answers": ["On the list, locate and right click on the value Hardware, select Show Matching"],
+      "explanation": "Show Matching filters the list to records that have the same value as the selected field value.",
+      "domain": "Lists and Forms"
+    },
+    {
+      "id": 21,
+      "question": "Which resource would you use to determine if a specific user could contribute to a particular knowledge base?",
+      "type": "single",
+      "options": [
+        "sn_kb_author role",
+        "User Criteria Job Log",
+        "User Criteria Diagnostics",
+        "Knowledge Author Group",
+        "KB Author Checker"
+      ],
+      "correct_answers": ["User Criteria Diagnostics"],
+      "explanation": "User Criteria Diagnostics helps evaluate whether a user satisfies the criteria for knowledge access or contribution.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 22,
+      "question": "Business rules are real time.",
+      "type": "single",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct_answers": ["False"],
+      "explanation": "The practice-set answer key marks this statement false; business rule timing can vary, and async rules do not run in the immediate transaction.",
+      "domain": "Business Rules"
+    },
+    {
+      "id": 23,
+      "question": "What is an ACL defined and applied to?",
+      "type": "single",
+      "options": [
+        "Specific Table User",
+        "Specific user on a CI",
+        "Specific Role or user",
+        "Specific group of users"
+      ],
+      "correct_answers": ["Specific Role or user"],
+      "explanation": "The practice set identifies ACL application in terms of a specific role or user.",
+      "domain": "Security"
+    },
+    {
+      "id": 24,
+      "question": "Production, Development and Test/QA are the only types of environments in remote instances ServiceNow.",
+      "type": "single",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct_answers": ["False"],
+      "explanation": "Organizations can also use environments such as UAT, pre-production, staging, or disaster recovery depending on their release process.",
+      "domain": "Instance Management"
+    },
+    {
+      "id": 25,
+      "question": "ServiceNow provides customers with a dedicated database, application and data isolation using which one of the following models?",
+      "type": "single",
+      "options": [
+        "Multi-tenant",
+        "Single-tenant",
+        "Hybrid Cloud"
+      ],
+      "correct_answers": ["Single-tenant"],
+      "explanation": "The practice-set answer key marks Single-tenant as the model associated with dedicated database, application, and data isolation.",
+      "domain": "Platform Architecture"
+    },
+    {
+      "id": 26,
+      "question": "When importing data from a spreadsheet, which step defines where the incoming data columns will be written in the receiving table?",
+      "type": "single",
+      "options": [
+        "Schedule Transform",
+        "Select Data Source",
+        "Create Transform Map",
+        "Field Mapping",
+        "Load Data"
+      ],
+      "correct_answers": ["Create Transform Map"],
+      "explanation": "A Transform Map defines how imported source data maps into fields on the target table.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 27,
+      "question": "Which plugin needs to be activated in order to translate the content of catalog item to multiple languages?",
+      "type": "single",
+      "options": [
+        "Multiple Language framework plugin (com.glide.multiple.language_framework)",
+        "Localization framework plugin (com.glide.localization_framework)",
+        "Translation framework plugin (com.glide.translation_framework)"
+      ],
+      "correct_answers": ["Localization framework plugin (com.glide.localization_framework)"],
+      "explanation": "The Localization framework plugin supports localization and translation workflows for content such as catalog items.",
+      "domain": "Localization"
+    },
+    {
+      "id": 28,
+      "question": "How can administrators utilise the same content for different notification channels?",
+      "type": "single",
+      "options": [
+        "Provide default notification content",
+        "Provide common notification content",
+        "Enable actionable notification content",
+        "Set up related notification content"
+      ],
+      "correct_answers": ["Provide common notification content"],
+      "explanation": "Common notification content allows reusable content across notification channels.",
+      "domain": "Notifications"
+    },
+    {
+      "id": 29,
+      "question": "Which fields can be configured in reporting to perform arithmetic, coalesce, concatenation and length?",
+      "type": "single",
+      "options": [
+        "Calculation fields",
+        "Sourcing fields",
+        "Function fields"
+      ],
+      "correct_answers": ["Function fields"],
+      "explanation": "Function fields in reporting can apply functions such as arithmetic, coalesce, concatenation, and length.",
+      "domain": "Reporting"
+    },
+    {
+      "id": 30,
+      "question": "How can administrators personalize access to applications and modules for users and groups in the Platform to complete their work more efficiently? Select 3.",
+      "type": "multi",
+      "options": [
+        "Create homepages and dashboards and assign specific work to users and groups",
+        "Create a workspace with links to access the applications and modules",
+        "Configure a custom menu",
+        "Configure sidebars with links, specific to users and groups",
+        "Enable the user preference to specify the page that appears when they log in to the Next Experience user interface"
+      ],
+      "correct_answers": ["Create homepages and dashboards and assign specific work to users and groups", "Create a workspace with links to access the applications and modules", "Configure a custom menu"],
+      "explanation": "The practice set marks homepages/dashboards, workspaces, and custom menus as personalization approaches for application and module access.",
+      "domain": "User Experience"
+    },
+    {
+      "id": 31,
+      "question": "If we make the short description field on incident table as mandatory at the dictionary level?",
+      "type": "single",
+      "options": [
+        "Nothing happens",
+        "Short description will be mandated on incident table only",
+        "Short description will be mandated on all the tables which are extending task table"
+      ],
+      "correct_answers": ["Short description will be mandated on all the tables which are extending task table"],
+      "explanation": "Dictionary-level changes on inherited fields can affect tables that extend the parent table where the field is defined.",
+      "domain": "Data Model"
+    },
+    {
+      "id": 32,
+      "question": "Users with the following role will have full view/edit/delete and share privileges of all dashboard on given ServiceNow instance.",
+      "type": "single",
+      "options": [
+        "homepage_admin",
+        "report_admin",
+        "dashboard_manager",
+        "dashboard_admin"
+      ],
+      "correct_answers": ["dashboard_admin"],
+      "explanation": "The dashboard_admin role provides broad administrative privileges over dashboards.",
+      "domain": "Dashboards"
+    },
+    {
+      "id": 33,
+      "question": "What are examples of UI Actions, relating to Lists? Select four responses.",
+      "type": "multi",
+      "options": [
+        "List Buttons",
+        "List Context menu",
+        "List Links",
+        "List Choices",
+        "List Control",
+        "List Override"
+      ],
+      "correct_answers": ["List Buttons", "List Context menu", "List Links", "List Choices"],
+      "explanation": "List UI Actions can appear as list buttons, list context menu items, list links, and list choices.",
+      "domain": "UI Actions"
+    },
+    {
+      "id": 34,
+      "question": "Following types of reports are available in ServiceNow: Select all that apply.",
+      "type": "multi",
+      "options": [
+        "Pareto",
+        "Line Chart",
+        "Donut",
+        "List"
+      ],
+      "correct_answers": ["Pareto", "Line Chart", "Donut", "List"],
+      "explanation": "ServiceNow supports multiple report visualizations, including Pareto, line, donut, and list reports.",
+      "domain": "Reporting"
+    },
+    {
+      "id": 35,
+      "question": "What table is used to track all changes in an update Set?",
+      "type": "single",
+      "options": [
+        "update_set",
+        "Incident",
+        "sys_update_xml",
+        "sys_update_set"
+      ],
+      "correct_answers": ["sys_update_xml"],
+      "explanation": "Customer update records are stored in sys_update_xml and represent tracked configuration changes captured in update sets.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 36,
+      "question": "What are events caused by?",
+      "type": "single",
+      "options": [
+        "User action and scripts",
+        "Class extension or reference",
+        "Workflow Scripts and Business Rules",
+        "None of the above"
+      ],
+      "correct_answers": ["Workflow Scripts and Business Rules"],
+      "explanation": "Events can be generated by server-side automation such as workflows and business rules.",
+      "domain": "Events and Notifications"
+    },
+    {
+      "id": 37,
+      "question": "Reports can be created from which different places in the platform? Choose two.",
+      "type": "multi",
+      "options": [
+        "A. List column heading",
+        "Metrics module",
+        "Statistics module",
+        "View / Run module"
+      ],
+      "correct_answers": ["A. List column heading", "View / Run module"],
+      "explanation": "Reports can be created from the Reports > View / Run module and from list column headings.",
+      "domain": "Reporting"
+    },
+    {
+      "id": 38,
+      "question": "From the User menu, which actions can a user select? Choose three.",
+      "type": "multi",
+      "options": [
+        "Send Notifications",
+        "Log Out ServiceNow",
+        "Elevate Roles",
+        "Impersonate Users",
+        "Order from Service Catalog",
+        "Approve Records"
+      ],
+      "correct_answers": ["Log Out ServiceNow", "Elevate Roles", "Impersonate Users"],
+      "explanation": "The user menu includes actions such as logging out, elevating roles, and impersonating users when permitted.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 39,
+      "question": "As it relates to ServiceNow reporting, which of the following statements describes what a metric can do?",
+      "type": "single",
+      "options": [
+        "A metric is a report gauge used on homepages to display real-time data",
+        "A metric is used to measure and evaluate the effectiveness of IT service management processes",
+        "A metric is a time measurement used to report the effectiveness of workflows and SLAs",
+        "A metric is a comparative measurement used to report the effectiveness of flows and SLAs."
+      ],
+      "correct_answers": ["A metric is used to measure and evaluate the effectiveness of IT service management processes"],
+      "explanation": "Metrics measure and evaluate process effectiveness, helping teams analyze service management performance.",
+      "domain": "Reporting"
+    }
+  ]
+}

@@ -1,0 +1,2116 @@
+{
+  "title": "Quizz Examen PDF - ServiceNow CSA Zurich 2026",
+  "description": "Questions du PDF d'examen qui n'etaient pas deja presentes dans les quiz JSON existants. Les reponses viennent du corrige PDF surligne.",
+  "total_questions": 123,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is generated from the Service Catalog once a user places an order for an item or service?",
+      "type": "single",
+      "options": [
+        "A change request",
+        "An Order Guide",
+        "A request",
+        "An SLA"
+      ],
+      "correct_answers": [
+        "A request"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 2,
+      "question": "What is the platform name for the User table?",
+      "type": "single",
+      "options": [
+        "u_users",
+        "sys_users",
+        "x_users",
+        "sys_user"
+      ],
+      "correct_answers": [
+        "sys_user"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 3,
+      "question": "Which would NOT appear in the History section of the Application Navigator?",
+      "type": "single",
+      "options": [
+        "Records",
+        "UI Pages",
+        "Lists",
+        "Forms"
+      ],
+      "correct_answers": [
+        "UI Pages"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "ServiceNow Platform"
+    },
+    {
+      "id": 4,
+      "question": "Which of the following is used to initiate a flow?",
+      "type": "single",
+      "options": [
+        "A Trigger",
+        "Core Action",
+        "A spoke",
+        "An Event"
+      ],
+      "correct_answers": [
+        "A Trigger"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 5,
+      "question": "In what order should filter elements be specified?",
+      "type": "single",
+      "options": [
+        "Field, Operator, then Value",
+        "Field, Operator, then Condition",
+        "Operator, Condition, then Value",
+        "Value, Operator, then Field"
+      ],
+      "correct_answers": [
+        "Field, Operator, then Value"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 6,
+      "question": "Which statement is true about business rules?",
+      "type": "single",
+      "options": [
+        "A business rule must run before a database action occurs",
+        "A business rule can be a piece of Javascript",
+        "A business rule must not run before a database action occurs",
+        "A business rule monitors fields on a form"
+      ],
+      "correct_answers": [
+        "A business rule can be a piece of Javascript"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "ServiceNow Platform"
+    },
+    {
+      "id": 7,
+      "question": "Which tool is used to have conversations with logged-in users in real-time?",
+      "type": "single",
+      "options": [
+        "Connect Chat",
+        "Now Messenger",
+        "User Presence",
+        "Comments"
+      ],
+      "correct_answers": [
+        "Connect Chat"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 8,
+      "question": "When searching using the App Navigator search field, what can be returned? (Choose four.)",
+      "type": "multi",
+      "options": [
+        "Names of Applications and Modules",
+        "Names of Modules",
+        "Names of Applications",
+        "Favorites",
+        "History Records",
+        "Titles of Dashboard Gauges"
+      ],
+      "correct_answers": [
+        "Names of Applications and Modules",
+        "Names of Modules",
+        "Names of Applications",
+        "History Records"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 9,
+      "question": "What is a schema map?",
+      "type": "single",
+      "options": [
+        "A schema map enables administrators to define records from specific tables as trouble sources for Configuration Items",
+        "A schema map graphically organizes the visual task boards for the CMDB",
+        "A schema map graphically displays the Configuration Items that support a business service",
+        "A schema map displays the details of tables and their relationships in a visual manner, allowing administrators to view and easily access different parts of the database schema"
+      ],
+      "correct_answers": [
+        "A schema map displays the details of tables and their relationships in a visual manner, allowing administrators to view and easily access different parts of the database schema"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 10,
+      "question": "Which one of the following statements best describes the purpose of an Update Set?",
+      "type": "single",
+      "options": [
+        "An Update Set allows administrators to group a series of changes into a named set and then move this set as a unit to other systems",
+        "By default, an Update Set includes customizations, Business Rules, and homepages",
+        "An Update Set is a group of customizations that is moved from Production to Development",
+        "By default, the changes included in an Update Set are visible only in the instance to which they are applied"
+      ],
+      "correct_answers": [
+        "An Update Set allows administrators to group a series of changes into a named set and then move this set as a unit to other systems"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 11,
+      "question": "What is the function of user impersonation?",
+      "type": "single",
+      "options": [
+        "Testing and visibility",
+        "Activate verbose logging",
+        "View custom perspectives",
+        "Unlock Application master list"
+      ],
+      "correct_answers": [
+        "Testing and visibility"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 12,
+      "question": "When working on a form, what is the difference between Insert and Update operations?",
+      "type": "single",
+      "options": [
+        "Insert creates a new record and Update saves changes, both remain on the form",
+        "Insert creates a new record and Update saves changes, both exit the form",
+        "Insert saves changes and exits the form, Update saves changes and remains on the form",
+        "Insert saves changes and remains on the form, Update saves changes and exits the form"
+      ],
+      "correct_answers": [
+        "Insert creates a new record and Update saves changes, both exit the form"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "ServiceNow Platform"
+    },
+    {
+      "id": 13,
+      "question": "Which group of permissions is used to control Application and Module access?",
+      "type": "single",
+      "options": [
+        "Access Control Rules",
+        "UI Policies",
+        "Roles",
+        "Assignment Rules"
+      ],
+      "correct_answers": [
+        "Roles"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Security"
+    },
+    {
+      "id": 14,
+      "question": "What is a characteristic of importing data into ServiceNow?",
+      "type": "single",
+      "options": [
+        "An existing Transform Map can be used one time on the same import set",
+        "Coalesce fields are used only after running Transform",
+        "Any user can manage and set up import sets",
+        "An existing Transform Map can be used multiple times on the same import set"
+      ],
+      "correct_answers": [
+        "An existing Transform Map can be used multiple times on the same import set"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 15,
+      "question": "What is the purpose of a Related List?",
+      "type": "single",
+      "options": [
+        "To create a one-to-many relationship",
+        "To dot-walk to a core table",
+        "To present related fields",
+        "To present related records"
+      ],
+      "correct_answers": [
+        "To create a one-to-many relationship"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Lists"
+    },
+    {
+      "id": 16,
+      "question": "Which section of the ServiceNow UI allows you to perform a global search?",
+      "type": "single",
+      "options": [
+        "Application Navigator",
+        "Banner frame",
+        "List pane",
+        "Content frame"
+      ],
+      "correct_answers": [
+        "Banner frame"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "ServiceNow Platform"
+    },
+    {
+      "id": 17,
+      "question": "How do you make a list filter available to everyone?",
+      "type": "single",
+      "options": [
+        "Make active, assign a name, and save",
+        "Assign a group, set visibility, and save",
+        "Assign a name, set visibility, and save",
+        "Make active, set visibility, and save Part 2"
+      ],
+      "correct_answers": [
+        "Assign a name, set visibility, and save"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Lists"
+    },
+    {
+      "id": 18,
+      "question": "What would NOT appear in the Application Navigator if `service` is typed into the filter field?",
+      "type": "single",
+      "options": [
+        "Configuration > Business Services",
+        "Self-Service > Knowledge",
+        "Service Portal > Widgets",
+        "Incident > Assigned to me"
+      ],
+      "correct_answers": [
+        "Incident > Assigned to me"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 19,
+      "question": "What is a Notification?",
+      "type": "single",
+      "options": [
+        "A new Knowledge article created by a Business Rule",
+        "A tool for alerting users that events that concern them have occurred",
+        "A message through Connect related to a Change Request",
+        "An email file attachment"
+      ],
+      "correct_answers": [
+        "A tool for alerting users that events that concern them have occurred"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 20,
+      "question": "Which one of the following is NOT a type of Visual Task Board?",
+      "type": "single",
+      "options": [
+        "Flexible",
+        "Freeform",
+        "Feature",
+        "Guided boards"
+      ],
+      "correct_answers": [
+        "Feature"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "ServiceNow Platform"
+    },
+    {
+      "id": 21,
+      "question": "What is (are) best practice(s) regarding users/groups/roles? (Choose two.)",
+      "type": "multi",
+      "options": [
+        "You should never assign roles to groups.",
+        "You should assign roles to users.",
+        "You should add users to groups.",
+        "You should assign roles to groups."
+      ],
+      "correct_answers": [
+        "You should add users to groups.",
+        "You should assign roles to groups."
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Security"
+    },
+    {
+      "id": 22,
+      "question": "What are two ways to generate an Event? (Choose two.)",
+      "type": "multi",
+      "options": [
+        "Business Rule",
+        "Workflow",
+        "Log entry",
+        "Knowledge article publication"
+      ],
+      "correct_answers": [
+        "Business Rule",
+        "Workflow"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 23,
+      "question": "Which of the following statements describes how data is organized in a table?",
+      "type": "single",
+      "options": [
+        "A column is a field in the database and a record is one user",
+        "A column is one field and a record is one row",
+        "A column is one field and a record is one column",
+        "A column contains data from one user and a record is one set of fields"
+      ],
+      "correct_answers": [
+        "A column is one field and a record is one row"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 24,
+      "question": "When creating a global custom table named `abc`, what is the table name that is automatically assigned by the platform?",
+      "type": "single",
+      "options": [
+        "snc_abc",
+        "abc",
+        "u_abc",
+        "sys_abc"
+      ],
+      "correct_answers": [
+        "u_abc"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 25,
+      "question": "Which of the following steps can be used to import new data into ServiceNow from a spreadsheet?",
+      "type": "multi",
+      "options": [
+        "Select Data Source, Schedule Transform",
+        "Load Data, Create Transform Map, Run Transform",
+        "Define Data Source, Select Transform Map, Run Transform",
+        "Select Import Set, Select Transform Map, Run Transform"
+      ],
+      "correct_answers": [
+        "Load Data, Create Transform Map, Run Transform",
+        "Select Import Set, Select Transform Map, Run Transform"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 26,
+      "question": "Which one of the following is an accurate list of changes that are captured in an Update Set?",
+      "type": "single",
+      "options": [
+        "Changes made to: tables, forms, schedules, and client scripts",
+        "Changes made to: tables, forms, Business Rules, and data records",
+        "Changes made to: tables, forms, groups, and configuration items (CIs)",
+        "Changes made to: table, forms, views, and fields"
+      ],
+      "correct_answers": [
+        "Changes made to: tables, forms, schedules, and client scripts"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 27,
+      "question": "What are the steps to retrieve an Update Set?",
+      "type": "single",
+      "options": [
+        "Verify Update Set is Complete, Retrieve, Preview, Apply",
+        "Verify Update Set is Complete, Test Connection, Apply",
+        "Verify Update Set is Complete, Test Connection, Commit",
+        "Verify Update Set is Complete, Retrieve, Preview, Commit"
+      ],
+      "correct_answers": [
+        "Verify Update Set is Complete, Retrieve, Preview, Commit"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 28,
+      "question": "Which one statement correctly describes Access Control rule evaluation?",
+      "type": "single",
+      "options": [
+        "Table access rules are evaluated from the general to the specific",
+        "If more than one rule applies to a record, the older rule is evaluated first",
+        "If a row level rule and a field level rule exist, both rules must be true before an operation is allowed",
+        "The role with the most permissions evaluates the rules first."
+      ],
+      "correct_answers": [
+        "Table access rules are evaluated from the general to the specific"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Security"
+    },
+    {
+      "id": 29,
+      "question": "Which of the following are not included in an Update Set, by default? (Choose four.)",
+      "type": "multi",
+      "options": [
+        "Homepages",
+        "Data",
+        "Published Workflows",
+        "Business Rules",
+        "Schedules",
+        "Database changes",
+        "Related Lists",
+        "Report Definitions",
+        "Scheduled Jobs",
+        "Client Scripts",
+        "Views"
+      ],
+      "correct_answers": [
+        "Data",
+        "Database changes",
+        "Scheduled Jobs",
+        "Views"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 30,
+      "question": "You are showing your customer a new form that you have created for their new application. They would like to add a field to the form. Where could you do that? (Choose two.)",
+      "type": "multi",
+      "options": [
+        "Select Fields and Columns module",
+        "Right click on form header, select Configure > Form Layout",
+        "Click on context menu, select Configure > Form Designer",
+        "Select Field Class Manager module"
+      ],
+      "correct_answers": [
+        "Right click on form header, select Configure > Form Layout",
+        "Click on context menu, select Configure > Form Designer"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 31,
+      "question": "What do you activate when you want to add applications or functionality within your development instance ?",
+      "type": "single",
+      "options": [
+        "App Package",
+        "Updated Pack",
+        "Patch",
+        "Plugin",
+        "App Updated Set"
+      ],
+      "correct_answers": [
+        "Plugin"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "ServiceNow Platform"
+    },
+    {
+      "id": 32,
+      "question": "Your company is giving all first line workers a special T-shirt as a recognition for their hard work. Management team wants a way for employees to order the T- shirt, with the ability to specify the preferred size and color. How would you ensure that only first line workers (non- managers) can submit the order ?",
+      "type": "single",
+      "options": [
+        "Create Record Producer and use the Available For list to specify First Line [sn_first_line] role",
+        "Create Catalog Item and use the Not Available list to specify the Manager Group",
+        "Create Catalog Item and use the Available For list to specify ITIL [itil] role",
+        "Create Order Guide and use the User Criteria list to specify First Line [sn_first_line] role"
+      ],
+      "correct_answers": [
+        "Create Record Producer and use the Available For list to specify First Line [sn_first_line] role"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 33,
+      "question": "What icon do you use to change the label on a Favorite?",
+      "type": "single",
+      "options": [
+        "Clock",
+        "Hamburger",
+        "Pencil",
+        "Three dots",
+        "Triangle.",
+        "Star"
+      ],
+      "correct_answers": [
+        "Hamburger"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Favorites"
+    },
+    {
+      "id": 34,
+      "question": "What needs to be specified, when creating a Business Rule? (Choose four.)",
+      "type": "multi",
+      "options": [
+        "UI action",
+        "Table",
+        "Fields to update",
+        "Who can run",
+        "Script to run",
+        "Application scope",
+        "Update set",
+        "Timing",
+        "Condition to evaluate"
+      ],
+      "correct_answers": [
+        "Table",
+        "Script to run",
+        "Timing",
+        "Condition to evaluate"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 35,
+      "question": "What is a quick way to create a report from a list view?",
+      "type": "single",
+      "options": [
+        "Click on filter breadcrumb, drag and drop on the Report > Create New module",
+        "Click Funnel, define filter conditions, click Create Report",
+        "Click Context Menu, select Create Report",
+        "Apply filter, right click on column header, select Bar Chart",
+        "Apply filter, right click on column header, select Create Report"
+      ],
+      "correct_answers": [
+        "Apply filter, right click on column header, select Bar Chart"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Reporting"
+    },
+    {
+      "id": 36,
+      "question": "What import utility do you use when the field names on the import set match the name of the fields on the Target table?",
+      "type": "single",
+      "options": [
+        "Schema Mapping",
+        "Automatic Mapping",
+        "Mapping Assist",
+        "Mapping Dashboard"
+      ],
+      "correct_answers": [
+        "Mapping Assist"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 37,
+      "question": "What are three security modules often used by the System Administrator? (Choose three.)",
+      "type": "multi",
+      "options": [
+        "System Properties > Security",
+        "Utilities > Migrate Security",
+        "System Security > Security",
+        "Self-Service > My Access",
+        "System Security > Access Control (ACL)",
+        "Password Management > Security Questions",
+        "System Security > High Security Settings"
+      ],
+      "correct_answers": [
+        "System Properties > Security",
+        "System Security > Security",
+        "System Security > Access Control (ACL)"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Security"
+    },
+    {
+      "id": 38,
+      "question": "When testing a catalog item, having a manager approval flows, which of these best practices would you follow? (Choose three.)",
+      "type": "multi",
+      "options": [
+        "Make sure the latest flows are activated.",
+        "Use the instance Incognito setting to quickly toggle between requester and approver.",
+        "Impersonate the requester to ensure the form works.",
+        "Make sure the requester's user record has a manager specified.",
+        "Create and select your Testing Update Set, before starting the test cases.",
+        "Use your Admin account, so you can approve the items quickly."
+      ],
+      "correct_answers": [
+        "Make sure the latest flows are activated.",
+        "Impersonate the requester to ensure the form works.",
+        "Make sure the requester's user record has a manager specified."
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 39,
+      "question": "When moving multiple update sets at one time, what might you do to facilitate the move?",
+      "type": "single",
+      "options": [
+        "Batch",
+        "Verify",
+        "Test",
+        "Preview"
+      ],
+      "correct_answers": [
+        "Batch"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 40,
+      "question": "What is specified in an Access Control rule?",
+      "type": "single",
+      "options": [
+        "Groups, Conditional Expressions and Workflows",
+        "Table Schema, CRUD, and User Authentication",
+        "Object and Operation being secured; Permissions required to access the object",
+        "security_admin"
+      ],
+      "correct_answers": [
+        "Object and Operation being secured; Permissions required to access the object"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Security"
+    },
+    {
+      "id": 41,
+      "question": "Which icon would you double click, to expand and collapse the list of all Applications and Modules?",
+      "type": "single",
+      "options": [
+        "Star",
+        "Clock",
+        "Application",
+        "Funnel"
+      ],
+      "correct_answers": [
+        "Application"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Lists"
+    },
+    {
+      "id": 42,
+      "question": "A new service catalog item is being developed, but should only be visible to managers inside the HR Department. What method would you use to fulfill this requirement?",
+      "type": "single",
+      "options": [
+        "Specify the Dept_Mgr role on the catalog content block",
+        "Add the Department Manager group to the catalog item's user criteria",
+        "Add the Department Manager group to the catalog item's ACL",
+        "Only publish the item in the HR service catalog",
+        "Use a Dept_Mgr ACL on the HR service catalog"
+      ],
+      "correct_answers": [
+        "Add the Department Manager group to the catalog item's user criteria"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 43,
+      "question": "A user wants to create a set of filter conditions, where they want to show records which satisfy two conditions: ✑ Incidents where the state is Closed ✑ Incidents where Assignment Group is Network After clicking the Funnel icon, what should the user do?",
+      "type": "single",
+      "options": [
+        "Define the first condition; click AND button; define second condition; click Run",
+        "Define the first condition; click AND button; define second condition; press enter",
+        "Define the first condition; click OR button; define second condition; press enter",
+        "Define the first condition; click > icon on breadcrumb, define second condition; click Run",
+        "Define the first condition; click > icon on breadcrumb, define second condition; press enter"
+      ],
+      "correct_answers": [
+        "Define the first condition; click AND button; define second condition; click Run"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "UI Actions"
+    },
+    {
+      "id": 44,
+      "question": "Access Control rules are applied to a specific table, like the Incident table. What is the object name for a rule that is specific to the Incident table and the Major Incident field?",
+      "type": "single",
+      "options": [
+        "Incident.Major_Incident",
+        "incident=>major_incident",
+        "incident<=>major_incident",
+        "incident||major_incident",
+        "incident.major_incident"
+      ],
+      "correct_answers": [
+        "incident.major_incident"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Security"
+    },
+    {
+      "id": 45,
+      "question": "After finishing your work on High Security Settings, what do you do to return to normal admin security levels?",
+      "type": "single",
+      "options": [
+        "Select Normal role",
+        "Log out and back in",
+        "Use System Administration > Normal Security module",
+        "Select Global Update Set",
+        "End Impersonation"
+      ],
+      "correct_answers": [
+        "Select Normal role"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Security"
+    },
+    {
+      "id": 46,
+      "question": "A department manager asks an analyst to build some reports. Where do you recommend the analyst start?",
+      "type": "single",
+      "options": [
+        "Report Dashboard > Create New",
+        "Reports > Getting Started",
+        "Performance Analytics > Reports",
+        "Self-Service > Reports",
+        "Reports > Create New"
+      ],
+      "correct_answers": [
+        "Reports > Create New"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Reporting"
+    },
+    {
+      "id": 47,
+      "question": "What are the steps for applying an update set to an instance?",
+      "type": "single",
+      "options": [
+        "Retrieve, Preview, Commit",
+        "Specify, Transform, Apply",
+        "Retrieve, Assess, Apply",
+        "Get, Test, Push",
+        "Pull, Review, Push"
+      ],
+      "correct_answers": [
+        "Retrieve, Preview, Commit"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 48,
+      "question": "When importing spreadsheet data into ServiceNow, in which step does the data get written to the receiving table?",
+      "type": "single",
+      "options": [
+        "Run Transform",
+        "Run Import",
+        "Import Dataset",
+        "Execute Transform",
+        "Schedule Transform"
+      ],
+      "correct_answers": [
+        "Run Transform"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 49,
+      "question": "What would you do, on a list, if you wanted to show the records in groups, based on the column category? (Choose two.)",
+      "type": "multi",
+      "options": [
+        "On list Context Menu, select Group By > Category",
+        "On the Filter Menu, select Group By > Category",
+        "Click Group On icon, select Category",
+        "On Navigator Filter, type tablename.group.category and press enter",
+        "On the Category column title, click Context menu > Group By Category"
+      ],
+      "correct_answers": [
+        "On list Context Menu, select Group By > Category",
+        "On the Category column title, click Context menu > Group By Category"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "UI Actions"
+    },
+    {
+      "id": 50,
+      "question": "Which collaboration tool is available from the banner, using the bubble icon?",
+      "type": "single",
+      "options": [
+        "Now Messenger",
+        "Agent Chat",
+        "Connect Chat",
+        "Collaborate Now",
+        "Live Feed"
+      ],
+      "correct_answers": [
+        "Connect Chat"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "ServiceNow Platform"
+    },
+    {
+      "id": 51,
+      "question": "On the knowledge base record, which tab would you use to define which users are not able to write articles to the knowledge base?",
+      "type": "single",
+      "options": [
+        "Can Contribute",
+        "Cannot Author",
+        "Cannot Contribute",
+        "Cannot Write",
+        "Read Only"
+      ],
+      "correct_answers": [
+        "Cannot Contribute"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 52,
+      "question": "Categories in the knowledge base, by default, can be created and edited by which knowledge workers? (Choose two.)",
+      "type": "multi",
+      "options": [
+        "Knowledge Authors",
+        "Knowledge Contributors",
+        "Knowledge Controller",
+        "Knowledge Managers",
+        "Knowledge Category Managers",
+        "Knowledge Submitters",
+        "Knowledge Owners H. Knowledge Taxonomy Owner"
+      ],
+      "correct_answers": [
+        "Knowledge Managers",
+        "Knowledge Owners H. Knowledge Taxonomy Owner"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 53,
+      "question": "Which collaboration tool opens a sidebar and allows you to create new conversations with other ServiceNow users?",
+      "type": "single",
+      "options": [
+        "Skype Now",
+        "Collaborate Now",
+        "Agent Messenger",
+        "Agent Chat",
+        "Connect Chat"
+      ],
+      "correct_answers": [
+        "Connect Chat"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 54,
+      "question": "What module would you use if you wanted to view a list of all of the fields on the Incident table? (Choose two.)",
+      "type": "multi",
+      "options": [
+        "Tables & Columns",
+        "Dictionary",
+        "Data Class Manager",
+        "Dictionary Dashboard",
+        "Database View",
+        "Schema"
+      ],
+      "correct_answers": [
+        "Tables & Columns",
+        "Dictionary"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 55,
+      "question": "What component causes a flow to run after a record has been created or updated?",
+      "type": "single",
+      "options": [
+        "Date-based trigger",
+        "On-change trigger",
+        "Record-based trigger",
+        "Application-based trigger",
+        "Updated-date trigger"
+      ],
+      "correct_answers": [
+        "Record-based trigger"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 56,
+      "question": "A customer requests the following data quality measures be added: ✑ Incident numbers should be read only, on all lists and forms, for all users. ✑ Short Description field should be mandatory, on all records, across all applications, on Insert. Which type of policy would you use to meet this requirement?",
+      "type": "single",
+      "options": [
+        "Data Quality Policy",
+        "Dictionary Design Policy",
+        "UI Data Policy",
+        "UI Policy",
+        "Field Criteria Policy",
+        "Data Policy"
+      ],
+      "correct_answers": [
+        "Data Policy"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 57,
+      "question": "When building an extended table from a base table, which fields do you need to create? (Choose two.)",
+      "type": "multi",
+      "options": [
+        "The fields that are not in the base table.",
+        "The mandatory fields for the base table.",
+        "The fields that are specific to the extended table.",
+        "The reference fields for the base table."
+      ],
+      "correct_answers": [
+        "The fields that are not in the base table.",
+        "The fields that are specific to the extended table."
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 58,
+      "question": "As administrator, what must you do to access features of High Security Settings?",
+      "type": "single",
+      "options": [
+        "Impersonate Security Admin",
+        "Select Elevate Roles",
+        "Add security_admin role to your user account",
+        "Use System Administration > Elevate Roles module"
+      ],
+      "correct_answers": [
+        "Select Elevate Roles"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Security"
+    },
+    {
+      "id": 59,
+      "question": "How would you navigate to the Schema map for a table?",
+      "type": "single",
+      "options": [
+        "System Definition > Tables; Select Table; Go to Related links and click Show Schema Map",
+        "System Dictionary > Show Schema Map; Select Table",
+        "System Definition > Show Schema Map; Select Table",
+        "System Definition > Dictionary; Select Table; Go to Related links and click Show Schema Map"
+      ],
+      "correct_answers": [
+        "System Definition > Dictionary; Select Table; Go to Related links and click Show Schema Map"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 60,
+      "question": "What are examples of UI Actions relating to forms? (Choose three.)",
+      "type": "multi",
+      "options": [
+        "Form Columns",
+        "Form View",
+        "Form Buttons",
+        "Form Context Menu",
+        "Form Links"
+      ],
+      "correct_answers": [
+        "Form Buttons",
+        "Form Context Menu",
+        "Form Links"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "UI Actions"
+    },
+    {
+      "id": 61,
+      "question": "What setting allows users to view a Knowledge Base article even if they are not logged in?",
+      "type": "single",
+      "options": [
+        "The Public setting",
+        "The View All setting",
+        "The ESS role",
+        "The Allow All role"
+      ],
+      "correct_answers": [
+        "The Public setting"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 62,
+      "question": "When adding a related list to a form, you choose the related list from the list collector. What is an example of a related list you might see on the list collector? (Choose three.)",
+      "type": "multi",
+      "options": [
+        "Problem==Parent",
+        "HR Case->Parent",
+        "Catalog Task->Parent",
+        "Outage->Task number",
+        "Release Phase==Parent"
+      ],
+      "correct_answers": [
+        "HR Case->Parent",
+        "Catalog Task->Parent",
+        "Outage->Task number"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Lists"
+    },
+    {
+      "id": 63,
+      "question": "How is the ServiceNow platform set up so that Administrators can easily configure their instances to send an email at the end of an upgrade?",
+      "type": "single",
+      "options": [
+        "Administrators can update the email notification named \"System Upgraded\" in the System Logs module by adding the appropriate User to receive it.",
+        "Administrators can update the email notification named \"System Upgraded\" in the Notifications module by adding the appropriate User to receive it.",
+        "Administrators can write a Client Script to send out an email to the Administrator when an Update is complete.",
+        "Administrators can write a Business Rule to send out an email to the Administrator when an Update is complete."
+      ],
+      "correct_answers": [
+        "Administrators can update the email notification named \"System Upgraded\" in the Notifications module by adding the appropriate User to receive it."
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 64,
+      "question": "A customer wants to be able to identify and track components of their infrastructure that support their eCommerce service. What ServiceNow products could support this requirement? (Choose three.)",
+      "type": "multi",
+      "options": [
+        "Asset Management",
+        "Discovery",
+        "Configuration Management (CMDB)",
+        "Service Mapping",
+        "Performance Analytics"
+      ],
+      "correct_answers": [
+        "Asset Management",
+        "Discovery",
+        "Service Mapping"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "ServiceNow Platform"
+    },
+    {
+      "id": 65,
+      "question": "For your implementation, the following tables are extended from each other: • Incident table is extended from Task table. • Super Incident table is extended from Incident table. In this situation, which table(s) are Parent, Child and Base tables? (Choose five.)",
+      "type": "multi",
+      "options": [
+        "Super Incident table is a Parent table",
+        "Incident table is a Child table",
+        "Super Incident table is a Base table",
+        "Incident table is a Base table",
+        "Task table is a Child table",
+        "Incident table is a Parent table",
+        "Super Incident table is a Child table",
+        "Task table is a Parent table",
+        "Task table is a Base table"
+      ],
+      "correct_answers": [
+        "Incident table is a Child table",
+        "Incident table is a Parent table",
+        "Super Incident table is a Child table",
+        "Task table is a Parent table",
+        "Task table is a Base table"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 66,
+      "question": "When selecting the Target table for an import, which tables can you select? (Choose three.)",
+      "type": "multi",
+      "options": [
+        "Tables outside of ServiceNow",
+        "Tables within the global scope",
+        "Related tables, using Dot Walk",
+        "Tables which allow write access to other applications",
+        "Tables within the existing application scope"
+      ],
+      "correct_answers": [
+        "Tables within the global scope",
+        "Tables which allow write access to other applications",
+        "Tables within the existing application scope"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 67,
+      "question": "When you set a policy that is applied to all data entered into the platform (UI, Import Sets, or Web Services), where does this policy run by default?",
+      "type": "single",
+      "options": [
+        "Client",
+        "Network",
+        "Browser",
+        "Server"
+      ],
+      "correct_answers": [
+        "Server"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 68,
+      "question": "On what part of the ServiceNow instance, would you find the option to Impersonate User?",
+      "type": "single",
+      "options": [
+        "User Menu",
+        "Content Fame",
+        "Application Navigator",
+        "Module"
+      ],
+      "correct_answers": [
+        "User Menu"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 69,
+      "question": "Which feature helps to automatically allocate a critical, high-priority, service request to the appropriate assignment group or team member?",
+      "type": "single",
+      "options": [
+        "Assignment Rule",
+        "User Policy",
+        "Predictive Intelligence",
+        "UI Policy"
+      ],
+      "correct_answers": [
+        "Assignment Rule"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 70,
+      "question": "You are editing a new incident record and would like the \"Save\" button to be located on the Form header. Which action would need to be taken for that button to appear?",
+      "type": "single",
+      "options": [
+        "Context Menu > Form Design > add the “Save” button.",
+        "All > System Properties > UI Properties > Turn on the “glide.ui.advanced” property.",
+        "All > System Properties > UI Properties > Turn on the “Save” button.",
+        "Context Meru > Form Layout > add the “Save” button."
+      ],
+      "correct_answers": [
+        "All > System Properties > UI Properties > Turn on the “Save” button."
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "UI Actions"
+    },
+    {
+      "id": 71,
+      "question": "Which features ensures data consistency while importing data using import sets and web services?",
+      "type": "multi",
+      "options": [
+        "UI Policy",
+        "Data Policy",
+        "Business Rule",
+        "Client Script",
+        "CSDM"
+      ],
+      "correct_answers": [
+        "Data Policy",
+        "Business Rule"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 72,
+      "question": "You are looking at a list of Active Incidents. You want to exclude Incidents with the state of Resolved. How might you do that?",
+      "type": "single",
+      "options": [
+        "On Search, select State, type not Resolved, press enter",
+        "On State column title, right-click, select Filter Out > Resolved",
+        "On the list of records, locate and right-click on the Resolved value, select Filter Out",
+        "On the list of records, locate and right-click on the Resolved value, select Exclude",
+        "Click Funnel icon, click AND, Select Resolved, is Not, State, click Run"
+      ],
+      "correct_answers": [
+        "On the list of records, locate and right-click on the Resolved value, select Filter Out"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Lists"
+    },
+    {
+      "id": 73,
+      "question": "Roles can inherit permissions from other roles. Which role inherits all of the permissions of the catalog role, and the user_criteria_admin role, plus has permissions to create Items and Services?",
+      "type": "single",
+      "options": [
+        "Sys Admin [sys_admin]",
+        "Catalog Admin [catalog_admin]",
+        "Catalog Author [sn_catalog_write]",
+        "Item Admin [sn_item_admin]"
+      ],
+      "correct_answers": [
+        "Catalog Admin [catalog_admin]"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Security"
+    },
+    {
+      "id": 74,
+      "question": "What component of the ServiceNow infrastructure defines every table and field in the system?",
+      "type": "single",
+      "options": [
+        "Schema",
+        "Field Map",
+        "Table Class Manager",
+        "Dictionary",
+        "Data Atlas"
+      ],
+      "correct_answers": [
+        "Dictionary"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 75,
+      "question": "Which data consistency settings can be achieved using UI Policy? (Choose three.)",
+      "type": "multi",
+      "options": [
+        "Setting fields to accept the data in an expected format",
+        "Setting fields to accept the data with ‘n’ number of characters",
+        "Setting fields hidden",
+        "Settings fields read-only",
+        "Setting fields mandatory"
+      ],
+      "correct_answers": [
+        "Setting fields hidden",
+        "Settings fields read-only",
+        "Setting fields mandatory"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 76,
+      "question": "What action will allow you to personalize layouts of columns in a list?",
+      "type": "single",
+      "options": [
+        "Context Menu > View > Personalize",
+        "Click Gear Icon > Personalize window options > Select the appropriate columns",
+        "Select the column to be personalized and right at the header > Choose the options to personalize",
+        "Select the column to be personalized > Click Edit icon (Pencil) > Choose the options to personalize"
+      ],
+      "correct_answers": [
+        "Click Gear Icon > Personalize window options > Select the appropriate columns"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Lists"
+    },
+    {
+      "id": 77,
+      "question": "An order for new office equipment has been placed through the Service Catalog. How would you view the lists of requests after the orders have been placed?",
+      "type": "single",
+      "options": [
+        "All > Tables and Columns > Tasks",
+        "In the Navigation Filter, type “requests.list\" and press the Enter key",
+        "All > Service Catalog > Requests",
+        "All > Service Catalog > Open Records > Items"
+      ],
+      "correct_answers": [
+        "All > Service Catalog > Requests"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 78,
+      "question": "Which path would you take to access the table configuration page from a form?",
+      "type": "single",
+      "options": [
+        "The Form Context menu > View > Show Table",
+        "The Form Context menu > View > Table",
+        "The Form Context menu > Configure > Dictionary",
+        "The Form Context menu > Configure > Table"
+      ],
+      "correct_answers": [
+        "The Form Context menu > Configure > Table"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 79,
+      "question": "Which admin role is required to make changes to High Security Settings?",
+      "type": "multi",
+      "options": [
+        "high_sec_admin",
+        "sn_acl_admin",
+        "admin",
+        "security_admin What is the most common role that has access to almost all platform features, functions, and data?",
+        "Super User [sn_super_user]",
+        "Security Admin [securty_admin]",
+        "System Administrator [admin]",
+        "Base Admin [base_admin]",
+        "System Manager [sys_manager]"
+      ],
+      "correct_answers": [
+        "admin",
+        "security_admin What is the most common role that has access to almost all platform features, functions, and data?",
+        "System Administrator [admin]",
+        "Base Admin [base_admin]"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Security"
+    },
+    {
+      "id": 80,
+      "question": "What do you click when you have made modifications to your report, and you want to see the results without saving?",
+      "type": "single",
+      "options": [
+        "Preview",
+        "Test",
+        "Run",
+        "Try It",
+        "Execute"
+      ],
+      "correct_answers": [
+        "Run"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Reporting"
+    },
+    {
+      "id": 81,
+      "question": "What module do you use to access the reports that are available to you?",
+      "type": "single",
+      "options": [
+        "Self-Service > My Reports",
+        "Self-Service > My Dashboards",
+        "Reports > View / Run",
+        "Reports > Homepage",
+        "Reports > Overview"
+      ],
+      "correct_answers": [
+        "Reports > View / Run"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Reporting"
+    },
+    {
+      "id": 82,
+      "question": "Which ServiceNow utility provides a modern interactive graphical interface to visualize configuration items and their relationships?",
+      "type": "single",
+      "options": [
+        "Flow Design",
+        "CI Class Map",
+        "Dependency View",
+        "Business Service Map"
+      ],
+      "correct_answers": [
+        "Dependency View"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 83,
+      "question": "On the knowledge base record, which tab would you use to define which users are able to write articles to the knowledge base?",
+      "type": "single",
+      "options": [
+        "Can Contribute",
+        "Cannot Author",
+        "Can Read",
+        "Can Write",
+        "Can Author"
+      ],
+      "correct_answers": [
+        "Can Contribute"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 84,
+      "question": "Which module would you use to customize your instances banner image, text and colors?",
+      "type": "single",
+      "options": [
+        "System UI > UI Pages > Branding",
+        "Service Portal > Portals > Branding",
+        "System Properties > Basic Configuration UI16",
+        "System Properties > Branding",
+        "Homepage Admin > Pages > Branding Part II"
+      ],
+      "correct_answers": [
+        "System Properties > Basic Configuration UI16"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "ServiceNow Platform"
+    },
+    {
+      "id": 85,
+      "question": "Which module is used as the first step for importing data?",
+      "type": "single",
+      "options": [
+        "Coalesce Data",
+        "Transform Data",
+        "Import Data",
+        "Load Data"
+      ],
+      "correct_answers": [
+        "Load Data"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 86,
+      "question": "While showing a customer their incident form, they ask to change the Priority values to display their internal terminology P1, P2, P3, P4. They want it to be consistent across all Tasks. How would you do that? Right click on Priority and select what?",
+      "type": "single",
+      "options": [
+        "Configure Lists",
+        "Show Options",
+        "Configure Task",
+        "Show Choices",
+        "Show Choice List",
+        "Configure Options"
+      ],
+      "correct_answers": [
+        "Show Choices"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "ServiceNow Platform"
+    },
+    {
+      "id": 87,
+      "question": "When designing a flow, how do you reference data from a record, in that flow?",
+      "type": "single",
+      "options": [
+        "Drag the table icon onto the flow definition",
+        "Use the condition builder to specify the desired values",
+        "Specify the source table on the data pill related list",
+        "Drag the data pill onto the flow definition",
+        "Add the table reference using the slush bucket"
+      ],
+      "correct_answers": [
+        "Add the table reference using the slush bucket"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 88,
+      "question": "From a form, what would you click to add additional fields to the form? (Choose two.)",
+      "type": "multi",
+      "options": [
+        "Context Menu > Form > Layout",
+        "Context Menu > Configure > Form Layout",
+        "Context Menu > Configure > Form Design",
+        "Right click on header > Add > Field",
+        "Context Menu > Form > Designer",
+        "Right click on header > Configure > UX Dashboard"
+      ],
+      "correct_answers": [
+        "Context Menu > Configure > Form Layout",
+        "Context Menu > Configure > Form Design"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 89,
+      "question": "On a Form header, what is the three bar icon called?",
+      "type": "single",
+      "options": [
+        "Pancake icon",
+        "Additional Actions or Context Menu",
+        "Hamburger icon",
+        "Cake icon"
+      ],
+      "correct_answers": [
+        "Hamburger icon"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "ServiceNow Platform"
+    },
+    {
+      "id": 90,
+      "question": "When impersonating a user for testing purposes, what is the best way to return the instance, logged in with your user account?",
+      "type": "single",
+      "options": [
+        "Turn your computer off and on again",
+        "Clear browser cache",
+        "End Impersonation",
+        "Log out and back in"
+      ],
+      "correct_answers": [
+        "End Impersonation"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 91,
+      "question": "On a filter condition, which component is always a choice list?",
+      "type": "single",
+      "options": [
+        "Operator",
+        "Filter Criteria",
+        "Operation",
+        "Match Criteria"
+      ],
+      "correct_answers": [
+        "Operator"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Lists"
+    },
+    {
+      "id": 92,
+      "question": "A user is complaining that they are seeing a blank page, when they click Create New, from your custom Inventory application. You have confirmed that they can see the Inventory application, and the Create New module on the application navigator. What could be the cause of this issue?",
+      "type": "single",
+      "options": [
+        "Create New module has a broken link",
+        "Known intermittent issue with UI15",
+        "User should be using Chrome instead of Explorer for their browser",
+        "User has read role, but not the write role on the Inventory table",
+        "User session has timed out"
+      ],
+      "correct_answers": [
+        "User has read role, but not the write role on the Inventory table"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Security"
+    },
+    {
+      "id": 93,
+      "question": "Your customer requires that they be able to monitor which users are performing impersonations in their instance. What would you do to meet that requirement?",
+      "type": "single",
+      "options": [
+        "Add the role Log Write [sn_log_write] to the Impersonator Group",
+        "Create user update set for impersonation tracking",
+        "Activate the glide.sys.log_impersonation prop",
+        "From User icon, select Elevate Roles",
+        "On the Impersonator role record, right click and select Create Log"
+      ],
+      "correct_answers": [
+        "Activate the glide.sys.log_impersonation prop"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 94,
+      "question": "What type of field has a drop down list, from which you can pick from pre-defined options?",
+      "type": "single",
+      "options": [
+        "Choice",
+        "Picker",
+        "Drop down",
+        "Option"
+      ],
+      "correct_answers": [
+        "Choice"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 95,
+      "question": "What are benefits of assigning work tasks to a group, rather than to an individual? (Choose four.)",
+      "type": "multi",
+      "options": [
+        "Group members can choose their tasks from My Groups Work",
+        "Groups can assign tasks to users based on on-call schedules",
+        "Site support members can pick tasks, based on Location",
+        "Groups can assign tasks to users based on skills",
+        "Group members can avoid tasks, which are nearing SLA breach",
+        "Groups can assign tasks to users based on availability"
+      ],
+      "correct_answers": [
+        "Group members can choose their tasks from My Groups Work",
+        "Groups can assign tasks to users based on on-call schedules",
+        "Groups can assign tasks to users based on skills",
+        "Groups can assign tasks to users based on availability"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 96,
+      "question": "What is the result of the order in which access controls are evaluated?",
+      "type": "single",
+      "options": [
+        "Ensures user has access to the fields in a table, before considering their access to the table",
+        "Ensures user can get to work as quickly as possible",
+        "Ensures user has access to the application, before evaluating access to a module within the application",
+        "Ensures user has access to a table, before evaluating access to a field in the table"
+      ],
+      "correct_answers": [
+        "Ensures user has access to a table, before evaluating access to a field in the table"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Security"
+    },
+    {
+      "id": 97,
+      "question": "Which tool graphically displays an infrastructure view for a configuration item (CI) and its relationship with other CIs?",
+      "type": "single",
+      "options": [
+        "Schema Map",
+        "Dependency View",
+        "Dependency Map",
+        "Database View"
+      ],
+      "correct_answers": [
+        "Dependency View"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 98,
+      "question": "What are the main components of the Form Design interface? (Choose three.)",
+      "type": "multi",
+      "options": [
+        "Field Layout",
+        "Page Header",
+        "Field Navigator",
+        "Field Picker",
+        "Form Layout"
+      ],
+      "correct_answers": [
+        "Field Navigator",
+        "Field Picker",
+        "Form Layout"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 99,
+      "question": "How would you define an Access Control, to allow a user with itil role to have permission to create incident records?",
+      "type": "single",
+      "options": [
+        "Name: incident.None; Operation: create; Role: itil",
+        "Name: incident.Any; Operation: write; Permission: itil",
+        "Name: incident:*; Permission: write; Role: itil",
+        "Name: incident.None; Permission: create; Role: itil",
+        "Name: incident:*;Operation: write; Permission: itil"
+      ],
+      "correct_answers": [
+        "Name: incident.None; Operation: create; Role: itil"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Security"
+    },
+    {
+      "id": 100,
+      "question": "What Service Catalog feature do you use to organize items into logical groups?",
+      "type": "single",
+      "options": [
+        "Categories",
+        "Variable Sets",
+        "Sections",
+        "Catalog items"
+      ],
+      "correct_answers": [
+        "Categories"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 101,
+      "question": "When creating a new notification, what must you define? (Choose three.)",
+      "type": "multi",
+      "options": [
+        "The associated knowledge base",
+        "Settings for handing inactive user accounts",
+        "Under what conditions is the notification sent",
+        "Who receives the notification",
+        "What the content of the notification"
+      ],
+      "correct_answers": [
+        "Under what conditions is the notification sent",
+        "Who receives the notification",
+        "What the content of the notification"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Notifications"
+    },
+    {
+      "id": 102,
+      "question": "The ServiceNow platform supports a wide variety of plug-and-play applications. You can choose from the included workflows of build your own workflow: Which of these workflows are included in the platform? (Choose three.)",
+      "type": "multi",
+      "options": [
+        "Federal Workflows",
+        "Customer Workflows",
+        "Infrastructure Workflows",
+        "Manufacturing Workflows",
+        "Employee Workflows",
+        "IT Workflows"
+      ],
+      "correct_answers": [
+        "Customer Workflows",
+        "Employee Workflows",
+        "IT Workflows"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 103,
+      "question": "When using the Data Pill Picker, use which keys to dot-walk to fields in other tables?",
+      "type": "single",
+      "options": [
+        "Plus, Minus",
+        "Ctrl <, Ctrl >",
+        "Arrows",
+        "Ctrl C, Ctrl V",
+        "Shift F4, Shift F5"
+      ],
+      "correct_answers": [
+        "Arrows"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 104,
+      "question": "What instance resource allows you to access guided tours, information about actions, and instructions on how to use inputs and outputs in your flow?",
+      "type": "single",
+      "options": [
+        "Docs",
+        "Community",
+        "Help Panel (question mark icon)",
+        "Wiki"
+      ],
+      "correct_answers": [
+        "Help Panel (question mark icon)"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 105,
+      "question": "The Report Designer contains different sections for configuring your report. Which section is used to specify grouping and calculations to be run against the data?",
+      "type": "single",
+      "options": [
+        "Style",
+        "Group by",
+        "Configure",
+        "Format",
+        "Data"
+      ],
+      "correct_answers": [
+        "Configure"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Reporting"
+    },
+    {
+      "id": 106,
+      "question": "What icon do you use to change the icon and color on a Favorite?",
+      "type": "single",
+      "options": [
+        "Clock",
+        "Pencil",
+        "Triangle",
+        "Star"
+      ],
+      "correct_answers": [
+        "Triangle"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Favorites"
+    },
+    {
+      "id": 107,
+      "question": "You have heard about a new application released by ServiceNow. You want to try it out, to see if it might be useful for your company's ServiceNow implementation. What would be the best way to get hands-on experience with the new application?",
+      "type": "single",
+      "options": [
+        "Search the wiki for the sales demo request form",
+        "Check the latest release notes at docs servicenow.com",
+        "Activate the application plug in, on your personal dev instance",
+        "Activate the application plug in, on your company's production instance."
+      ],
+      "correct_answers": [
+        "Activate the application plug in, on your personal dev instance"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "ServiceNow Platform"
+    },
+    {
+      "id": 108,
+      "question": "When looking at a long list of records, you want to quickly filter, to show only those which have Short Description containing email. How might you do that?",
+      "type": "single",
+      "options": [
+        "Click List Magnifier to expand column search, on Short Description, type email, click enter",
+        "On Search box, select text, type email, click enter",
+        "Click List Magnifier to expand column search, on Short Description, type *email, click enter",
+        "Click List Magnifier to expand column search, on Short Description, type %email, click enter"
+      ],
+      "correct_answers": [
+        "Click List Magnifier to expand column search, on Short Description, type *email, click enter"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Notifications"
+    },
+    {
+      "id": 109,
+      "question": "When importing spreadsheet data into ServiceNow, what is the first step in the process?",
+      "type": "single",
+      "options": [
+        "Run Data Scrubber",
+        "Set Coalesce",
+        "Select Import Set",
+        "Load Data",
+        "Define Data Source"
+      ],
+      "correct_answers": [
+        "Define Data Source"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 110,
+      "question": "Tables may be set up with Many to Many relationships. What is a classic example of a scenario where the tables would have many to many relationships?",
+      "type": "single",
+      "options": [
+        "Vendors can sell multiple products; and products can be sold by multiple vendors.",
+        "A Task can trigger many Workflows; and a Workflow can trigger many Tasks.",
+        "Requests can contain many Items; and Items can be any item from the catalog.",
+        "A Configuration Item can belong to multiple Classes, and Classes can contain multiple Configuration Items."
+      ],
+      "correct_answers": [
+        "Vendors can sell multiple products; and products can be sold by multiple vendors."
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 111,
+      "question": "On the CI Dependency View, what enables you to trace from an infrastructure item, like a Server, to the Services that are dependent on that Server?",
+      "type": "single",
+      "options": [
+        "Automapping Utility",
+        "Relationships",
+        "Service Tracer",
+        "Transform Map"
+      ],
+      "correct_answers": [
+        "Relationships"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 112,
+      "question": "From a related list, what would a user click to personalize the layout of the columns?",
+      "type": "single",
+      "options": [
+        "Gear",
+        "Context Menu",
+        "Pencil",
+        "Magnifier"
+      ],
+      "correct_answers": [
+        "Context Menu"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "UI Actions"
+    },
+    {
+      "id": 113,
+      "question": "What access does a user need to be able to import articles to a knowledge base?",
+      "type": "single",
+      "options": [
+        "sn_knowledge_import",
+        "sn_knowledge_contribute",
+        "Can contribute",
+        "Can import"
+      ],
+      "correct_answers": [
+        "Can contribute"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 114,
+      "question": "What are the steps for importing data using an import set?",
+      "type": "single",
+      "options": [
+        "Select source file; Run automap; Transform data; Clean up target table",
+        "Identity source; Import transform map; Run transformer, Verify import",
+        "Setup LDAP; Test map; Create update set; Run import; Apply update set",
+        "Load the data; Create transform map; Transform data; Clean up import table"
+      ],
+      "correct_answers": [
+        "Load the data; Create transform map; Transform data; Clean up import table"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 115,
+      "question": "Which one of the following describes the primary operations performed against tables in the ServiceNow platform?",
+      "type": "single",
+      "options": [
+        "Create, Read, Upload, Delete",
+        "Capture, Rate, Write, Develop",
+        "Create, Rate, Update, Delete",
+        "Create, Read, Write, Delete"
+      ],
+      "correct_answers": [
+        "Create, Read, Write, Delete"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 116,
+      "question": "How is a user defined in ServiceNow?",
+      "type": "single",
+      "options": [
+        "A user is a record stored in the Profile [sys_user_profile] table",
+        "A user is a record stored in the User [sys_user] table",
+        "A user is a record stored in the User Preference [sys_user_preference] table",
+        "A user is a field in the LDAP integration"
+      ],
+      "correct_answers": [
+        "A user is a record stored in the User [sys_user] table"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Tables"
+    },
+    {
+      "id": 117,
+      "question": "Which ServiceNow utility gives a Service Desk agent the ability to trace from a Service having an issue, to see which CIs supporting that service have active issues?",
+      "type": "single",
+      "options": [
+        "CI Dependency View",
+        "Event Management Homepage",
+        "Service Dashboard",
+        "CI Health Dashboard"
+      ],
+      "correct_answers": [
+        "CI Dependency View"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 118,
+      "question": "On what part of the ServiceNow instance, would you find the option to access applications, like Incident Management?",
+      "type": "single",
+      "options": [
+        "Application Navigator",
+        "Service Desk Homepage",
+        "Self Service Module",
+        "Favorites"
+      ],
+      "correct_answers": [
+        "Application Navigator"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "ServiceNow Platform"
+    },
+    {
+      "id": 119,
+      "question": "While on an Incident record, how would you add a Tag for \"Special Handling\" to the record?",
+      "type": "single",
+      "options": [
+        "Click on the Context menu, select Add Tag, type Special Handling, press enter",
+        "Click on the More options (...) icon, click Add Tag, type Special Handling, press enter",
+        "On the Tag field, select Special Handling from the choice list",
+        "On the Special Handling field, check the box"
+      ],
+      "correct_answers": [
+        "Click on the More options (...) icon, click Add Tag, type Special Handling, press enter"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "ServiceNow Platform"
+    },
+    {
+      "id": 120,
+      "question": "Many actions are included with flow designer, what are some frequently used core actions? (Choose four.)",
+      "type": "multi",
+      "options": [
+        "Look for Update",
+        "Create Record",
+        "Ask for Approval",
+        "Look Up Record",
+        "Wait for Condition",
+        "Wait for Match"
+      ],
+      "correct_answers": [
+        "Create Record",
+        "Ask for Approval",
+        "Look Up Record",
+        "Wait for Condition"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 121,
+      "question": "What role enables someone to authorize a request, with no other permissions on the platform?",
+      "type": "single",
+      "options": [
+        "Approval Group [approval_group]",
+        "Authorize [authorize_user]",
+        "Reviewer [reviewer_user]",
+        "Verification [verify_user]",
+        "Approver [approver_user]"
+      ],
+      "correct_answers": [
+        "Approver [approver_user]"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Security"
+    },
+    {
+      "id": 122,
+      "question": "When a custom table is created, which access control rules are automatically created? (Choose four.)",
+      "type": "multi",
+      "options": [
+        "create",
+        "delete",
+        "execute",
+        "update",
+        "read",
+        "write"
+      ],
+      "correct_answers": [
+        "create",
+        "delete",
+        "read",
+        "write"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "Security"
+    },
+    {
+      "id": 123,
+      "question": "Which banner icon do you use to change your personal system settings, like your instance color scheme?",
+      "type": "single",
+      "options": [
+        "Magnifier",
+        "Question mark",
+        "Gear",
+        "Chat bubbles"
+      ],
+      "correct_answers": [
+        "Gear"
+      ],
+      "explanation": "Answer extracted from the highlighted correction PDF.",
+      "domain": "ServiceNow Platform"
+    }
+  ]
+}

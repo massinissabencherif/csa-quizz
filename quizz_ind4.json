@@ -1,0 +1,1237 @@
+{
+  "title": "Quizz IND 4 - ServiceNow CSA Zurich 2026",
+  "description": "77 questions uniques extraites des captures du dossier quizz ind 4. Deux captures etaient des doublons ou une capture partielle sans reponse visible.",
+  "total_questions": 77,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Where would you create the order guide choices/questions (e.g., department)?",
+      "type": "single",
+      "options": [
+        "Go to the order guide and go to the variables section.",
+        "Go to social it > feed administration",
+        "System properties > css",
+        "None of the above"
+      ],
+      "correct_answers": [
+        "Go to the order guide and go to the variables section."
+      ],
+      "explanation": "Order guide questions and choices are configured through variables on the order guide.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 2,
+      "question": "How to capture workflow in update sets?",
+      "type": "single",
+      "options": [
+        "Create",
+        "Checkout",
+        "Validate",
+        "Publish"
+      ],
+      "correct_answers": [
+        "Publish"
+      ],
+      "explanation": "Publishing the workflow captures the workflow changes for movement through update sets.",
+      "domain": "Workflow"
+    },
+    {
+      "id": 3,
+      "question": "What is an access control?",
+      "type": "single",
+      "options": [
+        "It is a security rule defined and set at the row level and the column level, and it is executed when attempting to access any ServiceNow table",
+        "It is a security rule defined and set on field level, and it is executed when attempting to access any ServiceNow record",
+        "Access control is a role provided out of the box in ServiceNow.",
+        "All of the above"
+      ],
+      "correct_answers": [
+        "It is a security rule defined and set at the row level and the column level, and it is executed when attempting to access any ServiceNow table"
+      ],
+      "explanation": "Access controls define security at table/row and field/column levels.",
+      "domain": "Security"
+    },
+    {
+      "id": 4,
+      "question": "Inbound action can be used to: (Select all that apply)",
+      "type": "multi",
+      "options": [
+        "Parse Email",
+        "Modify records",
+        "Schedule a job",
+        "Create Records"
+      ],
+      "correct_answers": [
+        "Parse Email",
+        "Modify records",
+        "Create Records"
+      ],
+      "explanation": "Inbound email actions parse incoming email and can create or modify records.",
+      "domain": "Inbound Email Actions"
+    },
+    {
+      "id": 5,
+      "question": "What is a data policy?",
+      "type": "single",
+      "options": [
+        "Enables admins to set mandatory and read only states for fields and can enforce data consistency across applications. You can set import data as read only, e.g., user info",
+        "It's the control record of the table and determines whether the table will be audited, default sorting, attributes of table and how it will behave when it is a reference field",
+        "It's a series of tables that contain all the assets and business services controlled by your company as well as their configuration",
+        "All the above"
+      ],
+      "correct_answers": [
+        "Enables admins to set mandatory and read only states for fields and can enforce data consistency across applications. You can set import data as read only, e.g., user info"
+      ],
+      "explanation": "Data policies enforce mandatory and read-only rules for data across the platform.",
+      "domain": "Data Policies"
+    },
+    {
+      "id": 6,
+      "question": "What is a UI policy?",
+      "type": "single",
+      "options": [
+        "Its a required field that requires a value",
+        "It's a rule that applies to a form to dynamically change the ways the fields behave in a form",
+        "It's a script that applies to a form to dynamically change form information or the form itself"
+      ],
+      "correct_answers": [
+        "It's a rule that applies to a form to dynamically change the ways the fields behave in a form"
+      ],
+      "explanation": "UI policies dynamically control field behavior on forms.",
+      "domain": "UI Policies"
+    },
+    {
+      "id": 7,
+      "question": "Where would you go to start an import set?",
+      "type": "single",
+      "options": [
+        "System Import Sets > Import sets",
+        "System Definition > Import sets",
+        "System properties > Import Sets",
+        "System Import Sets > Load Data"
+      ],
+      "correct_answers": [
+        "System Import Sets > Load Data"
+      ],
+      "explanation": "The Load Data module starts the import set process.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 8,
+      "question": "What gets skipped during a major upgrade?",
+      "type": "single",
+      "options": [
+        "Read only data of a form that is not editable",
+        "All system features, applications, functions, and data",
+        "Any record that has been altered from the base state. The upgrade app looks at the customer update table (e.g., sys_update_xml)",
+        "All the above"
+      ],
+      "correct_answers": [
+        "Any record that has been altered from the base state. The upgrade app looks at the customer update table (e.g., sys_update_xml)"
+      ],
+      "explanation": "Customized records can be skipped during upgrade review to avoid overwriting local changes.",
+      "domain": "Upgrades"
+    },
+    {
+      "id": 9,
+      "question": "Which of the following can be an example of Out Of The Box table?",
+      "type": "single",
+      "options": [
+        "u_incident",
+        "incident",
+        "x_u123_incident",
+        "u_movie"
+      ],
+      "correct_answers": [
+        "incident"
+      ],
+      "explanation": "The incident table is provided out of the box by ServiceNow.",
+      "domain": "Tables"
+    },
+    {
+      "id": 10,
+      "question": "Which among the following is true regarding UI Policies?",
+      "type": "single",
+      "options": [
+        "They run only on server side",
+        "All the UI Policies of task table are not extended by the incident table",
+        "Based on the condition, it can be decided when to make it visible/hidden",
+        "They run on the cloud side"
+      ],
+      "correct_answers": [
+        "Based on the condition, it can be decided when to make it visible/hidden"
+      ],
+      "explanation": "UI Policies use conditions to control visibility and field behavior.",
+      "domain": "UI Policies"
+    },
+    {
+      "id": 11,
+      "question": "ACLs can be defined in what many ways?",
+      "type": "single",
+      "options": [
+        "Conditional Expressions",
+        "Scripts",
+        "Roles",
+        "All of the above"
+      ],
+      "correct_answers": [
+        "All of the above"
+      ],
+      "explanation": "ACLs can use roles, conditions, and scripts.",
+      "domain": "Security"
+    },
+    {
+      "id": 12,
+      "question": "Like business rules, notifications can be created when a record is inserted or updated.",
+      "type": "single",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "correct_answers": [
+        "TRUE"
+      ],
+      "explanation": "Notifications can be triggered by record insert or update events.",
+      "domain": "Notifications"
+    },
+    {
+      "id": 13,
+      "question": "What is SLM?",
+      "type": "single",
+      "options": [
+        "Service Level Management",
+        "Server Limit Management",
+        "Service Line Management",
+        "None of the above"
+      ],
+      "correct_answers": [
+        "Service Level Management"
+      ],
+      "explanation": "SLM stands for Service Level Management.",
+      "domain": "Service Level Management"
+    },
+    {
+      "id": 14,
+      "question": "Where would you go to create an order guide?",
+      "type": "single",
+      "options": [
+        "System properties > css",
+        "Service catalog > catalog definition > order guides and click new",
+        "Go to system definition > choice list"
+      ],
+      "correct_answers": [
+        "Service catalog > catalog definition > order guides and click new"
+      ],
+      "explanation": "Order guides are created from the Service Catalog catalog definition area.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 15,
+      "question": "Multiple Choice, Single Text, and select Box are what type of elements in ServiceNow?",
+      "type": "single",
+      "options": [
+        "Related Lists",
+        "Request Types",
+        "Order Guides",
+        "Variable Types"
+      ],
+      "correct_answers": [
+        "Variable Types"
+      ],
+      "explanation": "Multiple Choice, Single Text, and Select Box are catalog variable types.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 16,
+      "question": "An ACL is _ type of security.",
+      "type": "single",
+      "options": [
+        "Physical",
+        "Barrier",
+        "Compliance",
+        "Contextual"
+      ],
+      "correct_answers": [
+        "Contextual"
+      ],
+      "explanation": "ACLs provide contextual security based on records, fields, roles, conditions, and scripts.",
+      "domain": "Security"
+    },
+    {
+      "id": 17,
+      "question": "What is the correct sequence of the steps of a Knowledge article?",
+      "type": "single",
+      "options": [
+        "Review, Draft, Publish",
+        "Draft, Review, Publish, Retire",
+        "Draft, Review, Publish, Delete",
+        "Draft, Publish, Retire"
+      ],
+      "correct_answers": [
+        "Draft, Review, Publish, Retire"
+      ],
+      "explanation": "The marked lifecycle sequence is Draft, Review, Publish, Retire.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 18,
+      "question": "The upgrade history module helps an admin locate and resolve upgrade conflicts by reverting customization to the base version if necessary.",
+      "type": "single",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "correct_answers": [
+        "TRUE"
+      ],
+      "explanation": "Upgrade history helps administrators review and resolve upgrade conflicts.",
+      "domain": "Upgrades"
+    },
+    {
+      "id": 19,
+      "question": "What are update sets?",
+      "type": "single",
+      "options": [
+        "History of upgrades",
+        "Customization that can be moved from 1 instance to another",
+        "Groups items Together",
+        "All the above"
+      ],
+      "correct_answers": [
+        "Customization that can be moved from 1 instance to another"
+      ],
+      "explanation": "Update sets package configuration customizations for movement between instances.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 20,
+      "question": "How do you change the sort sequence of fields or task? (select options which are correct)",
+      "type": "multi",
+      "options": [
+        "Modify the order field",
+        "Make changes by clicking on the gear icon",
+        "None of the above"
+      ],
+      "correct_answers": [
+        "Modify the order field",
+        "Make changes by clicking on the gear icon"
+      ],
+      "explanation": "Field order can be changed using the order field or by personalizing the layout through the gear icon.",
+      "domain": "Lists"
+    },
+    {
+      "id": 21,
+      "question": "In service catalog application, which module is used for creating items?",
+      "type": "single",
+      "options": [
+        "Items",
+        "Maintain Category",
+        "Maintain Dynamic Categories",
+        "Maintain Items"
+      ],
+      "correct_answers": [
+        "Maintain Items"
+      ],
+      "explanation": "Catalog items are created and managed through Maintain Items.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 22,
+      "question": "How do you enhance homepage performance in case of gauges? To diagnose problems and improve homepage performance, administration can: (Select all that Apply)",
+      "type": "multi",
+      "options": [
+        "Turn on homepage debugging",
+        "Troubleshoot slow dashboards",
+        "Parallel homepage rendering",
+        "Homepage caching",
+        "Neutralize the application"
+      ],
+      "correct_answers": [
+        "Turn on homepage debugging",
+        "Troubleshoot slow dashboards",
+        "Parallel homepage rendering",
+        "Homepage caching"
+      ],
+      "explanation": "The screenshot marks the first four performance actions as correct.",
+      "domain": "Performance"
+    },
+    {
+      "id": 23,
+      "question": "All users can manage and setup import sets.",
+      "type": "single",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "correct_answers": [
+        "FALSE"
+      ],
+      "explanation": "Import set management requires appropriate permissions.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 24,
+      "question": "How to get security_admin role/elevated privilege for a user session.",
+      "type": "single",
+      "options": [
+        "Select the Elevate Role option in the security admin",
+        "Add security role to the user from Roles related list in user record",
+        "Select the security_admin option in the Elevate Roles section"
+      ],
+      "correct_answers": [
+        "Select the security_admin option in the Elevate Roles section"
+      ],
+      "explanation": "The security_admin elevated role is selected from Elevate Roles.",
+      "domain": "Security"
+    },
+    {
+      "id": 25,
+      "question": "A Business rule can be set before or after the database action has occurred.",
+      "type": "single",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "correct_answers": [
+        "TRUE"
+      ],
+      "explanation": "Business rules can run before or after database operations.",
+      "domain": "Business Rules"
+    },
+    {
+      "id": 26,
+      "question": "Types of SLA (SLA, OLA & UC) are defined in which field?",
+      "type": "single",
+      "options": [
+        "Retroactive Start",
+        "Condition Field",
+        "Duration",
+        "Type Field"
+      ],
+      "correct_answers": [
+        "Type Field"
+      ],
+      "explanation": "The SLA type is defined by the Type field.",
+      "domain": "Service Level Management"
+    },
+    {
+      "id": 27,
+      "question": "What are the out of box progress stages for a Service Request?",
+      "type": "single",
+      "options": [
+        "Waiting for approval",
+        "Fulfillment",
+        "Delivery",
+        "All of the above"
+      ],
+      "correct_answers": [
+        "All of the above"
+      ],
+      "explanation": "The listed stages are all part of the out-of-box service request progress flow.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 28,
+      "question": "What is true about deleting tables?",
+      "type": "single",
+      "options": [
+        "An ESS user can delete any table",
+        "Deleting a table doesnot delete associated elements like views",
+        "Only tables beginning with \"u_\" can be permanently deleted"
+      ],
+      "correct_answers": [
+        "Only tables beginning with \"u_\" can be permanently deleted"
+      ],
+      "explanation": "The screenshot marks custom tables beginning with u_ as the deletable table type.",
+      "domain": "Tables"
+    },
+    {
+      "id": 29,
+      "question": "What are the main tools you can use to automate ServiceNow?",
+      "type": "single",
+      "options": [
+        "System properties > css",
+        "UI policy, data policies, UI actions and scripts",
+        "Lists, global text search, navigation filter, live feed",
+        "None of the above"
+      ],
+      "correct_answers": [
+        "UI policy, data policies, UI actions and scripts"
+      ],
+      "explanation": "These are common platform tools used to automate behavior.",
+      "domain": "Automation"
+    },
+    {
+      "id": 30,
+      "question": "Which one is used to group related fields together?",
+      "type": "single",
+      "options": [
+        "Form Layout",
+        "List Layout",
+        "View",
+        "Sections"
+      ],
+      "correct_answers": [
+        "Sections"
+      ],
+      "explanation": "Sections group related fields on a form.",
+      "domain": "Forms"
+    },
+    {
+      "id": 31,
+      "question": "What database kept all the customization that you made on your instance?",
+      "type": "single",
+      "options": [
+        "Sys_update_XML",
+        "Sys_update_HTML",
+        "Sys_update_SAML",
+        "Sys_Update_CSS"
+      ],
+      "correct_answers": [
+        "Sys_update_XML"
+      ],
+      "explanation": "The sys_update_xml table stores update set customization records.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 32,
+      "question": "What does a dictionary override do?",
+      "type": "single",
+      "options": [
+        "It updates the db fields and brings you back to a list",
+        "Set fields on a form from to visible or hidden; editable or read only; optional or mandatory",
+        "It provides the ability to override several aspects of a field in extended tables",
+        "Display information from a record"
+      ],
+      "correct_answers": [
+        "It provides the ability to override several aspects of a field in extended tables"
+      ],
+      "explanation": "Dictionary overrides let extended tables override field behavior inherited from a parent table.",
+      "domain": "Dictionary"
+    },
+    {
+      "id": 33,
+      "question": "To create two columns in a form, how many splits should be used?",
+      "type": "single",
+      "options": [
+        "Three",
+        "Four",
+        "One",
+        "Two"
+      ],
+      "correct_answers": [
+        "One"
+      ],
+      "explanation": "One split creates two columns in a form section.",
+      "domain": "Forms"
+    },
+    {
+      "id": 34,
+      "question": "What does a patch release fix?",
+      "type": "single",
+      "options": [
+        "It allows you to update the record without having to into a form",
+        "Combines hot fixes from last feature release and does other fixes",
+        "Define the questions to ask from the end user ordering the catalog item",
+        "None of the above"
+      ],
+      "correct_answers": [
+        "Combines hot fixes from last feature release and does other fixes"
+      ],
+      "explanation": "Patch releases combine hot fixes and other fixes for an existing feature release.",
+      "domain": "Upgrades"
+    },
+    {
+      "id": 35,
+      "question": "What is a healthy total response time for Network, browser & server?",
+      "type": "single",
+      "options": [
+        "3 seconds, On Average",
+        "60 Seconds, On Average",
+        "10 Seconds, On Average",
+        "1 Minutes, On Average"
+      ],
+      "correct_answers": [
+        "3 seconds, On Average"
+      ],
+      "explanation": "The screenshot marks 3 seconds on average as the healthy response time.",
+      "domain": "Performance"
+    },
+    {
+      "id": 36,
+      "question": "What does SAAS stands for?",
+      "type": "single",
+      "options": [
+        "System as a service",
+        "System And Applicable Software",
+        "Software as a service"
+      ],
+      "correct_answers": [
+        "Software as a service"
+      ],
+      "explanation": "SaaS stands for Software as a Service.",
+      "domain": "Platform Overview"
+    },
+    {
+      "id": 37,
+      "question": "Which of the following is most suitable to apply governance rules to decide who can access certain fields in certain tables?",
+      "type": "single",
+      "options": [
+        "UI Policy",
+        "ACL",
+        "Client Scripts",
+        "Data Policy"
+      ],
+      "correct_answers": [
+        "ACL"
+      ],
+      "explanation": "ACLs are used to govern access to tables and fields.",
+      "domain": "Security"
+    },
+    {
+      "id": 38,
+      "question": "Which of the following statements best describes predictive intelligence?",
+      "type": "single",
+      "options": [
+        "Predictive Intelligence uses predefined configurations to set fields values",
+        "Predictive Intelligence uses machine learning algorithms to set the \"assignment group\" and the \"assigned to\" fields",
+        "Predictive Intelligence uses machine learning algorithms to set field values during record creation",
+        "Predictive Intelligence uses assignment rules to set the \"Assigned to\" field"
+      ],
+      "correct_answers": [
+        "Predictive Intelligence uses machine learning algorithms to set field values during record creation"
+      ],
+      "explanation": "Predictive Intelligence uses machine learning to predict and set values during record creation.",
+      "domain": "Predictive Intelligence"
+    },
+    {
+      "id": 39,
+      "question": "You need to create a new field in a table. What is the field type that you should use if your field needs to display records from another table?",
+      "type": "single",
+      "options": [
+        "Reference",
+        "Choice",
+        "Table",
+        "Query"
+      ],
+      "correct_answers": [
+        "Reference"
+      ],
+      "explanation": "A reference field displays records from another table.",
+      "domain": "Tables"
+    },
+    {
+      "id": 40,
+      "question": "Every task can be assigned to an assignment group and to a specific user at the same time.",
+      "type": "single",
+      "options": [
+        "FALSE",
+        "True"
+      ],
+      "correct_answers": [
+        "True"
+      ],
+      "explanation": "Task records can have both an assignment group and an assigned user.",
+      "domain": "Task Management"
+    },
+    {
+      "id": 41,
+      "question": "Which prefix is used for custom tables in the global application?",
+      "type": "single",
+      "options": [
+        "\"_\"",
+        "\"e_\"",
+        "No prefix is used",
+        "\"c_\"",
+        "\"u_\""
+      ],
+      "correct_answers": [
+        "\"u_\""
+      ],
+      "explanation": "Custom tables in the global application use the u_ prefix.",
+      "domain": "Tables"
+    },
+    {
+      "id": 42,
+      "question": "Which of the following chart types can be created directly by right-clicking a list? (select all that apply)",
+      "type": "multi",
+      "options": [
+        "Line chart",
+        "Area chart",
+        "Donut",
+        "Bar chart",
+        "Bubble",
+        "Pie chart"
+      ],
+      "correct_answers": [
+        "Bar chart",
+        "Pie chart"
+      ],
+      "explanation": "The screenshot marks Bar chart and Pie chart as chart types available from a list right-click.",
+      "domain": "Reporting"
+    },
+    {
+      "id": 43,
+      "question": "Which of the following is a set of tables containing assets and business services controlled by a company?",
+      "type": "single",
+      "options": [
+        "Servers List",
+        "CI",
+        "CI List",
+        "CMDB",
+        "Assets List"
+      ],
+      "correct_answers": [
+        "CMDB"
+      ],
+      "explanation": "The CMDB stores configuration items, assets, and business service information.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 44,
+      "question": "Which of the following elements is used to store data in ServiceNow?",
+      "type": "single",
+      "options": [
+        "Sheets",
+        "Lists",
+        "Forms",
+        "Tables"
+      ],
+      "correct_answers": [
+        "Tables"
+      ],
+      "explanation": "ServiceNow stores data in tables.",
+      "domain": "Tables"
+    },
+    {
+      "id": 45,
+      "question": "Which of the following contains Flow Designer triggers and actions dedicated to a particular application?",
+      "type": "single",
+      "options": [
+        "Trigger Package",
+        "Flow Triggers",
+        "Automated Triggers",
+        "Spoke",
+        "Integration Hub"
+      ],
+      "correct_answers": [
+        "Spoke"
+      ],
+      "explanation": "A spoke groups actions and triggers for a particular application or integration.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 46,
+      "question": "The Activity Stream is an example of a formatter",
+      "type": "single",
+      "options": [
+        "FALSE",
+        "True"
+      ],
+      "correct_answers": [
+        "True"
+      ],
+      "explanation": "The Activity Stream is displayed on a form through a formatter.",
+      "domain": "Forms"
+    },
+    {
+      "id": 47,
+      "question": "Data policies can be applied to a table and can be enforced on both the form and the list",
+      "type": "single",
+      "options": [
+        "FALSE",
+        "True"
+      ],
+      "correct_answers": [
+        "True"
+      ],
+      "explanation": "Data policies can enforce rules beyond a single form context.",
+      "domain": "Data Policies"
+    },
+    {
+      "id": 48,
+      "question": "The purpose of data policies is to enforce security in the system",
+      "type": "single",
+      "options": [
+        "FALSE",
+        "True"
+      ],
+      "correct_answers": [
+        "FALSE"
+      ],
+      "explanation": "Data policies enforce data consistency and field requirements, not security access.",
+      "domain": "Data Policies"
+    },
+    {
+      "id": 49,
+      "question": "One of the disadvantages of assignment rules is that they can only use configurations but no scripting can be added.",
+      "type": "single",
+      "options": [
+        "FALSE",
+        "True"
+      ],
+      "correct_answers": [
+        "FALSE"
+      ],
+      "explanation": "Assignment rules can use scripted logic, so the statement is false.",
+      "domain": "Assignment Rules"
+    },
+    {
+      "id": 50,
+      "question": "Which one of the following authentication methods is not supported in ServiceNow?",
+      "type": "single",
+      "options": [
+        "Digest Token",
+        "OAuth",
+        "SAML",
+        "LDAP",
+        "All the listed methods are supported in ServiceNow"
+      ],
+      "correct_answers": [
+        "All the listed methods are supported in ServiceNow"
+      ],
+      "explanation": "The screenshot marks that all listed authentication methods are supported.",
+      "domain": "Authentication"
+    },
+    {
+      "id": 51,
+      "question": "The ______ provide(s) the Platform Analytics Workspace with a single page for the dashboards, visualizations, analytics answers, and insights on your instance.",
+      "type": "single",
+      "options": [
+        "Agent Workspace",
+        "Performance Analytics",
+        "Dashboards",
+        "Analytics Center"
+      ],
+      "correct_answers": [
+        "Analytics Center"
+      ],
+      "explanation": "Analytics Center provides the single-page analytics experience described.",
+      "domain": "Analytics"
+    },
+    {
+      "id": 52,
+      "question": "Which one of the following orders is used by default to sort lists?",
+      "type": "single",
+      "options": [
+        "number > order > name",
+        "number > order",
+        "order > number > created",
+        "order > number > name",
+        "number > created"
+      ],
+      "correct_answers": [
+        "order > number > name"
+      ],
+      "explanation": "The screenshot marks order > number > name as the default list sorting order.",
+      "domain": "Lists"
+    },
+    {
+      "id": 53,
+      "question": "Which of the following context menus can be used to configure the list?",
+      "type": "single",
+      "options": [
+        "Record Context Menu",
+        "None of the listed answers",
+        "List Context Menu",
+        "Column Context Menu"
+      ],
+      "correct_answers": [
+        "Column Context Menu"
+      ],
+      "explanation": "The Column Context Menu can be used for list configuration actions.",
+      "domain": "Lists"
+    },
+    {
+      "id": 54,
+      "question": "How can you filter the types of activities that are displayed in the Activity section?",
+      "type": "single",
+      "options": [
+        "Navigate to Service Desk > Personalization and update the record with name \"Activity Types\" with the activity types that you would like to display",
+        "It is not possible to filter the activity types in the Activity section",
+        "None of the listed answers",
+        "Navigate to Service Desk > Personalization and add a record to specify which Activity types to display",
+        "Click on the gear icon in the top banner and select which activity types to be displayed",
+        "Click on the funnel icon in the task form and select which activity types to show"
+      ],
+      "correct_answers": [
+        "Click on the funnel icon in the task form and select which activity types to show"
+      ],
+      "explanation": "Activity types are filtered from the funnel icon in the activity section.",
+      "domain": "Activity Stream"
+    },
+    {
+      "id": 55,
+      "question": "What is the limit of Templates that can be made for a form?",
+      "type": "single",
+      "options": [
+        "1",
+        "25",
+        "2",
+        "3",
+        "None of the listed answers"
+      ],
+      "correct_answers": [
+        "None of the listed answers"
+      ],
+      "explanation": "The screenshot marks None of the listed answers as correct.",
+      "domain": "Templates"
+    },
+    {
+      "id": 56,
+      "question": "Every list can have only one view",
+      "type": "single",
+      "options": [
+        "False",
+        "TRUE"
+      ],
+      "correct_answers": [
+        "False"
+      ],
+      "explanation": "A list can have multiple views.",
+      "domain": "Lists"
+    },
+    {
+      "id": 57,
+      "question": "You need to move your work from development instance to production instance. Which of the following can you use to move your work?",
+      "type": "single",
+      "options": [
+        "Deployment Sets",
+        "Data Migration",
+        "Update Sets",
+        "Application Scope",
+        "Integration Hub"
+      ],
+      "correct_answers": [
+        "Update Sets"
+      ],
+      "explanation": "Update Sets move configuration work between instances.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 58,
+      "question": "You are designing a form for a specific record. Which of the following is useful when you want to show records in the tables that have relationships to the current record?",
+      "type": "single",
+      "options": [
+        "Related list",
+        "Relationship icon",
+        "Dot Walking",
+        "Reference field"
+      ],
+      "correct_answers": [
+        "Related list"
+      ],
+      "explanation": "Related lists show records from tables related to the current record.",
+      "domain": "Forms"
+    },
+    {
+      "id": 59,
+      "question": "You are designing a record producer. You need to add questions to the form to solicit information from customers. Which of the following should you use?",
+      "type": "single",
+      "options": [
+        "Attributes",
+        "Fields",
+        "Properties",
+        "Variables"
+      ],
+      "correct_answers": [
+        "Variables"
+      ],
+      "explanation": "Record producer questions are configured as variables.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 60,
+      "question": "Which of the following is used to display a set of records?",
+      "type": "single",
+      "options": [
+        "Form",
+        "List",
+        "Table",
+        "Module"
+      ],
+      "correct_answers": [
+        "List"
+      ],
+      "explanation": "Lists display sets of records.",
+      "domain": "Lists"
+    },
+    {
+      "id": 61,
+      "question": "Which of the following chart types can be used to represent individual values as bars and the cumulative total as line?",
+      "type": "single",
+      "options": [
+        "Pivot Table",
+        "Bar chart",
+        "Trend",
+        "Heatmap",
+        "Pareto chart"
+      ],
+      "correct_answers": [
+        "Pareto chart"
+      ],
+      "explanation": "A Pareto chart uses bars with a cumulative line.",
+      "domain": "Reporting"
+    },
+    {
+      "id": 62,
+      "question": "Which of the following are the 3 key attributes for a field?",
+      "type": "multi",
+      "options": [
+        "ID",
+        "Text",
+        "Unique ID",
+        "Label",
+        "Name",
+        "Value"
+      ],
+      "correct_answers": [
+        "Label",
+        "Name",
+        "Value"
+      ],
+      "explanation": "The screenshot marks Label, Name, and Value as the three key attributes.",
+      "domain": "Dictionary"
+    },
+    {
+      "id": 63,
+      "question": "What defines which fields appear in a list and order of fields?",
+      "type": "single",
+      "options": [
+        "View",
+        "List Schema",
+        "List Definition",
+        "Column Set"
+      ],
+      "correct_answers": [
+        "View"
+      ],
+      "explanation": "Views define which fields appear and their order in a list or form.",
+      "domain": "Lists"
+    },
+    {
+      "id": 64,
+      "question": "In the context of Flow designer, which of the following are examples of ServiceNow core actions? (select all that apply)",
+      "type": "multi",
+      "options": [
+        "Schedule job",
+        "Wait for Condition",
+        "Delete Record",
+        "Repeat",
+        "Activate Plugin",
+        "Ask for Approval"
+      ],
+      "correct_answers": [
+        "Wait for Condition",
+        "Delete Record",
+        "Ask for Approval"
+      ],
+      "explanation": "Wait for Condition, Delete Record, and Ask for Approval are marked as core actions.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 65,
+      "question": "You are designing an email notification that will be sent to the manager of the \"Assigned to\" user once an incident is created. Which of the following features will be useful to specify the recipient field?",
+      "type": "single",
+      "options": [
+        "Drill down",
+        "Field navigator",
+        "Reference Fields",
+        "Dot navigation",
+        "Dot walking"
+      ],
+      "correct_answers": [
+        "Dot walking"
+      ],
+      "explanation": "Dot walking lets you reference fields on related records, such as the assigned user's manager.",
+      "domain": "Notifications"
+    },
+    {
+      "id": 66,
+      "question": "You are designing a form for a specific record. Which of the following is useful when you need to allow fields to be populated automatically?",
+      "type": "single",
+      "options": [
+        "List View",
+        "Form View",
+        "Form Layout",
+        "Template"
+      ],
+      "correct_answers": [
+        "Template"
+      ],
+      "explanation": "Templates can automatically populate field values.",
+      "domain": "Forms"
+    },
+    {
+      "id": 67,
+      "question": "The benefit of the activity stream inline editor is that you can add comments to tasks without opening them",
+      "type": "single",
+      "options": [
+        "True",
+        "FALSE"
+      ],
+      "correct_answers": [
+        "True"
+      ],
+      "explanation": "The inline editor allows comments without opening the full task record.",
+      "domain": "Activity Stream"
+    },
+    {
+      "id": 68,
+      "question": "______ is the view that agents use to work on issues. This view includes in-depth record information and suggestions about how to resolve issues and communicate with requesters.",
+      "type": "single",
+      "options": [
+        "Case view",
+        "List view",
+        "Landing page",
+        "Record view"
+      ],
+      "correct_answers": [
+        "Record view"
+      ],
+      "explanation": "Record view is the agent view described by the screenshot.",
+      "domain": "Workspace"
+    },
+    {
+      "id": 69,
+      "question": "The impersonate feature is not recommended because there is no way to know what actions the impersonator took on behalf of the impersonated user",
+      "type": "single",
+      "options": [
+        "False",
+        "TRUE"
+      ],
+      "correct_answers": [
+        "False"
+      ],
+      "explanation": "Impersonation activity can be audited, so the statement is false.",
+      "domain": "Impersonation"
+    },
+    {
+      "id": 70,
+      "question": "ServiceNow instance is single-tenant",
+      "type": "single",
+      "options": [
+        "True",
+        "FALSE"
+      ],
+      "correct_answers": [
+        "True"
+      ],
+      "explanation": "The screenshot marks True as the correct answer.",
+      "domain": "Platform Architecture"
+    },
+    {
+      "id": 71,
+      "question": "A data policy defined for a table will only run when data is inserted through the form, but it will not run when the data is inserted via import set.",
+      "type": "single",
+      "options": [
+        "False",
+        "TRUE"
+      ],
+      "correct_answers": [
+        "False"
+      ],
+      "explanation": "Data policies can also apply outside normal form entry, so the statement is false.",
+      "domain": "Data Policies"
+    },
+    {
+      "id": 72,
+      "question": "The ServiceNow platform uses a single system of record and a common data model",
+      "type": "single",
+      "options": [
+        "False",
+        "TRUE"
+      ],
+      "correct_answers": [
+        "TRUE"
+      ],
+      "explanation": "The Now Platform uses a common data model and system of record approach.",
+      "domain": "Platform Overview"
+    },
+    {
+      "id": 73,
+      "question": "What does it mean if the \"Match all\" checkbox is checked in the User Criteria form?",
+      "type": "single",
+      "options": [
+        "This user criteria includes all the users with any roles",
+        "Any users in the users list of the user criteria is granted permission",
+        "All the elements of the user criteria form are mandatory and should be defined by user criteria creator",
+        "The user must meet at least one element of the criteria to be granted permission",
+        "The user must meet all criteria to be granted permission"
+      ],
+      "correct_answers": [
+        "The user must meet all criteria to be granted permission"
+      ],
+      "explanation": "Match all requires the user to satisfy all criteria.",
+      "domain": "User Criteria"
+    },
+    {
+      "id": 74,
+      "question": "Which of the following are valid options in the \"When\" field in the business rule form? (select all that apply)",
+      "type": "multi",
+      "options": [
+        "Sync",
+        "Before",
+        "Display",
+        "After",
+        "In Parallel",
+        "Async"
+      ],
+      "correct_answers": [
+        "Before",
+        "Display",
+        "After",
+        "Async"
+      ],
+      "explanation": "Valid Business Rule When options include before, display, after, and async.",
+      "domain": "Business Rules"
+    },
+    {
+      "id": 75,
+      "question": "Which of the following statements best describes the Dependency View?",
+      "type": "single",
+      "options": [
+        "Dependency Views display all the configuration items that can be impacted by a change",
+        "Dependency Views display all the incidents that are linked to a change",
+        "Dependency views display a list of all configuration items in a CMDB",
+        "Dependency Views display the configuration items and the business services that it is part of and that it supports"
+      ],
+      "correct_answers": [
+        "Dependency Views display the configuration items and the business services that it is part of and that it supports"
+      ],
+      "explanation": "Dependency views show CIs and related business services supported by the selected item.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 76,
+      "question": "The disadvantage of enabling the virtual agent is that some users would prefer speak to a human agent",
+      "type": "single",
+      "options": [
+        "FALSE",
+        "TRUE"
+      ],
+      "correct_answers": [
+        "FALSE"
+      ],
+      "explanation": "The screenshot marks False as the correct answer.",
+      "domain": "Virtual Agent"
+    },
+    {
+      "id": 77,
+      "question": "How to make a notification subscribable?",
+      "type": "single",
+      "options": [
+        "Select the checkbox \"Allow personalization\" in the notification form.",
+        "All members of groups that is specified in the \"Who will receive\" can subscribe to notifications",
+        "Change the notification privacy type to \"Public\"",
+        "There is nothing that you need to do. All notifications are subscribable by default",
+        "Select the \"Subscribable\" checkbox in the notification form"
+      ],
+      "correct_answers": [
+        "Select the \"Subscribable\" checkbox in the notification form"
+      ],
+      "explanation": "A notification becomes subscribable when the Subscribable checkbox is selected.",
+      "domain": "Notifications"
+    }
+  ]
+}

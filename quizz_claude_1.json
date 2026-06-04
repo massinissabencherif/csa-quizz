@@ -1,0 +1,856 @@
+{
+  "title": "ServiceNow CSA Practice Quiz",
+  "description": "60 questions de niveau Certified System Administrator pour préparer la certification CSA ServiceNow.",
+  "total_questions": 60,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which table is the base table for all task-based records in ServiceNow?",
+      "type": "single",
+      "options": [
+        "incident",
+        "task",
+        "sys_task",
+        "problem"
+      ],
+      "correct_answers": ["task"],
+      "explanation": "The 'task' table is the base table in ServiceNow from which all task-based tables (Incident, Problem, Change, etc.) extend. This is a core concept of the ServiceNow data model.",
+      "domain": "ServiceNow Platform Overview"
+    },
+    {
+      "id": 2,
+      "question": "What is the correct navigation path to access the list of all tables in ServiceNow?",
+      "type": "single",
+      "options": [
+        "All > System Definition > Tables",
+        "All > System Properties > Tables",
+        "All > Configuration > Tables",
+        "All > System Admin > Tables"
+      ],
+      "correct_answers": ["All > System Definition > Tables"],
+      "explanation": "Tables in ServiceNow are managed under System Definition > Tables. This is where administrators can view, create, and modify table definitions.",
+      "domain": "ServiceNow Platform Overview"
+    },
+    {
+      "id": 3,
+      "question": "Which of the following best describes a 'Plugin' in ServiceNow?",
+      "type": "single",
+      "options": [
+        "A script that runs on the server side",
+        "An optional feature or application that can be activated on a ServiceNow instance",
+        "A type of Business Rule that fires on insert",
+        "A custom UI component built with AngularJS"
+      ],
+      "correct_answers": ["An optional feature or application that can be activated on a ServiceNow instance"],
+      "explanation": "Plugins are optional features provided by ServiceNow that extend the functionality of the base platform. They can be activated from System Definition > Plugins. Once activated, a plugin cannot be deactivated.",
+      "domain": "ServiceNow Platform Overview"
+    },
+    {
+      "id": 4,
+      "question": "What is the purpose of the 'sys_id' field in ServiceNow?",
+      "type": "single",
+      "options": [
+        "It stores the display value of a record",
+        "It is a unique 32-character identifier for every record in every table",
+        "It is used to define the table hierarchy",
+        "It stores the creation date of a record"
+      ],
+      "correct_answers": ["It is a unique 32-character identifier for every record in every table"],
+      "explanation": "The sys_id is a globally unique 32-character hexadecimal identifier automatically assigned to every record in ServiceNow. It is used as the primary key across all tables.",
+      "domain": "ServiceNow Platform Overview"
+    },
+    {
+      "id": 5,
+      "question": "Which of the following roles has the highest level of access in ServiceNow?",
+      "type": "single",
+      "options": [
+        "itil",
+        "admin",
+        "catalog_admin",
+        "security_admin"
+      ],
+      "correct_answers": ["admin"],
+      "explanation": "The 'admin' role provides full access to all features and functionality in ServiceNow, including the ability to configure the system, manage users, and access all data.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 6,
+      "question": "What does ACL stand for in ServiceNow?",
+      "type": "single",
+      "options": [
+        "Application Control List",
+        "Access Control List",
+        "Admin Configuration Layer",
+        "Automated Condition Logic"
+      ],
+      "correct_answers": ["Access Control List"],
+      "explanation": "ACL stands for Access Control List. ACLs define what data users can access in ServiceNow and under what conditions. They are evaluated in a specific order: table-level, then field-level.",
+      "domain": "Security"
+    },
+    {
+      "id": 7,
+      "question": "In what order are Access Controls (ACLs) evaluated?",
+      "type": "single",
+      "options": [
+        "Field first, then Table",
+        "Table first, then Field",
+        "Role first, then Script",
+        "Script first, then Condition"
+      ],
+      "correct_answers": ["Field first, then Table"],
+      "explanation": "ServiceNow evaluates ACLs at the field level first. If no field-level ACL applies, it then checks the table-level ACL. This allows for granular control over data access.",
+      "domain": "Security"
+    },
+    {
+      "id": 8,
+      "question": "Which of the following can be used to set permissions on an Access Control? (Select 3 answers)",
+      "type": "multi",
+      "options": [
+        "Role",
+        "Condition",
+        "Script",
+        "Plugin",
+        "Workflow"
+      ],
+      "correct_answers": ["Role", "Condition", "Script"],
+      "explanation": "An ACL rule can use three mechanisms to grant or deny access: Roles (the user must have a specific role), Conditions (a condition must be true), and Scripts (a script must return true). All three mechanisms must pass for access to be granted.",
+      "domain": "Security"
+    },
+    {
+      "id": 9,
+      "question": "What is a 'Business Rule' in ServiceNow?",
+      "type": "single",
+      "options": [
+        "A server-side script that runs when a record is displayed, inserted, updated, or deleted",
+        "A client-side script that runs when a form loads",
+        "A workflow that automates approvals",
+        "A UI policy that hides fields based on conditions"
+      ],
+      "correct_answers": ["A server-side script that runs when a record is displayed, inserted, updated, or deleted"],
+      "explanation": "Business Rules are server-side JavaScript scripts that execute automatically when records are queried, inserted, updated, deleted, or displayed. They are configured on tables and run on the server.",
+      "domain": "Scripting"
+    },
+    {
+      "id": 10,
+      "question": "Which Business Rule timing runs AFTER a database operation and CANNOT prevent the operation?",
+      "type": "single",
+      "options": [
+        "Before",
+        "After",
+        "Async",
+        "Display"
+      ],
+      "correct_answers": ["After"],
+      "explanation": "An 'After' Business Rule runs after the database operation has completed. Unlike 'Before' rules, it cannot prevent the operation. 'Async' rules also run after the operation but in a separate thread.",
+      "domain": "Scripting"
+    },
+    {
+      "id": 11,
+      "question": "What is a 'Client Script' used for in ServiceNow?",
+      "type": "single",
+      "options": [
+        "To run server-side logic when a record is saved",
+        "To manipulate the form UI in the user's browser",
+        "To schedule background jobs",
+        "To define table relationships"
+      ],
+      "correct_answers": ["To manipulate the form UI in the user's browser"],
+      "explanation": "Client Scripts are JavaScript scripts that run in the user's web browser. They are used to dynamically change form behavior, validate input, and manipulate UI elements without requiring a server round-trip.",
+      "domain": "Scripting"
+    },
+    {
+      "id": 12,
+      "question": "Which Client Script type runs every time a specific field value changes?",
+      "type": "single",
+      "options": [
+        "onLoad",
+        "onSubmit",
+        "onChange",
+        "onCellEdit"
+      ],
+      "correct_answers": ["onChange"],
+      "explanation": "The 'onChange' Client Script type executes when the value of a specific field on a form is changed by the user. It receives the old and new values as parameters.",
+      "domain": "Scripting"
+    },
+    {
+      "id": 13,
+      "question": "What is a 'UI Policy' used for in ServiceNow?",
+      "type": "single",
+      "options": [
+        "To define server-side security rules",
+        "To dynamically change form behavior such as making fields mandatory, read-only, or hidden",
+        "To create automated workflows",
+        "To schedule reports"
+      ],
+      "correct_answers": ["To dynamically change form behavior such as making fields mandatory, read-only, or hidden"],
+      "explanation": "UI Policies are used to control the behavior of form fields without scripting. They can make fields mandatory, read-only, or visible/hidden based on conditions. They run on the client side.",
+      "domain": "UI Configuration"
+    },
+    {
+      "id": 14,
+      "question": "What is the difference between a UI Policy and a Client Script?",
+      "type": "single",
+      "options": [
+        "UI Policies are server-side; Client Scripts are client-side",
+        "UI Policies provide a no-code interface for common form actions; Client Scripts offer full JavaScript flexibility",
+        "UI Policies only work on list views; Client Scripts only work on forms",
+        "There is no difference; they are interchangeable"
+      ],
+      "correct_answers": ["UI Policies provide a no-code interface for common form actions; Client Scripts offer full JavaScript flexibility"],
+      "explanation": "Both run on the client side, but UI Policies offer a declarative, no-code approach for common tasks like making fields mandatory or hidden. Client Scripts provide full JavaScript flexibility for more complex logic.",
+      "domain": "UI Configuration"
+    },
+    {
+      "id": 15,
+      "question": "What is an 'Update Set' in ServiceNow?",
+      "type": "single",
+      "options": [
+        "A scheduled job that updates records in bulk",
+        "A container that captures configuration changes to move between instances",
+        "A set of database update scripts",
+        "A batch import of data records"
+      ],
+      "correct_answers": ["A container that captures configuration changes to move between instances"],
+      "explanation": "Update Sets are a mechanism for capturing and moving configuration changes between ServiceNow instances (e.g., from Development to Test to Production). They capture customizations but not data.",
+      "domain": "Development & Deployment"
+    },
+    {
+      "id": 16,
+      "question": "Which states does an Update Set go through before being applied to a target instance? (Select 3 answers)",
+      "type": "multi",
+      "options": [
+        "In Progress",
+        "Complete",
+        "Retrieved",
+        "Committed",
+        "Deployed"
+      ],
+      "correct_answers": ["In Progress", "Complete", "Retrieved"],
+      "explanation": "An Update Set starts as 'In Progress' while changes are being captured. It becomes 'Complete' when finalized. After being exported and imported to the target instance, it is in 'Retrieved' state before being committed/previewed.",
+      "domain": "Development & Deployment"
+    },
+    {
+      "id": 17,
+      "question": "To retrieve an Update Set from a remote instance in the Production instance, navigate to:",
+      "type": "single",
+      "options": [
+        "All > System Definition > Update Sources",
+        "All > System Update Sets > Retrieved Sources",
+        "All > System Update Sets > Committed Sources",
+        "All > System Update Sets > Update Sources"
+      ],
+      "correct_answers": ["All > System Update Sets > Update Sources"],
+      "explanation": "To pull update sets from a remote instance, you first configure the remote instance connection under System Update Sets > Update Sources, then retrieve the update sets from that source.",
+      "domain": "Development & Deployment"
+    },
+    {
+      "id": 18,
+      "question": "What is a 'Scheduled Job' (Scheduled Script Execution) in ServiceNow?",
+      "type": "single",
+      "options": [
+        "A workflow that runs on a timer",
+        "A server-side script that runs automatically at a specified time or interval",
+        "A report that is emailed on a schedule",
+        "A UI action triggered by a user"
+      ],
+      "correct_answers": ["A server-side script that runs automatically at a specified time or interval"],
+      "explanation": "Scheduled Jobs (Scheduled Script Executions) are server-side scripts that run automatically at specified times or on recurring schedules. They are used for maintenance tasks, automated processing, and periodic updates.",
+      "domain": "Scripting"
+    },
+    {
+      "id": 19,
+      "question": "Which of the following is the correct way to query records using GlideRecord in a Business Rule?",
+      "type": "single",
+      "options": [
+        "var gr = new GlideRecord('incident'); gr.find('active=true');",
+        "var gr = new GlideRecord('incident'); gr.addQuery('active', true); gr.query();",
+        "var gr = GlideRecord.query('incident', {active: true});",
+        "SELECT * FROM incident WHERE active = true;"
+      ],
+      "correct_answers": ["var gr = new GlideRecord('incident'); gr.addQuery('active', true); gr.query();"],
+      "explanation": "GlideRecord is the ServiceNow server-side API for querying and manipulating database records. The correct pattern is: instantiate with table name, add query parameters, then call query(), and iterate with next().",
+      "domain": "Scripting"
+    },
+    {
+      "id": 20,
+      "question": "What is the Service Catalog in ServiceNow?",
+      "type": "single",
+      "options": [
+        "A database of all IT services and their configuration items",
+        "A self-service portal where users can request products and services",
+        "A list of all ServiceNow modules available to administrators",
+        "A catalog of all reports and dashboards"
+      ],
+      "correct_answers": ["A self-service portal where users can request products and services"],
+      "explanation": "The Service Catalog is a self-service portal that allows users to request IT and non-IT services, products, and information. It is a key part of ServiceNow's ITSM capabilities.",
+      "domain": "Self Service & Automation"
+    },
+    {
+      "id": 21,
+      "question": "What is a 'Catalog Item' in ServiceNow?",
+      "type": "single",
+      "options": [
+        "A record in the CMDB",
+        "An item in the Service Catalog that users can request",
+        "A category in the knowledge base",
+        "A type of workflow activity"
+      ],
+      "correct_answers": ["An item in the Service Catalog that users can request"],
+      "explanation": "A Catalog Item is a specific product or service available for request in the Service Catalog. It includes a description, variables for collecting information, and fulfillment workflows.",
+      "domain": "Self Service & Automation"
+    },
+    {
+      "id": 22,
+      "question": "Which module allows creating a task-based record from a Service Catalog request?",
+      "type": "single",
+      "options": [
+        "Record Producer",
+        "Content Item",
+        "Order Guide",
+        "Catalog Client Script"
+      ],
+      "correct_answers": ["Record Producer"],
+      "explanation": "A Record Producer is a type of catalog item that creates a record in a specified table (like Incident or Problem) when submitted by a user. It provides a user-friendly form for creating backend records.",
+      "domain": "Self Service & Automation"
+    },
+    {
+      "id": 23,
+      "question": "What is the purpose of the 'Knowledge Base' in ServiceNow?",
+      "type": "single",
+      "options": [
+        "To store configuration item data",
+        "To provide a repository of articles for self-service and agent reference",
+        "To track service requests",
+        "To manage software licenses"
+      ],
+      "correct_answers": ["To provide a repository of articles for self-service and agent reference"],
+      "explanation": "The Knowledge Base stores articles that help users solve common issues through self-service and helps agents resolve incidents faster. Knowledge articles can be linked to incidents and published to the portal.",
+      "domain": "Self Service & Automation"
+    },
+    {
+      "id": 24,
+      "question": "What is CMDB in ServiceNow?",
+      "type": "single",
+      "options": [
+        "Configuration Management Database - stores information about Configuration Items",
+        "Change Management Database - tracks all change requests",
+        "Catalog Management Database - stores service catalog items",
+        "Compliance Management Data Bank - tracks compliance policies"
+      ],
+      "correct_answers": ["Configuration Management Database - stores information about Configuration Items"],
+      "explanation": "The CMDB (Configuration Management Database) stores information about Configuration Items (CIs) - the components of an IT environment. The base CI table is 'cmdb_ci'.",
+      "domain": "ITSM"
+    },
+    {
+      "id": 25,
+      "question": "Which is the base table of the Configuration Management Database (CMDB)?",
+      "type": "single",
+      "options": [
+        "cmdb",
+        "cmdb_ci",
+        "configuration_item",
+        "ci_base"
+      ],
+      "correct_answers": ["cmdb_ci"],
+      "explanation": "The 'cmdb_ci' table is the base table for all Configuration Items in ServiceNow. All specific CI types (servers, applications, network devices) extend this table.",
+      "domain": "ITSM"
+    },
+    {
+      "id": 26,
+      "question": "What is SLA in the context of ServiceNow ITSM?",
+      "type": "single",
+      "options": [
+        "System Level Metadata",
+        "ServiceNow Level Agreement",
+        "Service Level Agreement",
+        "System Level Agreement"
+      ],
+      "correct_answers": ["Service Level Agreement"],
+      "explanation": "An SLA (Service Level Agreement) in ServiceNow defines the time targets for resolving or responding to incidents and other tasks. SLA definitions are configured and automatically track compliance.",
+      "domain": "ITSM"
+    },
+    {
+      "id": 27,
+      "question": "Which process in ITSM is used to restore normal service operation as quickly as possible?",
+      "type": "single",
+      "options": [
+        "Problem Management",
+        "Change Management",
+        "Incident Management",
+        "Release Management"
+      ],
+      "correct_answers": ["Incident Management"],
+      "explanation": "Incident Management focuses on restoring normal service operations as quickly as possible and minimizing the impact on business operations. Problems address root causes; Changes address planned modifications.",
+      "domain": "ITSM"
+    },
+    {
+      "id": 28,
+      "question": "What is a 'Problem' record used for in ServiceNow?",
+      "type": "single",
+      "options": [
+        "To track a service disruption reported by a user",
+        "To identify and manage the root cause of one or more incidents",
+        "To plan and track a modification to the IT environment",
+        "To request a new service or product"
+      ],
+      "correct_answers": ["To identify and manage the root cause of one or more incidents"],
+      "explanation": "Problem Management aims to identify and eliminate the root causes of incidents. A Problem record is used to investigate recurring incidents and find permanent solutions, reducing future incidents.",
+      "domain": "ITSM"
+    },
+    {
+      "id": 29,
+      "question": "Which table stores Change Request records in ServiceNow?",
+      "type": "single",
+      "options": [
+        "change_request",
+        "task_change",
+        "chg_request",
+        "change_task"
+      ],
+      "correct_answers": ["change_request"],
+      "explanation": "Change Request records are stored in the 'change_request' table in ServiceNow. This table extends the task table and contains all fields specific to change management.",
+      "domain": "ITSM"
+    },
+    {
+      "id": 30,
+      "question": "What is a 'Flow Designer' in ServiceNow?",
+      "type": "single",
+      "options": [
+        "A drag-and-drop tool for designing forms",
+        "A low-code tool for automating processes using flows, actions, and subflows",
+        "A reporting tool for creating dashboards",
+        "A tool for designing the Service Portal layout"
+      ],
+      "correct_answers": ["A low-code tool for automating processes using flows, actions, and subflows"],
+      "explanation": "Flow Designer is a ServiceNow tool that allows both technical and non-technical users to automate processes using a visual interface. It uses Flows (sequences of actions), Actions (individual automation steps), and Subflows (reusable flow components).",
+      "domain": "Workflow & Automation"
+    },
+    {
+      "id": 31,
+      "question": "What is the difference between a Flow in Flow Designer and a Workflow?",
+      "type": "single",
+      "options": [
+        "Flows use a newer, more intuitive interface; Workflows use an older node-based interface",
+        "Workflows can be used with Flow Designer; Flows cannot",
+        "Flows only work with the Service Portal; Workflows work everywhere",
+        "There is no difference"
+      ],
+      "correct_answers": ["Flows use a newer, more intuitive interface; Workflows use an older node-based interface"],
+      "explanation": "Flow Designer (Flows) is the modern, preferred automation tool with a linear, step-by-step interface. Workflow Editor (Workflows) is the older tool with a node-based graphical interface. ServiceNow recommends using Flow Designer for new automation.",
+      "domain": "Workflow & Automation"
+    },
+    {
+      "id": 32,
+      "question": "What is 'IntegrationHub' in ServiceNow?",
+      "type": "single",
+      "options": [
+        "A module for managing third-party vendor contracts",
+        "A platform for creating and managing spokes that connect to external systems via APIs",
+        "A tool for importing data into ServiceNow",
+        "A messaging system for internal notifications"
+      ],
+      "correct_answers": ["A platform for creating and managing spokes that connect to external systems via APIs"],
+      "explanation": "IntegrationHub provides pre-built 'spokes' and tools to create integrations with external systems (like Slack, Jira, AWS) through APIs. It works within Flow Designer to trigger and receive data from third-party services.",
+      "domain": "Integrations"
+    },
+    {
+      "id": 33,
+      "question": "What is a 'REST API' in the context of ServiceNow integrations?",
+      "type": "single",
+      "options": [
+        "A type of report that uses JSON format",
+        "An architecture style for interacting with ServiceNow data over HTTP using standard methods",
+        "A database backup and restore tool",
+        "A scripted notification template"
+      ],
+      "correct_answers": ["An architecture style for interacting with ServiceNow data over HTTP using standard methods"],
+      "explanation": "ServiceNow's REST API allows external systems to interact with ServiceNow data using standard HTTP methods (GET, POST, PUT, PATCH, DELETE). The Table API is the most commonly used REST API.",
+      "domain": "Integrations"
+    },
+    {
+      "id": 34,
+      "question": "What is 'Import Set' used for in ServiceNow?",
+      "type": "single",
+      "options": [
+        "To export ServiceNow data to external systems",
+        "To import data from external sources into ServiceNow staging tables, then transform it into target tables",
+        "To import Update Sets between instances",
+        "To bulk-import users from Active Directory"
+      ],
+      "correct_answers": ["To import data from external sources into ServiceNow staging tables, then transform it into target tables"],
+      "explanation": "Import Sets allow you to import data from various sources (Excel, CSV, JDBC) into a staging (import) table. Transform Maps are then used to map and transform the data from the staging table to the target ServiceNow table.",
+      "domain": "Data Management"
+    },
+    {
+      "id": 35,
+      "question": "What is a 'Transform Map' in ServiceNow?",
+      "type": "single",
+      "options": [
+        "A visual representation of a data migration path",
+        "A set of rules that map fields from an import set table to a target table",
+        "A mapping of user roles to groups",
+        "A configuration file for table relationships"
+      ],
+      "correct_answers": ["A set of rules that map fields from an import set table to a target table"],
+      "explanation": "A Transform Map defines how fields in an Import Set (staging table) should be mapped to fields in a target ServiceNow table. It can include coalesce fields to prevent duplicate records.",
+      "domain": "Data Management"
+    },
+    {
+      "id": 36,
+      "question": "What is the purpose of the 'Coalesce' field option in a Transform Map?",
+      "type": "single",
+      "options": [
+        "To merge two fields into one during transformation",
+        "To use a field as a unique identifier to update existing records instead of creating duplicates",
+        "To combine multiple import sets into one",
+        "To format the data before importing"
+      ],
+      "correct_answers": ["To use a field as a unique identifier to update existing records instead of creating duplicates"],
+      "explanation": "The Coalesce option on a field in a Transform Map designates that field as a unique identifier. When importing, ServiceNow uses this field to check if a record already exists and updates it rather than creating a duplicate.",
+      "domain": "Data Management"
+    },
+    {
+      "id": 37,
+      "question": "What is 'Reporting' used for in ServiceNow?",
+      "type": "single",
+      "options": [
+        "To execute server-side scripts on demand",
+        "To create visual representations of data for analysis and monitoring",
+        "To send automated notifications to users",
+        "To configure SLA definitions"
+      ],
+      "correct_answers": ["To create visual representations of data for analysis and monitoring"],
+      "explanation": "Reporting in ServiceNow allows users to create charts, graphs, lists, and other visualizations based on data in the platform. Reports can be added to dashboards and shared with other users.",
+      "domain": "Reporting & Analytics"
+    },
+    {
+      "id": 38,
+      "question": "On the Reports page, what sections allow you to see which reports are visible to different audiences? (Select 4 answers)",
+      "type": "multi",
+      "options": [
+        "My reports",
+        "Department",
+        "Team",
+        "All",
+        "Group",
+        "Global"
+      ],
+      "correct_answers": ["My reports", "All", "Group", "Global"],
+      "explanation": "The Reports module organizes visibility into: My reports (only visible to you), Group (visible to your groups), Global (visible to all users), and All (all reports you can access).",
+      "domain": "Reporting & Analytics"
+    },
+    {
+      "id": 39,
+      "question": "What is a 'Dashboard' in ServiceNow?",
+      "type": "single",
+      "options": [
+        "A summary view of all active incidents",
+        "A customizable page that displays multiple reports and widgets for at-a-glance visibility",
+        "The main navigation menu of the platform",
+        "A type of catalog item with embedded reports"
+      ],
+      "correct_answers": ["A customizable page that displays multiple reports and widgets for at-a-glance visibility"],
+      "explanation": "Dashboards in ServiceNow are configurable pages that can contain multiple reports, widgets, and data visualizations. They provide a consolidated view of key metrics and KPIs.",
+      "domain": "Reporting & Analytics"
+    },
+    {
+      "id": 40,
+      "question": "What is 'Performance Analytics' in ServiceNow?",
+      "type": "single",
+      "options": [
+        "A tool to measure server response times",
+        "A premium analytics solution that collects historical data over time to show trends and KPIs",
+        "A module for tracking employee performance reviews",
+        "A real-time monitoring tool for CI availability"
+      ],
+      "correct_answers": ["A premium analytics solution that collects historical data over time to show trends and KPIs"],
+      "explanation": "Performance Analytics (PA) is a premium ServiceNow application that captures data snapshots over time (via data collectors) and provides trending analysis and KPI widgets. Unlike regular reports, PA can show how metrics change over time.",
+      "domain": "Reporting & Analytics"
+    },
+    {
+      "id": 41,
+      "question": "What is the 'Service Portal' in ServiceNow?",
+      "type": "single",
+      "options": [
+        "The classic UI for administrators",
+        "A mobile-friendly, consumer-style interface for end users to interact with ServiceNow",
+        "A portal exclusively for service catalog requests",
+        "A portal for monitoring system health"
+      ],
+      "correct_answers": ["A mobile-friendly, consumer-style interface for end users to interact with ServiceNow"],
+      "explanation": "The Service Portal is a modern, configurable web interface built on AngularJS that provides end users with a consumer-grade experience. It can display service catalog, knowledge base, incident tracking, and more.",
+      "domain": "Service Portal"
+    },
+    {
+      "id": 42,
+      "question": "Which technology is the Service Portal built on?",
+      "type": "single",
+      "options": [
+        "React.js",
+        "AngularJS (Angular 1.x)",
+        "Vue.js",
+        "jQuery only"
+      ],
+      "correct_answers": ["AngularJS (Angular 1.x)"],
+      "explanation": "The ServiceNow Service Portal is built on AngularJS (Angular 1.x). It uses widgets, which are reusable UI components that combine an HTML template, CSS, client-side controller, and server-side script.",
+      "domain": "Service Portal"
+    },
+    {
+      "id": 43,
+      "question": "What is a 'Widget' in the Service Portal?",
+      "type": "single",
+      "options": [
+        "A static image placeholder on a portal page",
+        "A reusable, self-contained UI component with its own template, script, and style",
+        "A shortcut link in the navigation bar",
+        "A type of form field in a catalog item"
+      ],
+      "correct_answers": ["A reusable, self-contained UI component with its own template, script, and style"],
+      "explanation": "Service Portal Widgets are the building blocks of portal pages. Each widget contains an HTML template, a client-side Angular controller, a server-side script (GlideRecord queries), CSS/SCSS styles, and optional JSON options.",
+      "domain": "Service Portal"
+    },
+    {
+      "id": 44,
+      "question": "What is 'Notification' used for in ServiceNow?",
+      "type": "single",
+      "options": [
+        "To alert administrators about system errors only",
+        "To automatically send emails, SMS, or other messages when specific events occur",
+        "To display pop-up messages on forms",
+        "To schedule maintenance windows"
+      ],
+      "correct_answers": ["To automatically send emails, SMS, or other messages when specific events occur"],
+      "explanation": "Notifications in ServiceNow are configured to automatically send messages via email, SMS, or push notifications when specific conditions are met. They are triggered by events in the system.",
+      "domain": "Notifications & Events"
+    },
+    {
+      "id": 45,
+      "question": "What is the 'Event Registry' in ServiceNow?",
+      "type": "single",
+      "options": [
+        "A log of all system errors",
+        "A catalog of named events that can be fired and subscribed to within ServiceNow",
+        "A record of all user login events",
+        "A list of all scheduled jobs"
+      ],
+      "correct_answers": ["A catalog of named events that can be fired and subscribed to within ServiceNow"],
+      "explanation": "The Event Registry stores definitions of all events that can be fired in ServiceNow. Events are fired (using gs.eventQueue) and can trigger notifications, script actions, and other automated responses.",
+      "domain": "Notifications & Events"
+    },
+    {
+      "id": 46,
+      "question": "What is the difference between the Event Log and the Event Registry?",
+      "type": "single",
+      "options": [
+        "The Event Log records fired events; the Event Registry stores event definitions",
+        "They are the same thing",
+        "The Event Log stores future scheduled events; the Event Registry stores past events",
+        "The Event Log is for system events; the Event Registry is for user-defined events"
+      ],
+      "correct_answers": ["The Event Log records fired events; the Event Registry stores event definitions"],
+      "explanation": "The Event Registry contains definitions/templates of events that can occur. The Event Log is a record of actual events that have been fired in the system. Both are important for understanding automation flows.",
+      "domain": "Notifications & Events"
+    },
+    {
+      "id": 47,
+      "question": "Which of the following are valid User Authentication Methods in ServiceNow? (Select 3 answers)",
+      "type": "multi",
+      "options": [
+        "Local Database",
+        "LDAP",
+        "SAML 2.0",
+        "OAuth 1.0 only",
+        "Kerberos"
+      ],
+      "correct_answers": ["Local Database", "LDAP", "SAML 2.0"],
+      "explanation": "ServiceNow supports multiple authentication methods including Local Database (username/password stored in ServiceNow), LDAP (Lightweight Directory Access Protocol for enterprise directories), and SAML 2.0 (Security Assertion Markup Language for SSO).",
+      "domain": "User Administration"
+    },
+    {
+      "id": 48,
+      "question": "What is 'LDAP Integration' used for in ServiceNow?",
+      "type": "single",
+      "options": [
+        "To log all database queries",
+        "To synchronize users and groups from an enterprise directory like Active Directory",
+        "To link ServiceNow to an external CMDB",
+        "To configure low-code development permissions"
+      ],
+      "correct_answers": ["To synchronize users and groups from an enterprise directory like Active Directory"],
+      "explanation": "LDAP (Lightweight Directory Access Protocol) integration allows ServiceNow to authenticate users against and synchronize user/group data from enterprise directories like Microsoft Active Directory.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 49,
+      "question": "What is a 'Group' in ServiceNow?",
+      "type": "single",
+      "options": [
+        "A collection of users who share responsibilities or work assignments",
+        "A category of configuration items",
+        "A folder for storing reports",
+        "A container for workflow activities"
+      ],
+      "correct_answers": ["A collection of users who share responsibilities or work assignments"],
+      "explanation": "Groups in ServiceNow are collections of users who share similar roles or responsibilities. Groups are used for assignment (assigning tasks to a group), notifications, and access control.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 50,
+      "question": "What is a 'Role' in ServiceNow and how does it differ from a Group?",
+      "type": "single",
+      "options": [
+        "Roles and Groups are identical concepts",
+        "Roles define what a user can do (permissions); Groups define who works together (assignment/membership)",
+        "Roles define who works together; Groups define what users can do",
+        "Roles are for administrators only; Groups are for end users"
+      ],
+      "correct_answers": ["Roles define what a user can do (permissions); Groups define who works together (assignment/membership)"],
+      "explanation": "Roles are used to define permissions and access to functionality (what you can see and do). Groups are collections of users typically used for task assignment and notifications (who does the work). A user can have multiple roles and belong to multiple groups.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 51,
+      "question": "What is the System Dictionary in ServiceNow?",
+      "type": "single",
+      "options": [
+        "A glossary of ServiceNow terminology",
+        "A repository that stores metadata about all tables and fields in the platform",
+        "A translation tool for multi-language support",
+        "A list of all active plugins"
+      ],
+      "correct_answers": ["A repository that stores metadata about all tables and fields in the platform"],
+      "explanation": "The System Dictionary (sys_dictionary) stores metadata about every table and field in ServiceNow, including field types, lengths, labels, default values, and validation rules. It defines the structure of the platform.",
+      "domain": "ServiceNow Platform Overview"
+    },
+    {
+      "id": 52,
+      "question": "What information does the System Dictionary contain? (Select 3 answers)",
+      "type": "multi",
+      "options": [
+        "Field data types",
+        "Field labels",
+        "User passwords",
+        "Default values",
+        "SSL certificate details"
+      ],
+      "correct_answers": ["Field data types", "Field labels", "Default values"],
+      "explanation": "The System Dictionary contains metadata about fields including their data type (string, integer, reference, etc.), labels (display names), default values, maximum lengths, and other attributes that define field behavior.",
+      "domain": "ServiceNow Platform Overview"
+    },
+    {
+      "id": 53,
+      "question": "What is 'Table Inheritance' in ServiceNow?",
+      "type": "single",
+      "options": [
+        "The ability to copy records from one table to another",
+        "The mechanism by which a child table inherits all fields from a parent table",
+        "The process of importing a table from an external database",
+        "The feature that allows tables to share SLAs"
+      ],
+      "correct_answers": ["The mechanism by which a child table inherits all fields from a parent table"],
+      "explanation": "ServiceNow uses a hierarchical data model where tables can extend other tables. A child table inherits all fields, business rules, and access controls from its parent table, while also having its own unique fields.",
+      "domain": "ServiceNow Platform Overview"
+    },
+    {
+      "id": 54,
+      "question": "Which of the following Variable Types can be added to a Service Catalog Item? (Select 3 answers)",
+      "type": "multi",
+      "options": [
+        "Single Line Text",
+        "Multiple Choice",
+        "Reference",
+        "Approval",
+        "Timer"
+      ],
+      "correct_answers": ["Single Line Text", "Multiple Choice", "Reference"],
+      "explanation": "Service Catalog Items use Variables to collect information from requesters. Common variable types include Single Line Text, Multiple Choice (radio buttons or checkboxes), Reference (to look up records from another table), Date, and many others.",
+      "domain": "Self Service & Automation"
+    },
+    {
+      "id": 55,
+      "question": "What is the purpose of a 'Catalog Variable Set'?",
+      "type": "single",
+      "options": [
+        "To group catalog items into categories",
+        "To create reusable groups of variables that can be shared across multiple catalog items",
+        "To define approval conditions for catalog requests",
+        "To set visibility rules for catalog categories"
+      ],
+      "correct_answers": ["To create reusable groups of variables that can be shared across multiple catalog items"],
+      "explanation": "Variable Sets are reusable groups of variables that can be attached to multiple catalog items. This promotes consistency and reduces duplication when the same set of questions appears on multiple catalog items.",
+      "domain": "Self Service & Automation"
+    },
+    {
+      "id": 56,
+      "question": "How are Workflows moved between ServiceNow instances?",
+      "type": "single",
+      "options": [
+        "They are exported as XML files manually",
+        "Through Update Sets, like other configuration changes",
+        "They must be recreated manually on each instance",
+        "Through LDAP synchronization"
+      ],
+      "correct_answers": ["Through Update Sets, like other configuration changes"],
+      "explanation": "Workflows, like other configuration artifacts, are captured in Update Sets and can be moved between instances (Development > Test > Production) using the Update Set promotion process.",
+      "domain": "Development & Deployment"
+    },
+    {
+      "id": 57,
+      "question": "What is a 'UI Action' in ServiceNow?",
+      "type": "single",
+      "options": [
+        "A scheduled automation that runs on a timer",
+        "A button, link, or menu item on a form or list that executes a script when clicked",
+        "A client-side validation rule",
+        "A type of notification template"
+      ],
+      "correct_answers": ["A button, link, or menu item on a form or list that executes a script when clicked"],
+      "explanation": "UI Actions create interactive elements (buttons, links, menu options) on forms and lists. When a user clicks them, they can execute server-side or client-side scripts. Common examples include 'Resolve Incident' buttons.",
+      "domain": "UI Configuration"
+    },
+    {
+      "id": 58,
+      "question": "What is the purpose of 'Inactivity Monitor' in ServiceNow SLAs?",
+      "type": "single",
+      "options": [
+        "To monitor users who have been inactive for a period",
+        "To pause an SLA timer when a record has not been updated for a specified period",
+        "To automatically close incidents after a period of inactivity",
+        "To trigger escalations when no action is taken"
+      ],
+      "correct_answers": ["To pause an SLA timer when a record has not been updated for a specified period"],
+      "explanation": "The Inactivity Monitor can pause an SLA timer if a record hasn't been updated within a specified time frame. This prevents SLA breaches from accumulating when waiting on external dependencies.",
+      "domain": "ITSM"
+    },
+    {
+      "id": 59,
+      "question": "What is 'High Security Settings' in ServiceNow?",
+      "type": "single",
+      "options": [
+        "An encryption module for database fields",
+        "A set of enhanced security configurations that restrict access to certain system features",
+        "A firewall configuration for the ServiceNow instance",
+        "A compliance module for GDPR"
+      ],
+      "correct_answers": ["A set of enhanced security configurations that restrict access to certain system features"],
+      "explanation": "High Security Settings in ServiceNow enables a mode that enforces stricter security policies, such as preventing the use of 'admin' override in scripts, restricting debug mode, and enforcing stronger ACL evaluation. It requires the security_admin role to modify.",
+      "domain": "Security"
+    },
+    {
+      "id": 60,
+      "question": "A new employee joins the IT department and needs to perform work assigned to Network and Hardware groups. What would you do? (Select 3 answers)",
+      "type": "multi",
+      "options": [
+        "Add User Account to Hardware group",
+        "Add User Account to Software group",
+        "Modify ACL",
+        "Add roles to the user",
+        "Add User Account to Network group",
+        "Create User Account"
+      ],
+      "correct_answers": ["Add User Account to Hardware group", "Add User Account to Network group", "Create User Account"],
+      "explanation": "To set up a new employee in ServiceNow, you need to: (1) Create a User Account for them, (2) Add them to the Network group so they receive work assigned to Network, and (3) Add them to the Hardware group so they receive work assigned to Hardware. Modifying ACLs is not necessary for group membership.",
+      "domain": "User Administration"
+    }
+  ]
+}

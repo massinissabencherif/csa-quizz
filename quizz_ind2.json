@@ -1,0 +1,670 @@
+{
+  "title": "Quizz IND 2 - ServiceNow CSA Zurich 2026",
+  "description": "46 questions extraites des captures du dossier quizz_ind2.",
+  "total_questions": 46,
+  "questions": [
+    {
+      "id": 1,
+      "question": "To retrieve an update set from a remote instance, in the Production instance, navigate to:",
+      "type": "single",
+      "options": [
+        "All > Update Sets > Update Sources",
+        "All > System Update Sets > Update Sources",
+        "All > System Update Sets > Retrieved Sources",
+        "All > System Definition > Update Sources",
+        "All > System Update Sets > Committed Sources"
+      ],
+      "correct_answers": ["All > System Update Sets > Update Sources"],
+      "explanation": "Update Sources are configured under System Update Sets, and are used to retrieve update sets from remote instances.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 2,
+      "question": "As an IT employee what interface would you use, if you wanted to browse internal IT documentation, like troubleshooting scripts and FAQs?",
+      "type": "single",
+      "options": [
+        "ServiceNow Wiki",
+        "SharePoint",
+        "Knowledge",
+        "Stack Overflow"
+      ],
+      "correct_answers": ["Knowledge"],
+      "explanation": "The Knowledge application is used to browse internal documentation, FAQs, troubleshooting articles, and similar knowledge content.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 3,
+      "question": "Which one of the following statements describes the contents of the Configuration Management Database (CMDB)?",
+      "type": "single",
+      "options": [
+        "The CMDB archives all Service Management PaaS equipment metadata and usage statistics",
+        "The CMDB contains ITIL process data pertaining to configuration items",
+        "The CMDB contains the Business Rules that direct the intangible, configurable assets used by a company",
+        "The CMDB contains data about tangible and intangible business assets"
+      ],
+      "correct_answers": ["The CMDB contains data about tangible and intangible business assets"],
+      "explanation": "The CMDB stores data about configuration items and assets, including tangible and intangible business assets.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 4,
+      "question": "What are the three key tables in an enterprise CMDB? Select 3 answers.",
+      "type": "multi",
+      "options": [
+        "sn_cmdb",
+        "cmdb_bak",
+        "sn_cmdb_bak",
+        "cmdb_rel_ci",
+        "cmdb",
+        "cmdb_ci"
+      ],
+      "correct_answers": ["cmdb_rel_ci", "cmdb", "cmdb_ci"],
+      "explanation": "The core enterprise CMDB tables include cmdb, cmdb_ci, and cmdb_rel_ci for relationships.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 5,
+      "question": "Your customer would like to create a new template to notify users who are affected by network outages at their site. Which module would you use to create a new notification?",
+      "type": "single",
+      "options": [
+        "System Properties > Email > Settings",
+        "User Preferences > Email > Notifications",
+        "Click Gear > Notifications > New",
+        "Administration > Notification Overview",
+        "System Notification > Email > Notifications"
+      ],
+      "correct_answers": ["System Notification > Email > Notifications"],
+      "explanation": "Email notification records are created and managed from System Notification > Email > Notifications.",
+      "domain": "Notifications"
+    },
+    {
+      "id": 6,
+      "question": "A Role is defined as what?",
+      "type": "single",
+      "options": [
+        "A set of user access policies",
+        "A collection of permissions",
+        "A set of access control rules",
+        "A Persona in a workflow"
+      ],
+      "correct_answers": ["A collection of permissions"],
+      "explanation": "A role is a collection of permissions that can be granted to users or groups.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 7,
+      "question": "If a knowledge base has no access details specified, what users are able to read articles in that knowledge base?",
+      "type": "single",
+      "options": [
+        "No users",
+        "itil users",
+        "Any user with an article's permalink",
+        "Users with kb_user role",
+        "Any active user"
+      ],
+      "correct_answers": ["Any active user"],
+      "explanation": "If no access criteria restrict a knowledge base, active users can read its articles.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 8,
+      "question": "What catalog tool would you use to create a catalog item or record producer?",
+      "type": "single",
+      "options": [
+        "Workflow Designer",
+        "Catalog Formatter",
+        "Catalog Designer",
+        "Catalog Builder"
+      ],
+      "correct_answers": ["Catalog Builder"],
+      "explanation": "Catalog Builder provides a guided experience for creating catalog items and record producers.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 9,
+      "question": "What is common between CIs, Users, Groups?",
+      "type": "single",
+      "options": [
+        "Any changes to these are not captured in an update set",
+        "sys_db_object is parent of all tables",
+        "All changes to these are captured in an update set",
+        "They are stored in the same base table cmdb"
+      ],
+      "correct_answers": ["Any changes to these are not captured in an update set"],
+      "explanation": "CIs, users, and groups are data records, and data changes are generally not captured in update sets.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 10,
+      "question": "Tables may have a One to Many relationships. From the Service Catalog, what are examples of tables having a one to many relationships? Select 3 answers.",
+      "type": "multi",
+      "options": [
+        "One Request can have many Requested Items",
+        "One Requested Item can have many Catalog Tasks",
+        "One Requested Item can have many Approvals",
+        "One Approval can have many Requests",
+        "One Cart can have many Requests"
+      ],
+      "correct_answers": ["One Request can have many Requested Items", "One Requested Item can have many Catalog Tasks", "One Requested Item can have many Approvals"],
+      "explanation": "A request can contain multiple requested items, and a requested item can have multiple catalog tasks or approvals.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 11,
+      "question": "In what order are Access Controls evaluated?",
+      "type": "single",
+      "options": [
+        "Table-level - most specific to most general; then Field-level - most specific to most general",
+        "Field-level - most specific to most general; then Table-level - most specific to most general",
+        "Field-level - most general to most specific; then Row-level - most specific to most general",
+        "Table-level - most specific to most general, then Row-level - most specific to most general"
+      ],
+      "correct_answers": ["Table-level - most specific to most general; then Field-level - most specific to most general"],
+      "explanation": "The source screenshot marks table-level ACLs from most specific to most general, followed by field-level ACLs from most specific to most general.",
+      "domain": "Security"
+    },
+    {
+      "id": 12,
+      "question": "What is the name of the string that displays filter criteria?",
+      "type": "single",
+      "options": [
+        "Menu",
+        "Choice",
+        "Topic",
+        "Breadcrumb"
+      ],
+      "correct_answers": ["Breadcrumb"],
+      "explanation": "The breadcrumb shows the current filter criteria on a list.",
+      "domain": "Lists and Filters"
+    },
+    {
+      "id": 13,
+      "question": "Virtual agent capabilities include which three of the following?",
+      "type": "multi",
+      "options": [
+        "Performing diagnostics",
+        "Providing tutorial (how to) information",
+        "Translating conversations",
+        "Elevated role functions",
+        "Answering FAQs"
+      ],
+      "correct_answers": ["Performing diagnostics", "Providing tutorial (how to) information", "Answering FAQs"],
+      "explanation": "Virtual Agent can provide diagnostics, tutorials or how-to guidance, and FAQ answers.",
+      "domain": "Virtual Agent"
+    },
+    {
+      "id": 14,
+      "question": "Which features allow you to update multiple records at one time? Select 2 answers.",
+      "type": "multi",
+      "options": [
+        "Update Selected Action",
+        "Bulk Record Update",
+        "Data Remediation Dashboard",
+        "Field Update Action",
+        "List Editor"
+      ],
+      "correct_answers": ["Update Selected Action", "List Editor"],
+      "explanation": "Update Selected Action and List Editor can be used to update multiple list records.",
+      "domain": "Lists"
+    },
+    {
+      "id": 15,
+      "question": "How can the abbreviation CSDM be expanded?",
+      "type": "single",
+      "options": [
+        "Customer Service Data Model",
+        "Common System Database Model",
+        "Customer System Data Media",
+        "Common Service Data Model"
+      ],
+      "correct_answers": ["Common Service Data Model"],
+      "explanation": "CSDM stands for Common Service Data Model.",
+      "domain": "CSDM"
+    },
+    {
+      "id": 16,
+      "question": "An order from the Service Catalog has been placed. Two records in the Platform are created as a result. Which two records are associated with this newly ordered item? Select 2 answers.",
+      "type": "multi",
+      "options": [
+        "A change record",
+        "A problem record",
+        "An incident record",
+        "A record of sc_req_item table",
+        "A record of sc_task"
+      ],
+      "correct_answers": ["A record of sc_req_item table", "A record of sc_task"],
+      "explanation": "A catalog order creates a requested item record and can create catalog task records for fulfillment.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 17,
+      "question": "A customer wants to use a client script to validate things on a form in order to make sure the submission makes sense. What type of client script would you recommend to meet this requirement?",
+      "type": "single",
+      "options": [
+        "onLoad()",
+        "onUpdate()",
+        "onSubmit()",
+        "onSubmission()"
+      ],
+      "correct_answers": ["onSubmit()"],
+      "explanation": "An onSubmit client script runs when a form is submitted and can validate data before submission completes.",
+      "domain": "Client Scripting"
+    },
+    {
+      "id": 18,
+      "question": "Which ServiceNow products can be used to discover and populate the CMDB? Select 2 answers.",
+      "type": "multi",
+      "options": [
+        "Finder",
+        "CMDB Integration Dashboard",
+        "CMDB Plug-in",
+        "IntegrationHub ETL",
+        "Discovery"
+      ],
+      "correct_answers": ["IntegrationHub ETL", "Discovery"],
+      "explanation": "Discovery and IntegrationHub ETL can be used to discover, import, and populate CMDB data.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 19,
+      "question": "Which system property is added and set to true in order to see impersonation events in the System Log?",
+      "type": "single",
+      "options": [
+        "glide.impersonation_setting",
+        "glide.sys.all_impersonation",
+        "glide.user_setting",
+        "glide.sys.admin_login",
+        "glide.sys.log_impersonation"
+      ],
+      "correct_answers": ["glide.sys.log_impersonation"],
+      "explanation": "The glide.sys.log_impersonation property enables logging of impersonation events.",
+      "domain": "Security"
+    },
+    {
+      "id": 20,
+      "question": "What type of user (persona) has clearly defined paths and workflows in the platform and has one or more roles, such as itil and approver_user?",
+      "type": "single",
+      "options": [
+        "Approving Manager",
+        "Workflow User",
+        "ITSM User",
+        "Service Desk User",
+        "Process User"
+      ],
+      "correct_answers": ["Process User"],
+      "explanation": "A Process User works in defined platform processes and typically has one or more roles.",
+      "domain": "User Personas"
+    },
+    {
+      "id": 21,
+      "question": "You are asked to create an option in the Service Catalog, which will allow a user to click Get Help and describe the issue they are having. These forms should create incident records, which are automatically routed to the Service Desk. Which method would you use?",
+      "type": "single",
+      "options": [
+        "Create Record Producer",
+        "Create Content Item",
+        "Create Catalog Item",
+        "Create Order Guide"
+      ],
+      "correct_answers": ["Create Record Producer"],
+      "explanation": "A Record Producer creates task-based records, such as incidents, from a catalog form.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 22,
+      "question": "What is the name of the table relationship, where two or more tables are related in a bi-directional relationship, so that the related records are visible from both tables in a related list?",
+      "type": "single",
+      "options": [
+        "Many to Many",
+        "Database View",
+        "One to Many",
+        "Extended"
+      ],
+      "correct_answers": ["Many to Many"],
+      "explanation": "A many-to-many relationship makes related records visible from both tables.",
+      "domain": "Tables"
+    },
+    {
+      "id": 23,
+      "question": "What feature do you use to specify which users are able to access a Service Catalog Item?",
+      "type": "single",
+      "options": [
+        "Catalog User Role",
+        "Can Order Tab",
+        "Can Read Role",
+        "User Criteria"
+      ],
+      "correct_answers": ["User Criteria"],
+      "explanation": "User Criteria controls who can access or order catalog items.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 24,
+      "question": "Table Access Control rules are processed in the following order:",
+      "type": "single",
+      "options": [
+        "any table name (wildcard), parent table name, table name",
+        "table name, parent table name, any table name (wildcard)",
+        "any table name (wildcard), table name, parent table name",
+        "parent table name, table name, any table name (wildcard)"
+      ],
+      "correct_answers": ["table name, parent table name, any table name (wildcard)"],
+      "explanation": "The source screenshot marks the table-specific rule first, then parent table, then wildcard.",
+      "domain": "Security"
+    },
+    {
+      "id": 25,
+      "question": "What types of entities can receive task assignments in ServiceNow? Select 2 answers.",
+      "type": "multi",
+      "options": [
+        "Users",
+        "Groups",
+        "Teams",
+        "Departments"
+      ],
+      "correct_answers": ["Users", "Groups"],
+      "explanation": "Tasks are commonly assigned to users and groups.",
+      "domain": "Task Management"
+    },
+    {
+      "id": 26,
+      "question": "You have been asked to create a way for users to order a new iPhone, but only if they get two levels of approval. The approvers and users should be automatically notified at each approval level. What feature would you use to manage the approvals and notifications?",
+      "type": "single",
+      "options": [
+        "Approval Criteria",
+        "Approval Chains",
+        "Parent-Child Approvers",
+        "Approver Delegates",
+        "Flows"
+      ],
+      "correct_answers": ["Flows"],
+      "explanation": "Flows can automate approvals, tasks, and notifications for catalog fulfillment.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 27,
+      "question": "Which ServiceNow capability allows you to provide knowledge articles via a conversational messaging interface?",
+      "type": "single",
+      "options": [
+        "Agent Assist",
+        "Now Messenger",
+        "Connect Agent",
+        "Virtual Agent"
+      ],
+      "correct_answers": ["Virtual Agent"],
+      "explanation": "Virtual Agent provides a conversational interface that can surface knowledge articles and answers.",
+      "domain": "Virtual Agent"
+    },
+    {
+      "id": 28,
+      "question": "Access Control rules may provide access security for which of the following database objects?",
+      "type": "single",
+      "options": [
+        "For a specific role, group, or user",
+        "For specific groups",
+        "For a specific row, column, or table",
+        "For a specific CMDB Configuration item"
+      ],
+      "correct_answers": ["For a specific row, column, or table"],
+      "explanation": "ACLs secure database access at the table, row, and field or column level.",
+      "domain": "Security"
+    },
+    {
+      "id": 29,
+      "question": "A new Service Desk employee in Latin America complains that the create dates and times are incorrect on their Incident list. What would you suggest to fix this issue?",
+      "type": "single",
+      "options": [
+        "Have them correct the time zone on their computer",
+        "Have them use the gear icon to set the employee's time zone",
+        "Recommend they use Chrome, instead of Explorer",
+        "Use the system properties to correct the instance's time zone",
+        "Have them clear their cache"
+      ],
+      "correct_answers": ["Have them use the gear icon to set the employee's time zone"],
+      "explanation": "Date and time display issues for a user are usually fixed by setting the user's time zone preference.",
+      "domain": "User Preferences"
+    },
+    {
+      "id": 30,
+      "question": "On a filter condition, there is an element, which is based on the table, the user access rights, and columns on the table. What is this element called?",
+      "type": "single",
+      "options": [
+        "Attribute",
+        "Table",
+        "Column",
+        "Label",
+        "Field"
+      ],
+      "correct_answers": ["Field"],
+      "explanation": "The field selector in a filter condition is based on the table, available columns, and the user's access rights.",
+      "domain": "Lists and Filters"
+    },
+    {
+      "id": 31,
+      "question": "A customer has asked for the following updates to a form: Make Resolution code Mandatory, when state is changed to Resolved. Hide Major Incident check box, unless logged in user has Major Incident Manager role. What type of rule(s) would you use to implement this requirement?",
+      "type": "single",
+      "options": [
+        "Dictionary Design",
+        "Business Rule",
+        "Form Constraint",
+        "UI Design",
+        "UI Policy"
+      ],
+      "correct_answers": ["UI Policy"],
+      "explanation": "UI Policies provide a no-code way to make fields mandatory, read-only, or hidden based on conditions.",
+      "domain": "Forms"
+    },
+    {
+      "id": 32,
+      "question": "Which mobile application is designed to interact with customer support and is not customizable?",
+      "type": "single",
+      "options": [
+        "Now Mobile",
+        "Mobile Onboarding",
+        "Now Support",
+        "Now Onboarding",
+        "HI Support"
+      ],
+      "correct_answers": ["Now Support"],
+      "explanation": "Now Support is the mobile application for interacting with ServiceNow customer support and is not customizable.",
+      "domain": "Mobile"
+    },
+    {
+      "id": 33,
+      "question": "The customer has asked that you change the default layout of the Task list. They would like these columns, in this order: Number, Task Type, Parent, Short Description, Assignment Group, Assigned to, Updated. What action should you take?",
+      "type": "single",
+      "options": [
+        "Right click on any column header, Context Menu > Configure > List Layout",
+        "Click List Context Menu > Configure > Columns",
+        "Click List Context Menu > Personalize List",
+        "Right click List Gear icon > Configure > Columns"
+      ],
+      "correct_answers": ["Right click on any column header, Context Menu > Configure > List Layout"],
+      "explanation": "Configure > List Layout changes the default list column layout and ordering.",
+      "domain": "Lists"
+    },
+    {
+      "id": 34,
+      "question": "What is the most common role that has access to almost all platform features, functions, and data?",
+      "type": "single",
+      "options": [
+        "Base Admin [base_admin]",
+        "Admin [sn_admin]",
+        "Security Admin [security_admin]",
+        "Sys Admin [sys_admin]",
+        "System Administrator [admin]"
+      ],
+      "correct_answers": ["System Administrator [admin]"],
+      "explanation": "The admin role is the common platform administrator role with broad access.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 35,
+      "question": "What resource can you use to view details of the tables and configuration items (CIs) associated with a particular use case?",
+      "type": "single",
+      "options": [
+        "Scenario Dashboard",
+        "Common Service Data Model (CSDM) product view",
+        "CMDB Use Case Modeler",
+        "CI Use Case Modeler"
+      ],
+      "correct_answers": ["Common Service Data Model (CSDM) product view"],
+      "explanation": "The CSDM product view helps show tables and CIs associated with a use case.",
+      "domain": "CSDM"
+    },
+    {
+      "id": 36,
+      "question": "Automated Chatting agent available on the service portal is commonly referred to as?",
+      "type": "single",
+      "options": [
+        "Alexa",
+        "Agentless Bot",
+        "Chatbot",
+        "Virtual Agent"
+      ],
+      "correct_answers": ["Virtual Agent"],
+      "explanation": "ServiceNow's automated conversational agent is Virtual Agent.",
+      "domain": "Virtual Agent"
+    },
+    {
+      "id": 37,
+      "question": "You cannot deactivate a plugin, once it has been activated.",
+      "type": "single",
+      "options": [
+        "FALSE",
+        "True"
+      ],
+      "correct_answers": ["True"],
+      "explanation": "Once a plugin has been activated, it cannot simply be deactivated from the instance.",
+      "domain": "Plugins"
+    },
+    {
+      "id": 38,
+      "question": "Where can Admins check which release is running on a ServiceNow instance?",
+      "type": "single",
+      "options": [
+        "Stats module",
+        "system.upgraded table",
+        "Memory Stats module",
+        "Transactions log"
+      ],
+      "correct_answers": ["Stats module"],
+      "explanation": "The Stats module displays instance information including the running release.",
+      "domain": "Platform Administration"
+    },
+    {
+      "id": 39,
+      "question": "Which testing framework is used to test ServiceNow Applications?",
+      "type": "single",
+      "options": [
+        "Selenium",
+        "Automated Test Framework (ATF)",
+        "Junit",
+        "Test Driven Framework (TDF)"
+      ],
+      "correct_answers": ["Automated Test Framework (ATF)"],
+      "explanation": "Automated Test Framework (ATF) is ServiceNow's framework for testing ServiceNow applications.",
+      "domain": "Testing"
+    },
+    {
+      "id": 40,
+      "question": "Which module is used to access the knowledge bases which are available to a particular non-admin user?",
+      "type": "single",
+      "options": [
+        "Knowledge > Knowledge Bases",
+        "Knowledge > Overview",
+        "Knowledge > Home",
+        "Knowledge > All",
+        "Self Service > Knowledge"
+      ],
+      "correct_answers": ["Self Service > Knowledge"],
+      "explanation": "Non-admin users can access available knowledge through Self Service > Knowledge.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 41,
+      "question": "What is a no-code approach to control the mandatory or read-only state of a form field?",
+      "type": "single",
+      "options": [
+        "UI Script",
+        "Client Script",
+        "UI Rule",
+        "UI Action",
+        "UI Policy"
+      ],
+      "correct_answers": ["UI Policy"],
+      "explanation": "UI Policies provide no-code form behavior controls such as mandatory and read-only.",
+      "domain": "Forms"
+    },
+    {
+      "id": 42,
+      "question": "What type of query allows you to filter list data using normal words, instead of the condition builder?",
+      "type": "single",
+      "options": [
+        "Auto-suggest Query",
+        "Machine Learning Query",
+        "Alexa Query",
+        "Predictive Intelligence Query",
+        "Natural Language Query"
+      ],
+      "correct_answers": ["Natural Language Query"],
+      "explanation": "Natural Language Query lets users filter data using normal language rather than manually building conditions.",
+      "domain": "Lists and Filters"
+    },
+    {
+      "id": 43,
+      "question": "When managing tags, you can adjust who is able to see it. What are the visibility options? Select 3 answers.",
+      "type": "multi",
+      "options": [
+        "Roles and Permissions",
+        "Everyone",
+        "Me",
+        "Groups and Users"
+      ],
+      "correct_answers": ["Everyone", "Me", "Groups and Users"],
+      "explanation": "Tag visibility can be limited to yourself, shared with everyone, or shared with specific groups and users.",
+      "domain": "Tags"
+    },
+    {
+      "id": 44,
+      "question": "How would you distinguish between a Base Class table and a Parent Class table?",
+      "type": "single",
+      "options": [
+        "Extended tables can be extended from Parent tables or Base tables; but they cannot be extended from both",
+        "Base Class tables always have tables extended from them. Parent tables do not have tables extended from them",
+        "Extended tables are always extended from Parent tables. Extended tables are usually extended from Base tables",
+        "Base Class table is not extended from another table, Parent class tables may be extended from another table"
+      ],
+      "correct_answers": ["Base Class table is not extended from another table, Parent class tables may be extended from another table"],
+      "explanation": "A base class table does not extend another table; a parent class table can itself be extended from another table.",
+      "domain": "Tables"
+    },
+    {
+      "id": 45,
+      "question": "How are products and services in the Service Catalog organized?",
+      "type": "single",
+      "options": [
+        "Categories and Subcategories",
+        "Incidents and Problems",
+        "Tickets and Requests",
+        "Tasks and Subtasks"
+      ],
+      "correct_answers": ["Categories and Subcategories"],
+      "explanation": "Service Catalog items are organized using categories and subcategories.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 46,
+      "question": "A record is added to which table each time a knowledge article is viewed?",
+      "type": "single",
+      "options": [
+        "Knowledge Search Log [ts_query_kb]",
+        "Knowledge Use [kb_use]",
+        "Knowledge [kb_knowledge]",
+        "Knowledge Feedback [kb_feedback]"
+      ],
+      "correct_answers": ["Knowledge Use [kb_use]"],
+      "explanation": "The Knowledge Use [kb_use] table records knowledge article views.",
+      "domain": "Knowledge Management"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "title": "Quizz Examen PDF 2 - ServiceNow CSA Zurich 2026",
+  "description": "11 questions 100% inédites extraites du PDF 'CSA Questions document final', absentes de tous les quiz du HTML (QUIZZ 1 à TEST CORRECTION, IND 1-7, PRACTICE, CLAUDE).",
+  "total_questions": 11,
+  "questions": [
+    {
+      "id": 1,
+      "question": "A Service Catalog may include which of the following components?",
+      "type": "single",
+      "options": [
+        "Order Guides, Exchange Rates, Calendars",
+        "Order Guides, Catalog Items, and Interceptors",
+        "Catalog Items, Asset Contracts, Task Surveys",
+        "Record Producers, Order Guides, and Catalog Items"
+      ],
+      "correct_answers": [
+        "Record Producers, Order Guides, and Catalog Items"
+      ],
+      "explanation": "A Service Catalog contains Record Producers, Order Guides, and Catalog Items as its main components.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 2,
+      "question": "Which one of the following statements applies to a set of fields when they are coalesced during an import?",
+      "type": "single",
+      "options": [
+        "If a match is found using the coalesce fields, the existing record is updated with the information being imported",
+        "If a match is not found using the coalesce fields, the system does not create a Transform Map",
+        "If a match is found using the coalesce fields, the system creates a new record",
+        "If a match is not found using the coalesce fields, the existing record is updated with the information being imported"
+      ],
+      "correct_answers": [
+        "If a match is found using the coalesce fields, the existing record is updated with the information being imported"
+      ],
+      "explanation": "When coalescing fields during an import, if a matching record is found, the existing record is updated with the imported data rather than creating a duplicate.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 3,
+      "question": "Which type of tables may be extended by other tables, but do not extend another table?",
+      "type": "single",
+      "options": [
+        "Base Tables",
+        "Core Tables",
+        "Extended Tables",
+        "Custom Tables"
+      ],
+      "correct_answers": [
+        "Base Tables"
+      ],
+      "explanation": "Base Tables sit at the top of the table hierarchy: they can be extended by child tables, but they themselves do not extend any other table.",
+      "domain": "Tables"
+    },
+    {
+      "id": 4,
+      "question": "Access Control rules may be defined with which of the following permission requirements? (Choose three.)",
+      "type": "multi",
+      "options": [
+        "Roles",
+        "Conditional Expressions",
+        "Assignment Rules",
+        "Scripts",
+        "User Criteria",
+        "Groups"
+      ],
+      "correct_answers": [
+        "Roles",
+        "Conditional Expressions",
+        "Scripts"
+      ],
+      "explanation": "Access Control rules can use Roles, Conditional Expressions, and Scripts as permission requirements to control access.",
+      "domain": "Security"
+    },
+    {
+      "id": 5,
+      "question": "What is the difference between a UI Policy and Data Policy?",
+      "type": "single",
+      "options": [
+        "Data Policies run when data is entered through the form, by an Import Set, or by web services, while UI Policies are set only by web services",
+        "Data Policies can be converted into UI Policies, but UI Policies cannot be converted into Data Policies",
+        "Data Policies run regardless of how data is entered into ServiceNow, while UI Policies are used for form interactions",
+        "Data Policies run only after UI Policies run successfully"
+      ],
+      "correct_answers": [
+        "Data Policies run regardless of how data is entered into ServiceNow, while UI Policies are used for form interactions"
+      ],
+      "explanation": "Data Policies enforce rules on all data entry channels (UI, Import Sets, web services), while UI Policies only apply to form-based interactions in the browser.",
+      "domain": "Security"
+    },
+    {
+      "id": 6,
+      "question": "ServiceNow contains a resource which provides: a standard and shared set of service related definitions across ServiceNow products and platform that will enable and support true service level reporting; and a CMDB framework across our products and platform that will enable and support multiple configuration strategies. What resource do these statements describe?",
+      "type": "single",
+      "options": [
+        "Common Services Data Model (CSDM)",
+        "Information Technology Service Management (ITSM)",
+        "Configuration Management Database (CMDB)",
+        "Information Technology Infrastructure Library (ITIL)"
+      ],
+      "correct_answers": [
+        "Common Services Data Model (CSDM)"
+      ],
+      "explanation": "The Common Services Data Model (CSDM) provides a standard set of service-related definitions and a CMDB framework to support service level reporting and multiple configuration strategies.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 7,
+      "question": "Which ServiceNow resource is a framework that ensures the data your ServiceNow application requires maps correctly to the appropriate CMDB tables?",
+      "type": "single",
+      "options": [
+        "Common Service Data Model (CSDM)",
+        "Service Mapping Utility (SMU)",
+        "Service Schema Map (SSM)",
+        "CMDB Class Manager (CMDBCM)",
+        "CI Class Manager (CICM)"
+      ],
+      "correct_answers": [
+        "Common Service Data Model (CSDM)"
+      ],
+      "explanation": "The Common Service Data Model (CSDM) is the framework that ensures application data maps correctly to the appropriate CMDB tables.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 8,
+      "question": "What field contains a record's 32-character, unique identifier?",
+      "type": "single",
+      "options": [
+        "sn_rec_id",
+        "rec_id",
+        "u_id",
+        "sys_id",
+        "sn_gu_id",
+        "sn_sys_id",
+        "id"
+      ],
+      "correct_answers": [
+        "sys_id"
+      ],
+      "explanation": "The sys_id field stores each record's 32-character globally unique identifier (GUID).",
+      "domain": "Tables"
+    },
+    {
+      "id": 9,
+      "question": "What is used frequently to move customizations from one instance to another?",
+      "type": "single",
+      "options": [
+        "Update Sets",
+        "Code Sets",
+        "Update Packs",
+        "Configuration Logs",
+        "Remote Sets",
+        "Local Sets",
+        "Code Packs"
+      ],
+      "correct_answers": [
+        "Update Sets"
+      ],
+      "explanation": "Update Sets are the primary mechanism used to capture and transport customizations between ServiceNow instances.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 10,
+      "question": "What feature can track the amount of time that a task has been open, to ensure that tasks are completed within an allotted time?",
+      "type": "single",
+      "options": [
+        "Task Escalation Clock",
+        "Service Level Agreements",
+        "Inactivity Monitor",
+        "Response Time Clock",
+        "Business Time Remaining"
+      ],
+      "correct_answers": [
+        "Service Level Agreements"
+      ],
+      "explanation": "Service Level Agreements (SLAs) track how long a task has been open and generate breach warnings or escalations when time thresholds are exceeded.",
+      "domain": "SLA"
+    },
+    {
+      "id": 11,
+      "question": "What type of field allows you to look up values from one other table?",
+      "type": "single",
+      "options": [
+        "Reference",
+        "Verity",
+        "Options",
+        "Selections",
+        "Dot walk",
+        "Lookup"
+      ],
+      "correct_answers": [
+        "Reference"
+      ],
+      "explanation": "A Reference field creates a relationship to another table, allowing users to look up and select a specific record from that table.",
+      "domain": "Tables"
+    }
+  ]
+}

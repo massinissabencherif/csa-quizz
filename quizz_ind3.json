@@ -1,0 +1,838 @@
+{
+  "title": "Quizz IND 3 - ServiceNow CSA Zurich 2026",
+  "description": "52 questions extraites des captures du dossier quizz ind 3.",
+  "total_questions": 52,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Use ______ to categorize, flag, and locate your records",
+      "type": "single",
+      "options": [
+        "Search",
+        "Favourites",
+        "Tags",
+        "Bookmarks"
+      ],
+      "correct_answers": [
+        "Tags"
+      ],
+      "explanation": "Tags are used to categorize, flag, and locate records in ServiceNow.",
+      "domain": "Tags"
+    },
+    {
+      "id": 2,
+      "question": "Banner Color can be personalized from which section in ServiceNow?",
+      "type": "single",
+      "options": [
+        "Developer Section",
+        "Themes section",
+        "Navigation Pane",
+        "Not Possible"
+      ],
+      "correct_answers": [
+        "Themes section"
+      ],
+      "explanation": "Banner color and similar visual preferences are personalized from the Themes section.",
+      "domain": "Branding"
+    },
+    {
+      "id": 3,
+      "question": "What defines and monitors the guarantees established with an outside supplier and is a tool for supplier management?",
+      "type": "single",
+      "options": [
+        "Variables",
+        "Underpinning contract (UC)",
+        "Catalog Item Designer",
+        "systems, CI, caller"
+      ],
+      "correct_answers": [
+        "Underpinning contract (UC)"
+      ],
+      "explanation": "An underpinning contract defines and monitors guarantees established with an outside supplier.",
+      "domain": "Service Level Management"
+    },
+    {
+      "id": 4,
+      "question": "After high security plugin is activated, a security_admin privilege is created. What is an elevated privilege?",
+      "type": "single",
+      "options": [
+        "Used to enable the ITIL role to have an Admin type access",
+        "Users with the Admin role",
+        "Elevated privilege is used to promote extension tables",
+        "A role that has special permissions for the duration of the log in session"
+      ],
+      "correct_answers": [
+        "A role that has special permissions for the duration of the log in session"
+      ],
+      "explanation": "An elevated privilege temporarily grants special permissions for the current login session.",
+      "domain": "Security"
+    },
+    {
+      "id": 5,
+      "question": "Out of the below listed applications which will not run natively on smartphones?",
+      "type": "single",
+      "options": [
+        "Workflow",
+        "Service Catalog",
+        "Self-Service",
+        "User administration"
+      ],
+      "correct_answers": [
+        "Workflow"
+      ],
+      "explanation": "Workflow is not a native smartphone application experience.",
+      "domain": "Mobile"
+    },
+    {
+      "id": 6,
+      "question": "When is a workflow complete?",
+      "type": "single",
+      "options": [
+        "When the workflow runs out of activities",
+        "When the workflow reached to Delivery stage",
+        "When the workflow reached to End Activity",
+        "When the workflow reached to Complete stage"
+      ],
+      "correct_answers": [
+        "When the workflow reached to End Activity"
+      ],
+      "explanation": "A workflow is complete when it reaches the End activity.",
+      "domain": "Workflow"
+    },
+    {
+      "id": 7,
+      "question": "How does ServiceNow decide which application should be visible when a user login to ServiceNow?",
+      "type": "single",
+      "options": [
+        "UI Policies",
+        "Everybody can see all the applications",
+        "Defined on the basis of roles assigned to the user",
+        "Defined through Managers permission"
+      ],
+      "correct_answers": [
+        "Defined on the basis of roles assigned to the user"
+      ],
+      "explanation": "Application visibility is primarily controlled by the roles assigned to the user.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 8,
+      "question": "Which of the following options is an example of a UI Policy?",
+      "type": "single",
+      "options": [
+        "Creating a new field on form.",
+        "To make priority field mandatory.",
+        "Increasing width of field.",
+        "None of these."
+      ],
+      "correct_answers": [
+        "To make priority field mandatory."
+      ],
+      "explanation": "UI Policies can dynamically make fields mandatory, read-only, or visible on a form.",
+      "domain": "UI Policies"
+    },
+    {
+      "id": 9,
+      "question": "How do you monitor your ServiceNow servlet?",
+      "type": "single",
+      "options": [
+        "sys_id",
+        "Items",
+        "Stats.do",
+        "navpage.do"
+      ],
+      "correct_answers": [
+        "Stats.do"
+      ],
+      "explanation": "The stats.do page provides servlet and instance statistics.",
+      "domain": "Platform Administration"
+    },
+    {
+      "id": 10,
+      "question": "Where can Pause condition be used in SLA?",
+      "type": "single",
+      "options": [
+        "When putting Pending State",
+        "When putting Resolved State",
+        "It can be put on any desired field",
+        "None"
+      ],
+      "correct_answers": [
+        "It can be put on any desired field"
+      ],
+      "explanation": "SLA pause conditions can be defined using the desired condition fields.",
+      "domain": "Service Level Management"
+    },
+    {
+      "id": 11,
+      "question": "Which one of the following contains text search options?",
+      "type": "single",
+      "options": [
+        "Knowledge",
+        "Homepage",
+        "Lists",
+        "All of the above"
+      ],
+      "correct_answers": [
+        "All of the above"
+      ],
+      "explanation": "Text search is available across knowledge, homepages, lists, and other platform areas.",
+      "domain": "Search"
+    },
+    {
+      "id": 12,
+      "question": "In ServiceNow, which of the following statements about Metrics are correct?",
+      "type": "multi",
+      "options": [
+        "Metric can gather data as the data is updated",
+        "Metric measures data over time to show past history",
+        "Metric definition provides a declarative way of defining metrics and once defined, the data for the metric is gathered and occurences of the metric are calculated and stored",
+        "Metric is used to measure and evaluate the effectiveness of ITSM process"
+      ],
+      "correct_answers": [
+        "Metric can gather data as the data is updated",
+        "Metric measures data over time to show past history",
+        "Metric definition provides a declarative way of defining metrics and once defined, the data for the metric is gathered and occurences of the metric are calculated and stored",
+        "Metric is used to measure and evaluate the effectiveness of ITSM process"
+      ],
+      "explanation": "All listed statements describe ServiceNow metrics and metric definitions.",
+      "domain": "Metrics"
+    },
+    {
+      "id": 13,
+      "question": "Create Incident, Password Reset, and Report outage: what do these services in the Service Catalog have in common?",
+      "type": "single",
+      "options": [
+        "They direct the user to a catalog property",
+        "They direct the user to a record producer",
+        "They direct the user to a catalog UI policy",
+        "They direct the user to a catalog client script"
+      ],
+      "correct_answers": [
+        "They direct the user to a record producer"
+      ],
+      "explanation": "These catalog services commonly use record producers to create records from user-submitted information.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 14,
+      "question": "The manager plans to send the same report every month to the client via email. What can help with this?",
+      "type": "single",
+      "options": [
+        "Schedule",
+        "Scheduled Report",
+        "Scheduled Job",
+        "Date/Time field on the report record"
+      ],
+      "correct_answers": [
+        "Scheduled Report"
+      ],
+      "explanation": "Scheduled Reports can automatically email reports on a defined schedule.",
+      "domain": "Reporting"
+    },
+    {
+      "id": 15,
+      "question": "What do you need to do before you can use an Application-based trigger in your flow?",
+      "type": "single",
+      "options": [
+        "Activate application trigger spoke",
+        "Assign Application trigger role [sn_app_trigger_write] to SME",
+        "Activate application spoke, and plug-ins as needed",
+        "Activate application plugins only",
+        "Activate trigger security rules"
+      ],
+      "correct_answers": [
+        "Activate application spoke, and plug-ins as needed"
+      ],
+      "explanation": "Application-based Flow Designer triggers require the relevant spoke and any needed plugins to be active.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 16,
+      "question": "What is a key difference between Reporting and Performance Analytics?",
+      "type": "single",
+      "options": [
+        "Reports can be run on a scheduled basis; Performance Analytics cannot.",
+        "Performance Analytics can show trends; Reports cannot.",
+        "Performance Analytics contains snapshots of data taken over time; Reporting shows only the data as it is, at the moment the report is run.",
+        "Performance Analytics data can be published to Dashboards; Reports cannot.",
+        "Performance Analytics shows KPIs; Reporting does not."
+      ],
+      "correct_answers": [
+        "Performance Analytics contains snapshots of data taken over time; Reporting shows only the data as it is, at the moment the report is run."
+      ],
+      "explanation": "Performance Analytics stores periodic snapshots, while normal reports show current data at run time.",
+      "domain": "Reporting"
+    },
+    {
+      "id": 17,
+      "question": "The ServiceNow platform includes which types of interfaces? Select 3 answers.",
+      "type": "multi",
+      "options": [
+        "Now Mobile Apps",
+        "Back Office Dashboard",
+        "Service Portals",
+        "Agent Control Center",
+        "Now Platform User Interfaces",
+        "Field Service Taskboard"
+      ],
+      "correct_answers": [
+        "Now Mobile Apps",
+        "Service Portals",
+        "Now Platform User Interfaces"
+      ],
+      "explanation": "ServiceNow includes mobile apps, service portals, and the Now Platform user interfaces.",
+      "domain": "User Experience"
+    },
+    {
+      "id": 18,
+      "question": "Which database provides a logical model of your company infrastructure by identifying, controlling, maintaining and verifying CIs that exist?",
+      "type": "single",
+      "options": [
+        "ITSM",
+        "CIBM",
+        "LDAP",
+        "CMDB",
+        "CSDM"
+      ],
+      "correct_answers": [
+        "CMDB"
+      ],
+      "explanation": "The CMDB stores configuration items and their relationships as a logical model of the infrastructure.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 19,
+      "question": "There is no need to create new Import Set for every time you need to import data, you can reuse the Import Set if you're importing data with the same columns",
+      "type": "single",
+      "options": [
+        "FALSE",
+        "True"
+      ],
+      "correct_answers": [
+        "True"
+      ],
+      "explanation": "An import set can be reused when importing data with the same structure and columns.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 20,
+      "question": "What ServiceNow API will you use to retrieve the incident data in the server script?",
+      "type": "single",
+      "options": [
+        "g_form",
+        "GlideRecord",
+        "GlideApi",
+        "GlideData"
+      ],
+      "correct_answers": [
+        "GlideRecord"
+      ],
+      "explanation": "GlideRecord is the server-side API used to query and work with table records.",
+      "domain": "Scripting"
+    },
+    {
+      "id": 21,
+      "question": "Which of the following modules can be used to track the requests that you submitted?",
+      "type": "single",
+      "options": [
+        "Self-Service > Requests",
+        "Self-Service > My Submitted Requests",
+        "Self-Service > My Service Requests",
+        "Self-Service > My Requests"
+      ],
+      "correct_answers": [
+        "Self-Service > My Requests"
+      ],
+      "explanation": "Submitted requests are tracked from the Self-Service > My Requests module.",
+      "domain": "Self Service"
+    },
+    {
+      "id": 22,
+      "question": "Delegated developers automatically get the permission for deployment.",
+      "type": "single",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct_answers": [
+        "False"
+      ],
+      "explanation": "Delegated development permissions do not automatically include deployment permissions.",
+      "domain": "App Engine"
+    },
+    {
+      "id": 23,
+      "question": "One of the important features in Now Platform is that it is specialized to specific departments",
+      "type": "single",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct_answers": [
+        "False"
+      ],
+      "explanation": "The Now Platform is a broad enterprise platform, not limited to one specific department.",
+      "domain": "Platform Overview"
+    },
+    {
+      "id": 24,
+      "question": "You can approve/reject an approval request record by right clicking the approval request in the list and then selecting approve or reject",
+      "type": "single",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct_answers": [
+        "True"
+      ],
+      "explanation": "Approval records can be approved or rejected from list context actions when the user has access.",
+      "domain": "Approvals"
+    },
+    {
+      "id": 25,
+      "question": "Import Articles button can be used to import articles from Word documents into the knowledge base",
+      "type": "single",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct_answers": [
+        "True"
+      ],
+      "explanation": "Knowledge articles can be imported from Word documents using the Import Articles function.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 26,
+      "question": "Related lists do NOT appear on a form until a record has been saved to the database",
+      "type": "single",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct_answers": [
+        "True"
+      ],
+      "explanation": "Related lists rely on a saved parent record before related records can be displayed.",
+      "domain": "Forms"
+    },
+    {
+      "id": 27,
+      "question": "ATF can consist of steps that run on web browser",
+      "type": "single",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct_answers": [
+        "True"
+      ],
+      "explanation": "Automated Test Framework tests can include client-side steps that run in a web browser.",
+      "domain": "Automated Test Framework"
+    },
+    {
+      "id": 28,
+      "question": "Which module displays a list of tasks assigned to a user's group but not yet to a specific user?",
+      "type": "single",
+      "options": [
+        "Service Desk > My Groups Work",
+        "Self-Service > My Groups Work",
+        "Service Desk > My Work",
+        "Service Desk > Unassigned Tasks",
+        "Self-Service > My Work",
+        "Self-Service > Unassigned Tasks"
+      ],
+      "correct_answers": [
+        "Service Desk > My Groups Work"
+      ],
+      "explanation": "Service Desk > My Groups Work shows work assigned to the user's group but not necessarily to the user.",
+      "domain": "Task Management"
+    },
+    {
+      "id": 29,
+      "question": "Which module can be used to see a list of events that have been triggered?",
+      "type": "single",
+      "options": [
+        "System Policy > Events > Event Log",
+        "System Policy > Event Log",
+        "System Policy > Events",
+        "System Policy > Events > Triggered Events"
+      ],
+      "correct_answers": [
+        "System Policy > Events > Event Log"
+      ],
+      "explanation": "Triggered events are viewed in the Event Log under System Policy > Events.",
+      "domain": "Events"
+    },
+    {
+      "id": 30,
+      "question": "Which of the following concepts are associated with the ServiceNow CMDB? (Choose four)",
+      "type": "multi",
+      "options": [
+        "Service Processes",
+        "Tables and Fields",
+        "A Database",
+        "User Permissions",
+        "The Dependency View"
+      ],
+      "correct_answers": [
+        "Service Processes",
+        "Tables and Fields",
+        "A Database",
+        "The Dependency View"
+      ],
+      "explanation": "The CMDB is associated with service processes, tables and fields, a database structure, and dependency views.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 31,
+      "question": "What Details does a knowledge article hold? (Select all that apply)",
+      "type": "multi",
+      "options": [
+        "Known errors",
+        "User Solutions",
+        "Troubleshooting tips",
+        "User information",
+        "All of the above"
+      ],
+      "correct_answers": [
+        "Known errors",
+        "User Solutions",
+        "Troubleshooting tips"
+      ],
+      "explanation": "Knowledge articles can contain known errors, user solutions, and troubleshooting tips.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 32,
+      "question": "Is it true that System upgrade schedule auto-updates an existing MID server to the latest build on a ServiceNow instance?",
+      "type": "single",
+      "options": [
+        "FALSE",
+        "TRUE"
+      ],
+      "correct_answers": [
+        "FALSE"
+      ],
+      "explanation": "A system upgrade schedule does not automatically update an existing MID Server to the latest build.",
+      "domain": "MID Server"
+    },
+    {
+      "id": 33,
+      "question": "What related tables does the schema map show?",
+      "type": "single",
+      "options": [
+        "Sys_user",
+        "Cmdb_ci_computers",
+        "Class extension or reference",
+        "All of the above"
+      ],
+      "correct_answers": [
+        "Class extension or reference"
+      ],
+      "explanation": "A schema map shows relationships such as class extension and reference relationships.",
+      "domain": "Schema Map"
+    },
+    {
+      "id": 34,
+      "question": "Form Context Menu provides a graphical representation of parent tables related to a specific table.",
+      "type": "single",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "correct_answers": [
+        "FALSE"
+      ],
+      "explanation": "The schema map, not the form context menu, provides a graphical representation of related tables.",
+      "domain": "Data Model"
+    },
+    {
+      "id": 35,
+      "question": "Resetting the list layout globally will override personal preferences.",
+      "type": "single",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "correct_answers": [
+        "TRUE"
+      ],
+      "explanation": "A global reset of list layout can override users' personal list layout preferences.",
+      "domain": "Lists"
+    },
+    {
+      "id": 36,
+      "question": "When relating to Task SLA Time-Based Fields, the Breach time is the same as Planned end time.",
+      "type": "single",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "correct_answers": [
+        "FALSE"
+      ],
+      "explanation": "Breach time and planned end time are not the same Task SLA time-based field.",
+      "domain": "Service Level Management"
+    },
+    {
+      "id": 37,
+      "question": "Which is the correct role that allows you personalising a list view on a ServiceNow instance?",
+      "type": "single",
+      "options": [
+        "admin",
+        "personalize_control",
+        "personalize_form",
+        "ess role",
+        "personalize_list"
+      ],
+      "correct_answers": [
+        "personalize_list"
+      ],
+      "explanation": "The personalize_list role allows list view personalization.",
+      "domain": "Lists"
+    },
+    {
+      "id": 38,
+      "question": "What is retroactive start in SLA?",
+      "type": "single",
+      "options": [
+        "It is used for attaching SLA from a particularly created date & time without attaching SLA on the opened time.",
+        "This is used for calculating duration of SLA.",
+        "Through this field we can stop SLA on any condition.",
+        "This field is not there on SLA Definition page."
+      ],
+      "correct_answers": [
+        "It is used for attaching SLA from a particularly created date & time without attaching SLA on the opened time."
+      ],
+      "explanation": "Retroactive start allows an SLA to start from a specified earlier date and time rather than the opened time.",
+      "domain": "Service Level Management"
+    },
+    {
+      "id": 39,
+      "question": "Can you change the number prefix from \"INC\" to \"IN\" for incident table?",
+      "type": "single",
+      "options": [
+        "System definition - Data dictionary.",
+        "System definition - Auto number",
+        "System definition - Number maintenance table(sys_number).",
+        "No. It is not possible."
+      ],
+      "correct_answers": [
+        "System definition - Number maintenance table(sys_number)."
+      ],
+      "explanation": "Record number prefixes are managed through the Number Maintenance table.",
+      "domain": "Number Maintenance"
+    },
+    {
+      "id": 40,
+      "question": "Enhanced notification preferences allow users to manage their notification subscriptions and channels. What options are available for users when setting their notification preferences in Next Experience? (Select 3)",
+      "type": "multi",
+      "options": [
+        "Set global notification preferences for all active users in the system.",
+        "Enable or disable a particular channel for receiving notifications.",
+        "Create, edit, or delete notification channels for instant messages, email, SMS, and voice.",
+        "Create, edit, or delete system notifications for a particular channel.",
+        "Create custom notifications by subscribing to system notifications and applying desired conditions."
+      ],
+      "correct_answers": [
+        "Enable or disable a particular channel for receiving notifications.",
+        "Create, edit, or delete notification channels for instant messages, email, SMS, and voice.",
+        "Create custom notifications by subscribing to system notifications and applying desired conditions."
+      ],
+      "explanation": "Users can manage notification channels and create custom notification subscriptions, but they cannot globally set preferences for all users.",
+      "domain": "Notifications"
+    },
+    {
+      "id": 41,
+      "question": "To access knowledge articles without login, the knowledge article must be?",
+      "type": "single",
+      "options": [
+        "Set to public",
+        "Set to review",
+        "Set to Private",
+        "Set to retire"
+      ],
+      "correct_answers": [
+        "Set to public"
+      ],
+      "explanation": "A knowledge article must be public to be accessed without logging in.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 42,
+      "question": "What can you do with a service catalog item once it's built?",
+      "type": "single",
+      "options": [
+        "Publish it in the service catalog",
+        "Group in an order guide",
+        "Show users questions and choices",
+        "All of the above"
+      ],
+      "correct_answers": [
+        "All of the above"
+      ],
+      "explanation": "A catalog item can be published, grouped in an order guide, and configured to show questions and choices.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 43,
+      "question": "What do requesters see when they go to the service catalog?",
+      "type": "single",
+      "options": [
+        "Homepage",
+        "Record",
+        "News",
+        "Self-service items"
+      ],
+      "correct_answers": [
+        "Self-service items"
+      ],
+      "explanation": "Requesters see self-service catalog items in the Service Catalog.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 44,
+      "question": "Where do you change the banner of the application?",
+      "type": "single",
+      "options": [
+        "Order it from Service Catalog",
+        "cmn_location",
+        "Application Navigator",
+        "System Properties and in CSS Properties"
+      ],
+      "correct_answers": [
+        "System Properties and in CSS Properties"
+      ],
+      "explanation": "Application banner settings are changed through system properties and CSS properties.",
+      "domain": "Branding"
+    },
+    {
+      "id": 45,
+      "question": "If the Default update set is marked complete:",
+      "type": "single",
+      "options": [
+        "The changes are tracked in the user's current update set.",
+        "The system creates another update set named Default1 and uses it as the default update set.",
+        "The instance fails.",
+        "The default update set cannot be marked completed."
+      ],
+      "correct_answers": [
+        "The system creates another update set named Default1 and uses it as the default update set."
+      ],
+      "explanation": "If the default update set is completed, ServiceNow creates another default update set and uses it as the new default.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 46,
+      "question": "Which of the following modules are available to ITIL users by default?",
+      "type": "single",
+      "options": [
+        "Incident, Problem, Change",
+        "Self-Service, Knowledge, Change",
+        "Time Cards, Reports, Knowledge",
+        "Incident, Problem, Change, Service Catalog"
+      ],
+      "correct_answers": [
+        "Incident, Problem, Change, Service Catalog"
+      ],
+      "explanation": "ITIL users commonly have access to Incident, Problem, Change, and Service Catalog modules by default.",
+      "domain": "ITSM"
+    },
+    {
+      "id": 47,
+      "question": "A new group has been created to access service catalog requests however the group members are not able to access it. What is the BEST practice that should be followed to make sure the group can access the requests?",
+      "type": "single",
+      "options": [
+        "Assign catalog role to the group and then add users to the group",
+        "Assign catalog role to individual users and then add them to the group",
+        "Assign catalog role to individual users",
+        "Assign catalog role to individual users and to the group"
+      ],
+      "correct_answers": [
+        "Assign catalog role to the group and then add users to the group"
+      ],
+      "explanation": "Best practice is to assign the required catalog role to the group, then manage access through group membership.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 48,
+      "question": "How do you get to the categories on an incident and other table?",
+      "type": "single",
+      "options": [
+        "Go to system definition > choice list",
+        "In the task SLA form",
+        "Base Class",
+        "Go to social it > feed administration > messages"
+      ],
+      "correct_answers": [
+        "Go to system definition > choice list"
+      ],
+      "explanation": "Category choices are managed through choice lists under System Definition.",
+      "domain": "Choices"
+    },
+    {
+      "id": 49,
+      "question": "All workflows absolutely must have a beginning and an end.",
+      "type": "single",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "correct_answers": [
+        "TRUE"
+      ],
+      "explanation": "Workflows require a start and an end to define their execution path.",
+      "domain": "Workflow"
+    },
+    {
+      "id": 50,
+      "question": "Which among the following tables cannot be deleted?",
+      "type": "single",
+      "options": [
+        "Semaphores control the number of user transactions that can be run in parallel. It makes sure there aren't too many things running at once",
+        "Approvals, conditions, notifications, tasks, timers, utilities",
+        "To automate a sequence of activities",
+        "Base tables, e.g., task, cmdb_ci"
+      ],
+      "correct_answers": [
+        "Base tables, e.g., task, cmdb_ci"
+      ],
+      "explanation": "Base tables such as task and cmdb_ci are protected platform tables and cannot be deleted.",
+      "domain": "Tables"
+    },
+    {
+      "id": 51,
+      "question": "What is the search engine used while doing the global search in ServiceNow?",
+      "type": "single",
+      "options": [
+        "Zing",
+        "Zenn",
+        "Google Search",
+        "TRX"
+      ],
+      "correct_answers": [
+        "Zing"
+      ],
+      "explanation": "Zing is the search engine used for global search in ServiceNow.",
+      "domain": "Search"
+    },
+    {
+      "id": 52,
+      "question": "ServiceNow automatically provides numbers for which tables?",
+      "type": "single",
+      "options": [
+        "Incident, Problem",
+        "Incident, Change, Knowledge",
+        "Incident, Problem, Request",
+        "All of the above"
+      ],
+      "correct_answers": [
+        "All of the above"
+      ],
+      "explanation": "ServiceNow can automatically provide numbering for all of the listed record types.",
+      "domain": "Number Maintenance"
+    }
+  ]
+}

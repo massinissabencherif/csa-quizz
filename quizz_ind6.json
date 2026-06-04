@@ -1,0 +1,1306 @@
+{
+  "title": "Quizz IND 6 - ServiceNow CSA Zurich 2026",
+  "description": "79 questions extraites des captures du dossier quizz ind 6.",
+  "total_questions": 79,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which one of the following phrases completes the statement: The purpose of a transform map is to...",
+      "type": "single",
+      "options": [
+        "Create a set of new tables before any data is imported during the load data process.",
+        "Determine the relationship between fields displaying in an import set table to the fields in an existing ServiceNow table.",
+        "Encrypt data within the instance for higher security.",
+        "It adds a dummy record to align fields in a table before an administrator runs transform."
+      ],
+      "correct_answers": [
+        "Determine the relationship between fields displaying in an import set table to the fields in an existing ServiceNow table."
+      ],
+      "explanation": "A transform map maps source import set fields to target table fields.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 2,
+      "question": "How do you manage record numbering, such as INC000888?",
+      "type": "single",
+      "options": [
+        "System Definition > Number maintenance",
+        "Number field > Number",
+        "System Definition > Numbers",
+        "None of the above"
+      ],
+      "correct_answers": [
+        "System Definition > Number maintenance"
+      ],
+      "explanation": "Number Maintenance is used to configure record numbering.",
+      "domain": "System Definition"
+    },
+    {
+      "id": 3,
+      "question": "Which of the following describes the purpose of an order guide?",
+      "type": "single",
+      "options": [
+        "Order guides provide a list of guidelines for administrators on how to set up item variables",
+        "Order guides provide the ability to order multiple related items as one request",
+        "Order guides restrict the number of items in an order to only one item per request",
+        "Order guides take the user directly to the checkout without prompting for information"
+      ],
+      "correct_answers": [
+        "Order guides provide the ability to order multiple related items as one request"
+      ],
+      "explanation": "Order guides bundle related catalog items into one request experience.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 4,
+      "question": "What is contextual security in ServiceNow?",
+      "type": "single",
+      "options": [
+        "The contextual security manager provides flexibility and power to protect information by controlling read/write authorization.",
+        "It does not apply security rules to any level in the object hierarchy.",
+        "In platform security settings, High automatically activates the contextual security plugin if it is already active.",
+        "Protects a record based on its contents and table location; data is acted upon based on the position of the information in the table hierarchy. Defines access control rules to any level."
+      ],
+      "correct_answers": [
+        "Protects a record based on its contents and table location; data is acted upon based on the position of the information in the table hierarchy. Defines access control rules to any level."
+      ],
+      "explanation": "Contextual security uses ACLs to protect records and fields based on table context and data.",
+      "domain": "Security"
+    },
+    {
+      "id": 5,
+      "question": "What are the three components of a filter condition?",
+      "type": "multi",
+      "options": [
+        "Table",
+        "Field",
+        "Value",
+        "Operator"
+      ],
+      "correct_answers": [
+        "Field",
+        "Value",
+        "Operator"
+      ],
+      "explanation": "A filter condition is made from a field, an operator, and a value.",
+      "domain": "Lists"
+    },
+    {
+      "id": 6,
+      "question": "What is the primary application used to load data into ServiceNow?",
+      "type": "single",
+      "options": [
+        "Configuration",
+        "System Import Sets",
+        "Service Level Management",
+        "System Update Sets"
+      ],
+      "correct_answers": [
+        "System Import Sets"
+      ],
+      "explanation": "System Import Sets is the application area used to load imported data.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 7,
+      "question": "Which one of the following is a list of what the Service Catalog contains?",
+      "type": "single",
+      "options": [
+        "Record Producer, Order Guide, and Catalog Items.",
+        "Order Axles, Exchange Rates, Calendar.",
+        "Catalog Items, Asset Contracts, Task Surveys.",
+        "Order Guide, Catalog Items and Interceptors."
+      ],
+      "correct_answers": [
+        "Record Producer, Order Guide, and Catalog Items."
+      ],
+      "explanation": "The Service Catalog includes catalog items, order guides, and record producers.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 8,
+      "question": "Which of the following can be configured by all users in the Next Experience instances?",
+      "type": "single",
+      "options": [
+        "AI Search",
+        "Next Experience Readiness Checker",
+        "Personalised Start Page",
+        "Custom menus",
+        "Admin menu"
+      ],
+      "correct_answers": [
+        "Personalised Start Page"
+      ],
+      "explanation": "Users can configure their own personalized start page in Next Experience.",
+      "domain": "Next Experience"
+    },
+    {
+      "id": 9,
+      "question": "You are asked to create an option in the service catalog that lets a user click Get Help and describe an issue. These forms should create incident records automatically routed to the service desk. Which method would you use?",
+      "type": "single",
+      "options": [
+        "Create order guide",
+        "Create catalog item",
+        "Create content item",
+        "Create record producer"
+      ],
+      "correct_answers": [
+        "Create record producer"
+      ],
+      "explanation": "A record producer creates a task-based record such as an incident from a catalog form.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 10,
+      "question": "Which role can manage multiple Knowledge bases?",
+      "type": "single",
+      "options": [
+        "sn_kb_admin",
+        "kb_admin",
+        "knowledge_admin",
+        "knowledge_base_admin"
+      ],
+      "correct_answers": [
+        "knowledge_admin"
+      ],
+      "explanation": "The knowledge_admin role can administer multiple knowledge bases.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 11,
+      "question": "What is the Import Set Table?",
+      "type": "single",
+      "options": [
+        "A staging area for imported records",
+        "A repository for Update Set information",
+        "A table that determines relationships",
+        "A table where data will be placed, post-transformation"
+      ],
+      "correct_answers": [
+        "A staging area for imported records"
+      ],
+      "explanation": "Import set tables temporarily stage imported rows before transformation.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 12,
+      "question": "Which field or fields are used as a unique key during imports?",
+      "type": "single",
+      "options": [
+        "Sys IDs",
+        "Match Fields",
+        "Coalesce Fields",
+        "Key Fields"
+      ],
+      "correct_answers": [
+        "Coalesce Fields"
+      ],
+      "explanation": "Coalesce fields are used to match imported rows to existing records.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 13,
+      "question": "You can add human-readable keywords to the URLs of portal pages to improve SEO and click-through rates. What can be added as human-readable keywords to help with SEO? (Select 2)",
+      "type": "multi",
+      "options": [
+        "Dynamic page variables",
+        "Page parameters",
+        "Sys ID",
+        "Static content",
+        "Page ID"
+      ],
+      "correct_answers": [
+        "Dynamic page variables",
+        "Static content"
+      ],
+      "explanation": "Dynamic page variables and static content can be used as human-readable URL keywords.",
+      "domain": "Service Portal"
+    },
+    {
+      "id": 14,
+      "question": "Which component of a table contains a piece of data for one record?",
+      "type": "single",
+      "options": [
+        "Field",
+        "Factor",
+        "Datapoint",
+        "Item",
+        "Elements"
+      ],
+      "correct_answers": [
+        "Field"
+      ],
+      "explanation": "A field stores a single piece of data on a record.",
+      "domain": "Tables"
+    },
+    {
+      "id": 15,
+      "question": "Which of the following roles cannot be delegated? (Select 2 answers)",
+      "type": "multi",
+      "options": [
+        "admin",
+        "itil",
+        "user_admin",
+        "role_delegator"
+      ],
+      "correct_answers": [
+        "admin",
+        "role_delegator"
+      ],
+      "explanation": "The marked roles that cannot be delegated are admin and role_delegator.",
+      "domain": "Roles"
+    },
+    {
+      "id": 16,
+      "question": "What is a best practice regarding data imports?",
+      "type": "single",
+      "options": [
+        "Plan time before your import to remove obsolete or inaccurate data",
+        "Use extremely large Import Sets, instead of multiple large Import Sets",
+        "Adjust your Transform maps, after the data is loaded into the target table",
+        "Create a new import set table for each new data load",
+        "Monitor data quality and clean imported data, using the Data Scrub Workspace"
+      ],
+      "correct_answers": [
+        "Plan time before your import to remove obsolete or inaccurate data"
+      ],
+      "explanation": "Cleaning and planning data before import reduces errors and bad data.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 17,
+      "question": "What process allows users to create, categorize, review, approve, and browse important information in a centralized location shared by the organization?",
+      "type": "single",
+      "options": [
+        "Self Service Management",
+        "Knowledge-Centred Management",
+        "Knowledge Management",
+        "Business Information Management",
+        "Information Portal Management"
+      ],
+      "correct_answers": [
+        "Knowledge Management"
+      ],
+      "explanation": "Knowledge Management centralizes articles and shared organizational knowledge.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 18,
+      "question": "Why is it recommended that you limit update sets to a maximum of 100 records? (Choose 2 answers)",
+      "type": "multi",
+      "options": [
+        "Comply with ISO audit requirements",
+        "Smaller update sets can be imported to production during business hours",
+        "Reduce potential conflicts",
+        "Improve ability to troubleshoot issues with default update set",
+        "Make it easier to identify and review changes",
+        "Keeps update set logs shorter"
+      ],
+      "correct_answers": [
+        "Reduce potential conflicts",
+        "Make it easier to identify and review changes"
+      ],
+      "explanation": "Smaller update sets reduce conflict risk and make reviews easier.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 19,
+      "question": "What is the language used for scripting in ServiceNow?",
+      "type": "single",
+      "options": [
+        "Python",
+        "JavaScript",
+        "C++",
+        "PHP",
+        "Glide",
+        "Perl"
+      ],
+      "correct_answers": [
+        "JavaScript"
+      ],
+      "explanation": "ServiceNow scripting uses JavaScript.",
+      "domain": "Scripting"
+    },
+    {
+      "id": 20,
+      "question": "To quickly return to your instance's home page, what item would you click?",
+      "type": "single",
+      "options": [
+        "Star icon",
+        "Shortcut's icon",
+        "Navigation header",
+        "Gear icon",
+        "Instance logo",
+        "User menu"
+      ],
+      "correct_answers": [
+        "Instance logo"
+      ],
+      "explanation": "Clicking the instance logo returns to the home page.",
+      "domain": "User Interface"
+    },
+    {
+      "id": 21,
+      "question": "What are the different ways to bring users into the ServiceNow system?",
+      "type": "single",
+      "options": [
+        "Through Single Sign-on, LDAP, Homepage Admin, manually entering users.",
+        "Through Single Sign-on, Knowledge Base, manually created by admin.",
+        "Through Knowledge Base, Organization Management process module, manually creating users.",
+        "Through Single Sign-on, LDAP, using import sets, both manually entering users and creating users."
+      ],
+      "correct_answers": [
+        "Through Single Sign-on, LDAP, using import sets, both manually entering users and creating users."
+      ],
+      "explanation": "Users can be created manually, imported, or brought in through integrations such as LDAP and SSO.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 22,
+      "question": "Which script can run when a record is displayed, inserted, updated, deleted, or when a table is queried?",
+      "type": "single",
+      "options": [
+        "Business Rule",
+        "Client Script",
+        "UI Script",
+        "Scheduled Job",
+        "Record rule"
+      ],
+      "correct_answers": [
+        "Business Rule"
+      ],
+      "explanation": "Business Rules run on the server for database operations and queries.",
+      "domain": "Business Rules"
+    },
+    {
+      "id": 23,
+      "question": "What is Single Sign-On (SSO)?",
+      "type": "single",
+      "options": [
+        "A process that grants access to third-party software that allows ServiceNow to write to outside databases.",
+        "A ServiceNow application that maintains, stores, and validates passwords for access to ServiceNow applications.",
+        "A type of ServiceNow release that updates an existing ServiceNow instance.",
+        "A type of integration that enables a user to log in once and gain access to the resources of multiple software systems without being prompted to log in again."
+      ],
+      "correct_answers": [
+        "A type of integration that enables a user to log in once and gain access to the resources of multiple software systems without being prompted to log in again."
+      ],
+      "explanation": "SSO lets users authenticate once and access multiple systems.",
+      "domain": "Authentication"
+    },
+    {
+      "id": 24,
+      "question": "Which one of the following are types of Service Catalog variables?",
+      "type": "single",
+      "options": [
+        "Number list, Check box, Single-line",
+        "Select box, Check box, Multi-line",
+        "Reference, Number list, Multi line",
+        "None of the above"
+      ],
+      "correct_answers": [
+        "Select box, Check box, Multi-line"
+      ],
+      "explanation": "Select box, checkbox, and multi-line text are Service Catalog variable types.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 25,
+      "question": "On a list, what part of the table does each column show?",
+      "type": "single",
+      "options": [
+        "An element",
+        "A relationship",
+        "A record",
+        "An attribute",
+        "A field"
+      ],
+      "correct_answers": [
+        "A field"
+      ],
+      "explanation": "Each list column represents a field from the table.",
+      "domain": "Lists"
+    },
+    {
+      "id": 26,
+      "question": "In a typical ServiceNow instance, what types of users are in the system? Choose the list ordered from 1 = most seats to 4 = least seats.",
+      "type": "single",
+      "options": [
+        "1) System Administrator 2) Delegate Administrator 3) ITIL User 4) ESS user.",
+        "1) ESS user 2) Delegate Administrator 3) ITIL User 4) System Administrator.",
+        "1) ESS user 2) ITIL User 3) Delegate Administrator 4) System Administrator.",
+        "1) System Administrator 2) ITIL User 3) Delegate Administrator 4) ESS user."
+      ],
+      "correct_answers": [
+        "1) ESS user 2) ITIL User 3) Delegate Administrator 4) System Administrator."
+      ],
+      "explanation": "ESS users are typically the largest population, and system administrators the smallest.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 27,
+      "question": "The wait time for end users is based on the round-trip between the client and the server. What activities are included in the roundtrips?",
+      "type": "single",
+      "options": [
+        "Submit + Query",
+        "Request + Response",
+        "Insert + Verify",
+        "Save + Update",
+        "Write + Read"
+      ],
+      "correct_answers": [
+        "Request + Response"
+      ],
+      "explanation": "A client-server round trip is made of a request and its response.",
+      "domain": "Platform Performance"
+    },
+    {
+      "id": 28,
+      "question": "New records, new groups, and modified configuration items: what do they have in common?",
+      "type": "single",
+      "options": [
+        "They are included in an update set",
+        "They are customizations",
+        "They do not have anything in common",
+        "They are not captured in an update set."
+      ],
+      "correct_answers": [
+        "They are not captured in an update set."
+      ],
+      "explanation": "Data records such as groups and CIs are generally not captured in update sets.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 29,
+      "question": "Which of the following is a requirement for using the CMDB Data Manager?",
+      "type": "single",
+      "options": [
+        "Configuring the data mapping and migration rules in the CMDB Data Manager.",
+        "Setting up the Common Service Data Model (CSDM) environment.",
+        "Ensuring there is an active life-cycle rule corresponding to each target class in a life-cycle policy.",
+        "Mapping and migrating legacy life-cycle values into the CSDM standard values.",
+        "Installing the CSDM Activation (com.sne.cmdb.csdm.activation) plugin."
+      ],
+      "correct_answers": [
+        "Ensuring there is an active life-cycle rule corresponding to each target class in a life-cycle policy."
+      ],
+      "explanation": "CMDB Data Manager requires active life-cycle rules for the target classes in policies.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 30,
+      "question": "What is a workflow primarily used for?",
+      "type": "single",
+      "options": [
+        "To send email notifications.",
+        "To order catalog items.",
+        "To automate a sequence of activities.",
+        "To schedule reports."
+      ],
+      "correct_answers": [
+        "To automate a sequence of activities."
+      ],
+      "explanation": "A workflow automates a sequence of process activities.",
+      "domain": "Workflow"
+    },
+    {
+      "id": 31,
+      "question": "A dark theme or mode is available for some Now Platform capabilities in the Next Experience UI. Which products can support the dark theme? (Choose 3)",
+      "type": "multi",
+      "options": [
+        "Assessments and Surveys",
+        "Dashboards and Reports",
+        "Natural Language Understanding",
+        "Knowledge Management",
+        "AI Search"
+      ],
+      "correct_answers": [
+        "Assessments and Surveys",
+        "Dashboards and Reports",
+        "Knowledge Management"
+      ],
+      "explanation": "The marked dark theme products are Assessments and Surveys, Dashboards and Reports, and Knowledge Management.",
+      "domain": "Next Experience"
+    },
+    {
+      "id": 32,
+      "question": "When using Transform Mapping, how can we dynamically map fields?",
+      "type": "single",
+      "options": [
+        "We can dynamically map source and destination fields by using ServiceNow scripting objects and functionality.",
+        "By updating the fields using update sets, we can add, delete, or modify the fields using rules and server scripts.",
+        "We cannot dynamically map source and destination fields by using ServiceNow scripting objects and functionality.",
+        "We cannot schedule data imports for mapping the source and destination fields."
+      ],
+      "correct_answers": [
+        "We can dynamically map source and destination fields by using ServiceNow scripting objects and functionality."
+      ],
+      "explanation": "Transform maps can use scripts to dynamically map source and destination fields.",
+      "domain": "Transform Maps"
+    },
+    {
+      "id": 33,
+      "question": "By default in ServiceNow, what customizations are added to Update Sets?",
+      "type": "single",
+      "options": [
+        "Changes made to a schedule.",
+        "Changes made to a form.",
+        "Changes made to data.",
+        "Changes made to a homepage."
+      ],
+      "correct_answers": [
+        "Changes made to a form."
+      ],
+      "explanation": "Form customizations are tracked in update sets by default.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 34,
+      "question": "An IT user calls the service desk because they need to work on task records. All they can see is Self Service on their homepage when they log in. What issue could explain this? (Choose 2)",
+      "type": "multi",
+      "options": [
+        "Their user account was not approved by their manager",
+        "Their user account does not belong to any groups, which contain the ITIL role",
+        "Their user account is not logged in properly",
+        "Their user account does not have ITIL role"
+      ],
+      "correct_answers": [
+        "Their user account does not belong to any groups, which contain the ITIL role",
+        "Their user account does not have ITIL role"
+      ],
+      "explanation": "Access to fulfiller task work requires the ITIL role, often inherited through groups.",
+      "domain": "Roles"
+    },
+    {
+      "id": 35,
+      "question": "What is the industry term used to describe the computing platform and solution stack that supports the delivery of web applications?",
+      "type": "single",
+      "options": [
+        "Single Sign On (SSO)",
+        "Middleware",
+        "Simple Object Access Protocol (SOAP)",
+        "Open Database Connectivity (ODBC)",
+        "Platform as a Service (PaaS)"
+      ],
+      "correct_answers": [
+        "Platform as a Service (PaaS)"
+      ],
+      "explanation": "Platform as a Service describes a platform and solution stack for delivering applications.",
+      "domain": "Platform Overview"
+    },
+    {
+      "id": 36,
+      "question": "The blank is a user friendly reference to a field and the blank is the backend reference to a field.",
+      "type": "single",
+      "options": [
+        "name, label",
+        "label, name",
+        "name, value",
+        "label, value"
+      ],
+      "correct_answers": [
+        "label, name"
+      ],
+      "explanation": "The label is user friendly; the name is the backend field reference.",
+      "domain": "Tables"
+    },
+    {
+      "id": 37,
+      "question": "What features of ITIL are utilized by the ServiceNow platform?",
+      "type": "single",
+      "options": [
+        "Planning, Design, Configuration, Testing",
+        "Strategy, Design, Transition, Operations",
+        "Strategy, Design, Transition, Configurations",
+        "Planning, Strategy, Design, Transition"
+      ],
+      "correct_answers": [
+        "Strategy, Design, Transition, Operations"
+      ],
+      "explanation": "The marked ITIL lifecycle areas are Strategy, Design, Transition, and Operations.",
+      "domain": "ITIL"
+    },
+    {
+      "id": 38,
+      "question": "Which statement correctly describes the difference between a client script and a business rule?",
+      "type": "single",
+      "options": [
+        "A client script runs on the server and a business rule runs on the client",
+        "A client script runs on the client when onLoad, onChange of a field, or onSubmit of a record. A business rule runs on the server before or after a record is loaded, inserted, deleted, or updated.",
+        "A client script runs before a record is loaded and a business rule runs after a record is loaded.",
+        "A client script runs on the client only on load of a record. A business rule runs on the server only after a record is added, inserted, deleted, or updated."
+      ],
+      "correct_answers": [
+        "A client script runs on the client when onLoad, onChange of a field, or onSubmit of a record. A business rule runs on the server before or after a record is loaded, inserted, deleted, or updated."
+      ],
+      "explanation": "Client scripts run in the browser; business rules run on the server.",
+      "domain": "Scripting"
+    },
+    {
+      "id": 39,
+      "question": "What integration with Catalog Builder enables you to translate the content of catalog items on the Catalog Builder dashboard?",
+      "type": "single",
+      "options": [
+        "Internationalization Framework",
+        "Localization Framework",
+        "Translation Framework",
+        "Globalization Framework"
+      ],
+      "correct_answers": [
+        "Localization Framework"
+      ],
+      "explanation": "The marked integration for translating Catalog Builder content is Localization Framework.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 40,
+      "question": "What CMDB table stores the basic attributes of all the configuration items?",
+      "type": "single",
+      "options": [
+        "Configuration File [cmdb_ci_config_file]",
+        "Configuration Item [cmdb_ci]",
+        "CI Relationship [cmdb_rel_ci]",
+        "Base Configuration Item [cmdb]"
+      ],
+      "correct_answers": [
+        "Configuration Item [cmdb_ci]"
+      ],
+      "explanation": "The cmdb_ci table stores common CI attributes.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 41,
+      "question": "What information does the System Dictionary contain?",
+      "type": "single",
+      "options": [
+        "The human-readable labels and language settings",
+        "The definition for each table and column",
+        "The language dictionary used for spell checking",
+        "The information on how tables relate to each other"
+      ],
+      "correct_answers": [
+        "The definition for each table and column"
+      ],
+      "explanation": "The System Dictionary stores table and column definitions.",
+      "domain": "System Dictionary"
+    },
+    {
+      "id": 42,
+      "question": "Is it true that any user can have multiple roles but can only be part of a single assignment group on ServiceNow?",
+      "type": "single",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "correct_answers": [
+        "FALSE"
+      ],
+      "explanation": "A user can belong to multiple assignment groups.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 43,
+      "question": "An IT manager is responsible for network and hardware assignment groups. Each group contains team members working on many tasks, but the manager cannot see tasks on Service Desk > My Groups Work. What could explain this?",
+      "type": "single",
+      "options": [
+        "The manager is not a member of the network and hardware groups",
+        "The manager is not a member of the service desk group",
+        "The assignment group manager field is empty",
+        "The manager does not have the ITIL role"
+      ],
+      "correct_answers": [
+        "The manager is not a member of the network and hardware groups"
+      ],
+      "explanation": "My Groups Work shows tasks for groups the user belongs to.",
+      "domain": "ITSM"
+    },
+    {
+      "id": 44,
+      "question": "Which of the following is true of Service Catalog Items in relation to the Service Catalog?",
+      "type": "single",
+      "options": [
+        "They provide options.",
+        "They run behind the scenes.",
+        "They are optional",
+        "They are the building blocks."
+      ],
+      "correct_answers": [
+        "They are the building blocks."
+      ],
+      "explanation": "Catalog items are the core building blocks of the Service Catalog.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 45,
+      "question": "What is the path an Administrator could take to view the fulfillment stage task list for an order placed by a user?",
+      "type": "single",
+      "options": [
+        "REQ (Number)>RITM (Number)>PROCUREMENT (Number)",
+        "RITM (Number)>REQ (Number)>PROCUREMENT (Number)",
+        "REQ (Number)>RITM (Number)>TASK (Number)",
+        "FULFILLMENT (Number)>RITM (Number)>TASK (Number)"
+      ],
+      "correct_answers": [
+        "REQ (Number)>RITM (Number)>TASK (Number)"
+      ],
+      "explanation": "Catalog fulfillment progresses from request to requested item to task.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 46,
+      "question": "When adding a variable to a catalog item, what does an order field determine?",
+      "type": "single",
+      "options": [
+        "The order field displays the fulfillment priority value in calculating and presenting an expected delivery date",
+        "The order field value is used to display the variable by price, from more expensive to less expensive",
+        "The order field establishes the display order of the variables. Variables are listed by ascending order values.",
+        "The order field sets the availability of the variable item by graying the item if it is not available to be ordered"
+      ],
+      "correct_answers": [
+        "The order field establishes the display order of the variables. Variables are listed by ascending order values."
+      ],
+      "explanation": "The variable Order field controls the sequence in which variables appear.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 47,
+      "question": "Any ServiceNow user can impersonate another user on ServiceNow.",
+      "type": "single",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "correct_answers": [
+        "FALSE"
+      ],
+      "explanation": "Impersonation requires appropriate permissions.",
+      "domain": "Impersonation"
+    },
+    {
+      "id": 48,
+      "question": "You can limit ServiceNow instance access by IP ranges.",
+      "type": "single",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "correct_answers": [
+        "TRUE"
+      ],
+      "explanation": "Instance access can be limited using IP range restrictions.",
+      "domain": "Security"
+    },
+    {
+      "id": 49,
+      "question": "Two departments, HR onboarding and facilities, need a way for employees to request event room setup services. The form and task routing requirements are the same, but both departments have their own service catalogs. What do you do to support these requirements?",
+      "type": "single",
+      "options": [
+        "Create one catalog item for HR event room setup and one for facilities event room setup; then publish each to the appropriate catalog",
+        "Create one catalog item for event room setup; then publish to the parent catalogue, which is accessible to both HR and facilities",
+        "Create one catalog item for event room setup; then use ACLs to control access",
+        "Create one catalogue item for event room setup; then publish to both catalogs"
+      ],
+      "correct_answers": [
+        "Create one catalogue item for event room setup; then publish to both catalogs"
+      ],
+      "explanation": "A single shared catalog item can be published to both relevant catalogs.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 50,
+      "question": "What do you use in CMDB Workspace to verify the existence of actual IT infrastructure and applications that you own, systematically and in bulk?",
+      "type": "single",
+      "options": [
+        "Multisource Report Builder",
+        "Service Graph Connectors",
+        "Identification and Reconciliation Engine",
+        "CI Attestation",
+        "IntegrationHub ETL"
+      ],
+      "correct_answers": [
+        "CI Attestation"
+      ],
+      "explanation": "CI Attestation verifies ownership and existence of CIs in bulk.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 51,
+      "question": "Which module displays a list of tasks assigned to a user's group but not yet assigned to an individual user?",
+      "type": "single",
+      "options": [
+        "My Groups Work",
+        "My Teams Work",
+        "My Teams Tasks",
+        "My Groups Tasks"
+      ],
+      "correct_answers": [
+        "My Groups Work"
+      ],
+      "explanation": "My Groups Work lists tasks assigned to the user's groups.",
+      "domain": "ITSM"
+    },
+    {
+      "id": 52,
+      "question": "Is it true that you cannot revert update set versions?",
+      "type": "single",
+      "options": [
+        "FALSE",
+        "TRUE"
+      ],
+      "correct_answers": [
+        "FALSE"
+      ],
+      "explanation": "Update set versions can be reverted.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 53,
+      "question": "What can agents do with the Sidebar feature in the Next Experience UI? (Choose 2)",
+      "type": "multi",
+      "options": [
+        "Integrate with other Workspaces to display related records.",
+        "Create, open and search for discussions about their work",
+        "Communicate with the caller/requester directly",
+        "Have real-time collaboration with others from a Workspace interaction-based record",
+        "Broadcast a text message or initiate a conference call with other agents"
+      ],
+      "correct_answers": [
+        "Create, open and search for discussions about their work",
+        "Have real-time collaboration with others from a Workspace interaction-based record"
+      ],
+      "explanation": "Sidebar supports discussions and real-time collaboration from Workspace records.",
+      "domain": "Next Experience"
+    },
+    {
+      "id": 54,
+      "question": "Which operation is a record-type access control list that restricts access to reports based on a role?",
+      "type": "single",
+      "options": [
+        "report_view",
+        "report_access",
+        "report_on",
+        "report_admin"
+      ],
+      "correct_answers": [
+        "report_view"
+      ],
+      "explanation": "The report_view ACL operation controls viewing reports.",
+      "domain": "Security"
+    },
+    {
+      "id": 55,
+      "question": "Which one of the following statements is a recommendation from ServiceNow about Update Sets?",
+      "type": "single",
+      "options": [
+        "Use the Baseline Update Set to store the contents of items after they are changed the first time",
+        "Before moving customizations from instance to instance with Update Sets, ensure that both instances are different versions",
+        "Once an Update Set is closed as Complete, change it back to In Progress until it is applied to another instance",
+        "Avoid using the Default Update set as an Update Set for moving customization from instance to instance"
+      ],
+      "correct_answers": [
+        "Avoid using the Default Update set as an Update Set for moving customization from instance to instance"
+      ],
+      "explanation": "The Default Update Set should not be used to move customizations between instances.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 56,
+      "question": "What details can you find in the import set record after running an import? (Choose 3)",
+      "type": "multi",
+      "options": [
+        "Import Maps",
+        "Import Set API",
+        "Import Log",
+        "Import Set Runs",
+        "Concurrent Import Sets",
+        "Import Set Rows"
+      ],
+      "correct_answers": [
+        "Import Log",
+        "Import Set Runs",
+        "Import Set Rows"
+      ],
+      "explanation": "After an import, the import set record exposes logs, runs, and rows.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 57,
+      "question": "Which statement describes the purpose of an Order Guide?",
+      "type": "single",
+      "options": [
+        "Order Guide provides a list of guidelines for Administrators on how to set up item variables",
+        "Order Guides take the user directly to the checkout without prompting for information",
+        "Order Guide restricts the number of items in an order to only one item per request",
+        "Order Guide provides the ability to order multiple, related items as one request"
+      ],
+      "correct_answers": [
+        "Order Guide provides the ability to order multiple, related items as one request"
+      ],
+      "explanation": "Order Guides allow multiple related items to be ordered together.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 58,
+      "question": "Which statement describes the purpose of a Service Catalog workflow?",
+      "type": "single",
+      "options": [
+        "A Service Catalog workflow generates three basic components: item variable types, tasks, and notifications",
+        "A Service Catalog workflow generates three basic components: item variable types, tasks, and approvals",
+        "Although a Service Catalog workflow cannot send notifications, the workflow drives complex fulfillment processes",
+        "A Service Catalog workflow is used to drive complex fulfillment processes and sends notifications to defined users or groups"
+      ],
+      "correct_answers": [
+        "A Service Catalog workflow is used to drive complex fulfillment processes and sends notifications to defined users or groups"
+      ],
+      "explanation": "Catalog workflows drive fulfillment and can notify users or groups.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 59,
+      "question": "Which knowledge feedback option CANNOT be disabled at the knowledge base level?",
+      "type": "single",
+      "options": [
+        "Marking as helpful",
+        "Commenting",
+        "All of them can be disabled",
+        "Flagging",
+        "Rating"
+      ],
+      "correct_answers": [
+        "All of them can be disabled"
+      ],
+      "explanation": "The marked answer states that all listed knowledge feedback options can be disabled.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 60,
+      "question": "Buttons, form links, and context menu items are examples of what type of functionality?",
+      "type": "single",
+      "options": [
+        "UI Policy",
+        "UI Action",
+        "Business Rule",
+        "Client Script"
+      ],
+      "correct_answers": [
+        "UI Action"
+      ],
+      "explanation": "UI Actions can appear as buttons, form links, and context menu items.",
+      "domain": "UI Actions"
+    },
+    {
+      "id": 61,
+      "question": "What is the name of the conversational bot platform that provides assistance to help users obtain information, make decisions, and perform common tasks?",
+      "type": "single",
+      "options": [
+        "Virtual Agent",
+        "Live Feed",
+        "Answer Agent",
+        "Connect Chat"
+      ],
+      "correct_answers": [
+        "Virtual Agent"
+      ],
+      "explanation": "Virtual Agent is ServiceNow's conversational bot platform.",
+      "domain": "Virtual Agent"
+    },
+    {
+      "id": 62,
+      "question": "For Administrators creating new Service Catalog items, what characteristic should they know about Service Catalog variables?",
+      "type": "single",
+      "options": [
+        "Service Catalog variables can only be used in Record Producers",
+        "Service Catalog variables cannot affect the order price",
+        "Service Catalog variables can only be used in Order Guides",
+        "Service Catalog variables are global by default"
+      ],
+      "correct_answers": [
+        "Service Catalog variables are global by default"
+      ],
+      "explanation": "The marked statement says Service Catalog variables are global by default.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 63,
+      "question": "When using the Load Data and Transform Map process, what is Mapping Assist used for?",
+      "type": "single",
+      "options": [
+        "Mapping fields using Transform History",
+        "Mapping fields using the Import Log",
+        "Mapping fields using an SLA",
+        "Mapping fields using a Field Map"
+      ],
+      "correct_answers": [
+        "Mapping fields using a Field Map"
+      ],
+      "explanation": "Mapping Assist helps create field maps between source and target fields.",
+      "domain": "Transform Maps"
+    },
+    {
+      "id": 64,
+      "question": "Which of the following can be customized through the Basic Configuration UI16 module? (Choose three)",
+      "type": "multi",
+      "options": [
+        "Record Number Format",
+        "System Date Format",
+        "Banner Image",
+        "Browser Tab Title",
+        "Form Header Size"
+      ],
+      "correct_answers": [
+        "System Date Format",
+        "Banner Image",
+        "Browser Tab Title"
+      ],
+      "explanation": "Basic Configuration UI16 exposes system date format, banner image, and browser tab title customization.",
+      "domain": "System Properties"
+    },
+    {
+      "id": 65,
+      "question": "Which term best describes something that is created, has work performed upon it, and is eventually moved to a state of closed?",
+      "type": "single",
+      "options": [
+        "workflow",
+        "report",
+        "event",
+        "task"
+      ],
+      "correct_answers": [
+        "task"
+      ],
+      "explanation": "A task is created, worked, and closed through its lifecycle.",
+      "domain": "Tasks"
+    },
+    {
+      "id": 66,
+      "question": "A knowledge article must be in which state to display?",
+      "type": "single",
+      "options": [
+        "Drafted",
+        "Published",
+        "Retired",
+        "Reviewed"
+      ],
+      "correct_answers": [
+        "Published"
+      ],
+      "explanation": "Published knowledge articles are visible to users.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 67,
+      "question": "What will happen if you make the Short description field on the Task table mandatory at the dictionary level?",
+      "type": "single",
+      "options": [
+        "Nothing",
+        "Short description will be mandated on incident table only",
+        "Short description will be mandated on all the tables which are extending task table"
+      ],
+      "correct_answers": [
+        "Short description will be mandated on all the tables which are extending task table"
+      ],
+      "explanation": "Dictionary changes on a parent table field apply to tables extending that table.",
+      "domain": "Tables"
+    },
+    {
+      "id": 68,
+      "question": "What allows agents to initiate a group discussion from a Workspace task-based or interaction-based record?",
+      "type": "single",
+      "options": [
+        "Help menu",
+        "Sidebar",
+        "Connect Hub",
+        "Virtual Agent",
+        "Chatbot"
+      ],
+      "correct_answers": [
+        "Sidebar"
+      ],
+      "explanation": "Sidebar lets agents start collaborative discussions from Workspace records.",
+      "domain": "Next Experience"
+    },
+    {
+      "id": 69,
+      "question": "Which of the following allows a user to edit field values in a list without opening the form?",
+      "type": "single",
+      "options": [
+        "Data Editor",
+        "Form Designer",
+        "Edit Menu",
+        "List Editor"
+      ],
+      "correct_answers": [
+        "List Editor"
+      ],
+      "explanation": "List Editor allows inline editing directly from a list.",
+      "domain": "Lists"
+    },
+    {
+      "id": 70,
+      "question": "IntegrationHub enables execution of third-party APIs as part of a flow. These integrations are referred to as:",
+      "type": "single",
+      "options": [
+        "A connection",
+        "An action",
+        "An Integration step",
+        "A spoke"
+      ],
+      "correct_answers": [
+        "A spoke"
+      ],
+      "explanation": "IntegrationHub integrations are packaged as spokes.",
+      "domain": "Integration Hub"
+    },
+    {
+      "id": 71,
+      "question": "Which statement is true when a new table is created by extending another table?",
+      "type": "single",
+      "options": [
+        "The new table archives the parent table and assumes its roles in the database",
+        "The new table inherits all of the Business Rules, Client Scripts, and UI Policies of the parent table, but none of the existing fields",
+        "The new table inherits all of the fields, but does not inherit Access Control rules, Client Scripts, and UI Policies of the parent table",
+        "The new table inherits all of the fields of the parent table and can also contain new fields unique to itself"
+      ],
+      "correct_answers": [
+        "The new table inherits all of the fields of the parent table and can also contain new fields unique to itself"
+      ],
+      "explanation": "An extended table inherits parent fields and can add its own fields.",
+      "domain": "Tables"
+    },
+    {
+      "id": 72,
+      "question": "A REQ number in the Service Catalog represents what?",
+      "type": "single",
+      "options": [
+        "the order number",
+        "the task to complete",
+        "the stage",
+        "the individual item in the order"
+      ],
+      "correct_answers": [
+        "the order number"
+      ],
+      "explanation": "REQ identifies the overall catalog request or order.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 73,
+      "question": "What are the different Schema relationship types that are supported for tables? (Choose 4)",
+      "type": "multi",
+      "options": [
+        "Referenced by",
+        "Referencing",
+        "Depending",
+        "Extending",
+        "Extended by",
+        "Depended by"
+      ],
+      "correct_answers": [
+        "Referenced by",
+        "Referencing",
+        "Extending",
+        "Extended by"
+      ],
+      "explanation": "Schema map relationships include referenced by, referencing, extending, and extended by.",
+      "domain": "Tables"
+    },
+    {
+      "id": 74,
+      "question": "Which term refers to application menus and modules which you may want to access quickly and often?",
+      "type": "single",
+      "options": [
+        "Breadcrumb",
+        "Bookmark",
+        "Tag",
+        "Favorite"
+      ],
+      "correct_answers": [
+        "Favorite"
+      ],
+      "explanation": "Favorites provide quick access to commonly used application menus and modules.",
+      "domain": "User Interface"
+    },
+    {
+      "id": 75,
+      "question": "How are Workflows moved between instances?",
+      "type": "single",
+      "options": [
+        "Workflows are moved using Application Sets",
+        "Workflow cannot be moved between instances",
+        "Workflows are moved using Update Sets",
+        "Workflows are moved using Transform Maps"
+      ],
+      "correct_answers": [
+        "Workflows are moved using Update Sets"
+      ],
+      "explanation": "Workflows are captured and moved using update sets.",
+      "domain": "Workflow"
+    },
+    {
+      "id": 76,
+      "question": "The baseline Service Catalog homepage contains links to which components?",
+      "type": "single",
+      "options": [
+        "Order Guides, Catalog Items, and Workflows",
+        "Order Guides, Item Variables, and Workflows",
+        "Record Producers, Order Guides, and Catalog Items",
+        "Record Producers, Order Guides, and Item Variables"
+      ],
+      "correct_answers": [
+        "Record Producers, Order Guides, and Catalog Items"
+      ],
+      "explanation": "The baseline Service Catalog links to record producers, order guides, and catalog items.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 77,
+      "question": "There is a business requirement to restrict incident reporting to specific roles. What access control operation should be used to allow this access on the incident table?",
+      "type": "single",
+      "options": [
+        "report_on",
+        "add_to_list",
+        "execute",
+        "report_view",
+        "read"
+      ],
+      "correct_answers": [
+        "report_view"
+      ],
+      "explanation": "The report_view operation controls access to report contents.",
+      "domain": "Security"
+    },
+    {
+      "id": 78,
+      "question": "Which statement is correct when referring to UI Actions?",
+      "type": "single",
+      "options": [
+        "UI Action on the task table are not available to its extended tables",
+        "UI Actions cannot use scripts or be scripted",
+        "UI Actions are only executed on the server",
+        "Conditions can be specified to be determined when a UI Action appears"
+      ],
+      "correct_answers": [
+        "Conditions can be specified to be determined when a UI Action appears"
+      ],
+      "explanation": "UI Action conditions determine when the action is visible.",
+      "domain": "UI Actions"
+    },
+    {
+      "id": 79,
+      "question": "Which feature enables you to maintain a unified content categorization across different content types, such as catalog items, knowledge articles, and community posts?",
+      "type": "single",
+      "options": [
+        "Knowledge Block",
+        "Social Q&A",
+        "User Criteria",
+        "Record Producer",
+        "Taxonomy"
+      ],
+      "correct_answers": [
+        "Taxonomy"
+      ],
+      "explanation": "Taxonomy provides unified categorization across different content types.",
+      "domain": "Taxonomy"
+    }
+  ]
+}

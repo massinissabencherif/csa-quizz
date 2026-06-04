@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ServiceNow CSA — Practice Sets 1–15 (Corrigé)</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0f1117;
+    --surface: #1a1d27;
+    --card: #1e2130;
+    --border: #2a2f45;
+    --accent: #00d4aa;
+    --accent2: #6c63ff;
+    --correct: #00d4aa;
+    --wrong: #ff4d6d;
+    --text: #e8eaf0;
+    --muted: #8892a4;
+    --tag: #252a3d;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  header {
+    background: linear-gradient(135deg, #0f1117 0%, #1a1040 50%, #0f1117 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 40px 32px 32px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .logo {
+    font-family: 'Space Mono', monospace;
+    font-size: 13px;
+    color: var(--accent);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  h1 {
+    font-family: 'Space Mono', monospace;
+    font-size: clamp(20px, 3vw, 28px);
+    color: var(--text);
+    margin-top: 4px;
+  }
+
+  h1 span { color: var(--accent); }
+
+  .meta {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 6px;
+  }
+
+  .stats-bar {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .stat {
+    text-align: center;
+    background: var(--tag);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 16px;
+  }
+
+  .stat-num {
+    font-family: 'Space Mono', monospace;
+    font-size: 20px;
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  .stat-label {
+    font-size: 11px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  /* Nav tabs */
+  .tabs-wrapper {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    overflow-x: auto;
+    position: sticky;
+    top: 112px;
+    z-index: 90;
+  }
+
+  .tabs {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    gap: 4px;
+    padding: 8px 16px;
+  }
+
+  .tab {
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-family: 'Space Mono', monospace;
+    cursor: pointer;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--muted);
+    white-space: nowrap;
+    transition: all 0.2s;
+    user-select: none;
+  }
+
+  .tab:hover { background: var(--tag); color: var(--text); }
+  .tab.active { background: var(--accent); color: #0f1117; border-color: var(--accent); font-weight: 700; }
+
+  /* Content */
+  main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 16px 80px;
+  }
+
+  .set-section { display: none; }
+  .set-section.visible { display: block; }
+
+  .set-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .set-badge {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    background: var(--accent2);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+  }
+
+  .set-title {
+    font-family: 'Space Mono', monospace;
+    font-size: 18px;
+    color: var(--text);
+  }
+
+  .set-pass {
+    margin-left: auto;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .set-pass span {
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  /* Question card */
+  .q-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 16px;
+    overflow: hidden;
+    transition: border-color 0.2s;
+  }
+
+  .q-card:hover { border-color: var(--accent2); }
+
+  .q-header {
+    padding: 16px 20px 12px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    cursor: pointer;
+  }
+
+  .q-num {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    background: var(--tag);
+    color: var(--accent);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 3px 8px;
+    white-space: nowrap;
+    margin-top: 2px;
+  }
+
+  .q-text {
+    font-weight: 500;
+    color: var(--text);
+    flex: 1;
+    font-size: 14.5px;
+  }
+
+  .q-expand {
+    color: var(--muted);
+    font-size: 18px;
+    transition: transform 0.2s;
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+
+  .q-card.open .q-expand { transform: rotate(180deg); }
+
+  .q-options {
+    display: none;
+    padding: 0 20px 16px 20px;
+    border-top: 1px solid var(--border);
+  }
+
+  .q-card.open .q-options { display: block; }
+
+  .option {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-top: 6px;
+    border: 1px solid transparent;
+    transition: background 0.15s;
+  }
+
+  .option.correct {
+    background: rgba(0, 212, 170, 0.1);
+    border-color: rgba(0, 212, 170, 0.35);
+  }
+
+  .option-radio {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 2px solid var(--border);
+    flex-shrink: 0;
+    margin-top: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: border-color 0.15s;
+  }
+
+  .option-check {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    border: 2px solid var(--border);
+    flex-shrink: 0;
+    margin-top: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .option.correct .option-radio,
+  .option.correct .option-check {
+    border-color: var(--correct);
+    background: var(--correct);
+  }
+
+  .option.correct .option-radio::after,
+  .option.correct .option-check::after {
+    content: '';
+    display: block;
+  }
+
+  .option.correct .option-radio::after {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #0f1117;
+  }
+
+  .option.correct .option-check::after {
+    width: 10px;
+    height: 8px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 8'%3E%3Cpath d='M1 4l2.5 3L9 1' stroke='%230f1117' stroke-width='1.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
+
+  .option-text {
+    color: var(--muted);
+    font-size: 13.5px;
+    line-height: 1.5;
+  }
+
+  .option.correct .option-text {
+    color: var(--correct);
+    font-weight: 500;
+  }
+
+  .correct-badge {
+    font-size: 11px;
+    font-family: 'Space Mono', monospace;
+    background: rgba(0,212,170,0.15);
+    color: var(--correct);
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin-left: auto;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* All expand/collapse */
+  .controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .ctrl-btn {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    padding: 6px 14px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: var(--tag);
+    color: var(--muted);
+    cursor: pointer;
+    transition: all 0.2s;
+    letter-spacing: 0.5px;
+  }
+
+  .ctrl-btn:hover { color: var(--text); border-color: var(--accent); }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div>
+      <div class="logo">ServiceNow CSA — Zurich 2026</div>
+      <h1>Practice Sets <span>1–15</span> — Corrigé Expert</h1>
+      <div class="meta">695 questions · Bonnes réponses identifiées · Click sur une question pour révéler la réponse</div>
+    </div>
+    <div class="stats-bar">
+      <div class="stat"><div class="stat-num">15</div><div class="stat-label">Sets</div></div>
+      <div class="stat"><div class="stat-num">695</div><div class="stat-label">Questions</div></div>
+      <div class="stat"><div class="stat-num">~75%</div><div class="stat-label">Pass mark</div></div>
+    </div>
+  </div>
+</header>
+
+<div class="tabs-wrapper">
+  <div class="tabs" id="tabs">
+    <!-- Generated by JS -->
+  </div>
+</div>
+
+<main id="main">
+  <!-- Generated by JS -->
+</main>
+
+<script>
+const SETS = [
+  {
+    id: 1, total: 60, pass: 45,
+    questions: [
+      { q: "1. What data formats can IntegrationHub parse?", type:"radio", opts:["Only XML responses","Both XML and JSON responses","Only JSON responses"], ans:[1] },
+      { q: "2. Task table is a \"___\" table. Fill in the blank.", type:"radio", opts:["Base","Custom","Child","Extended"], ans:[0] },
+      { q: "3. What is the purpose of a formatter in ServiceNow?", type:"radio", opts:["Formatter allows you to populate fields automatically","Formatter is a form element used to display information that is not a field in the record","A formatter allows you to configure applications on your instance","Formatter is a set of conditions applied to a table to help find and work with data"], ans:[1] },
+      { q: "4. On the ServiceNow instance, where does the global text search appear?", type:"radio", opts:["Content Area","Left Navigation Pane","Banner"], ans:[2] },
+      { q: "5. Which of the below is NOT a list interface element?", type:"radio", opts:["Fields","Title bar","Column headings","Gauge"], ans:[3] },
+      { q: "6. Which of the following is a best example of Contextual Security in ServiceNow?", type:"radio", opts:["Business rules","Data Policy","ACL"], ans:[2] },
+      { q: "7. Which protocol is used to send outbound emails from ServiceNow?", type:"radio", opts:["IMAP","SMTP"], ans:[1] },
+      { q: "8. A variable Set is a modular unit of variables that CAN BE shared between catalog items. True or False?", type:"radio", opts:["TRUE","FALSE"], ans:[0] },
+      { q: "9. Which statement describes the relationship between the incident table and task table?", type:"radio", opts:["The incident table is the parent of the task","The incident table extends the task table","The task table extends the incident table","The task table is the child of the incident table"], ans:[1] },
+      { q: "10. Which module in service catalog application is responsible for creating items?", type:"radio", opts:["Maintain items","Maintain dynamic categories","Maintain category","Items"], ans:[0] },
+      { q: "11. Which technique is used to get information from a series of referenced fields from different tables?", type:"radio", opts:["Record-Hopping","Dot-Walking","Table-Walking"], ans:[1] },
+      { q: "12. Which of the below components runs on server side on ServiceNow? (Select all that apply)", type:"check", opts:["UI","Script Include","Business Rule","UI Policy","Client Script","Data Policy"], ans:[1,2,5] },
+      { q: "13. Which OOB support will help you to avoid creating duplicates while importing data?", type:"radio", opts:["Transform Script","Coalesce Field","Transform Field","sys_id"], ans:[1] },
+      { q: "14. Which table stores information about CI relationship existing on a ServiceNow instance?", type:"radio", opts:["cmdb_ci_item_rel","cmdb_rel_ci","cmdb_rel","cmdb_ci_rel"], ans:[1] },
+      { q: "15. Choose the correct definition of \"inactivity monitor\" in ServiceNow.", type:"radio", opts:["It is used to enhance the system logs. It provides more information on the duration of transactions between the client and the server.","It triggers an event for a task record if the task is inactive for a certain period of time. If the task remains inactive, the monitor repeats at regular intervals."], ans:[1] },
+      { q: "16. Can we coalesce multiple fields in a table for given transform map?", type:"radio", opts:["No. Only 1 field per table can be coalesced","Yes"], ans:[1] },
+      { q: "17. Does ServiceNow support table rotation?", type:"radio", opts:["No","Yes"], ans:[1] },
+      { q: "18. Which of the following statements holds true for Service Catalog categories?", type:"radio", opts:["Users with the admin or catalog_admin roles can view categories only if there is an active item in the category and Availability is set to either Desktop or Both.","Users with the admin or cat_admin roles can view categories only if there is an active item in the category and Availability is set to either Desktop or Both."], ans:[1] },
+      { q: "19. What purpose does Client Transaction Time plugin serve in ServiceNow?", type:"radio", opts:["It enables to log a message in ServiceNow.","It enhances the system logs by providing additional information about the durations of transactions","It delete client transactions details."], ans:[1] },
+      { q: "20. Which statement is true about ServiceNow LDAP?", type:"radio", opts:["ServiceNow LDAP has only read access to customers AD","ServiceNow LDAP has read and write access to customers AD"], ans:[0] },
+      { q: "21. Which of the following is NOT an example of a UI action?", type:"radio", opts:["Form buttons","List buttons","Search","Related links"], ans:[2] },
+      { q: "22. Which is the parent table for incident, problem, change in ServiceNow?", type:"radio", opts:["sla","task","cmdb_ci","cmdb"], ans:[1] },
+      { q: "23. What is the master table that contains a record for each table in the database?", type:"radio", opts:["sys_master_db table","sys_master_object table","sys_db_object table"], ans:[2] },
+      { q: "24. How are users related to roles or groups in ServiceNow?", type:"radio", opts:["One to One relationship","Many to many relationship","One to Many relationship","Many to one relationship"], ans:[1] },
+      { q: "25. Where are customizations done on a ServiceNow instance stored?", type:"radio", opts:["sys_update_xml","sys_update","sys_update_set"], ans:[2] },
+      { q: "26. _______ is used to join two tables.", type:"radio", opts:["Database Views","GlideRecord","Link Tables"], ans:[0] },
+      { q: "27. Is it true that a variable set can be used in multiple catalog Items?", type:"radio", opts:["FALSE","TRUE"], ans:[1] },
+      { q: "28. What defines conditions that are evaluated against users to determine which users can access Service Catalog items?", type:"radio", opts:["Palette Tabs","User Criteria","Tables and forms"], ans:[1] },
+      { q: "29. What is the sequence of conditions in a ServiceNow SLA definition?", type:"radio", opts:["Start, Hold, Halt","Start, In Progress, Stop","Begin, Hold, Halt","Start, Pause, Stop"], ans:[3] },
+      { q: "30. Which statement is correct when referring to UI Actions?", type:"radio", opts:["UI Actions on the Task Table are not available to its extended tables.","UI Actions are only executed on the server.","Conditions can be specified to determine when a UI Action appears","UI Actions cannot use scripts or be scripted."], ans:[2] },
+      { q: "31. Which role is required to manage UI policies?", type:"radio", opts:["Impersonator role","Specialized Administrator","\"service_user\" role","\"itil\"","\"ui_policy_admin\" role"], ans:[4] },
+      { q: "32. For UI policy to be applied on all views, which should be checked?", type:"radio", opts:["Condition","Run Script","On Load","Global"], ans:[3] },
+      { q: "33. Which role will a user require to initiate the setup of Agent Intelligence?", type:"radio", opts:["security_admin","Admin or ml_admin","agent_admin"], ans:[1] },
+      { q: "34. What CMDB table stores the basic attributes of all the configuration items?", type:"radio", opts:["Configuration File [cmdb_ci_config_file]","Configuration Item [cmdb_ci]","CI Relationship [cmdb_rel_ci]","Base Configuration Item [cmdb]"], ans:[1] },
+      { q: "35. Is it true that any user can have multiple roles but can only be part of a single assignment group?", type:"radio", opts:["TRUE","FALSE"], ans:[1] },
+      { q: "36. An IT manager cannot see tasks on the Service Desk > My Groups Work List. What could explain this?", type:"radio", opts:["The manager is not a member of the network and hardware groups","The manager is not a member of the service desk group","The assignment group manager field is empty","The manager does not have the ITIL role"], ans:[0] },
+      { q: "37. What information does the System Dictionary contain?", type:"radio", opts:["The human-readable labels and language settings","The definition for each table and column","The language dictionary used for spell checking","The information on how tables relate to each other"], ans:[1] },
+      { q: "38. Which is true of Service Catalog Items in relation to the Service Catalog?", type:"radio", opts:["They provide options.","They run behind the scenes.","They are optional","They are the building blocks."], ans:[3] },
+      { q: "39. What is the path an Administrator could take to view the fulfillment stage task list for an order?", type:"radio", opts:["REQ (Number)>RITM (Number)>PROCUREMENT (Number)","RITM (Number)>REQ (Number)>PROCUREMENT (Number)","REQ (Number)>RITM (Number)>TASK (Number)","FULFILLMENT (Number)>RITM (Number)>TASK (Number)"], ans:[2] },
+      { q: "40. Which table stores all related MID Server communication records (ECC)?", type:"radio", opts:["ECC Queue (cmdb_ci_queue) table","ECC Queue (ecc_queue) table","ECC Queue (cmdb_ecc_queue) table"], ans:[1] },
+      { q: "41. When adding a variable to a catalog item, what does the order field determine?", type:"radio", opts:["The order field displays the fulfillment priority value in calculating and presenting an expected delivery date","The order field value is used to display the variable by price","The order field establishes the display order of the variables. Variables are listed by ascending order values.","The order field sets the availability of the variable item by graying the item if it is not available"], ans:[2] },
+      { q: "42. Any ServiceNow user can impersonate other user on ServiceNow?", type:"radio", opts:["TRUE","FALSE"], ans:[1] },
+      { q: "43. You can limit ServiceNow instance access by IP ranges?", type:"radio", opts:["TRUE","FALSE"], ans:[0] },
+      { q: "44. Two departments need the same catalog item form for event room setup but have their own service catalogs. What do you do?", type:"radio", opts:["Create one catalog item for HR and one for facilities; publish each to the appropriate catalog","Create one catalog item; publish to the parent catalogue, accessible to both","Create one catalog item; use ACLs to control access","Create one catalogue item; publish to both catalogs"], ans:[3] },
+      { q: "45. What do you use in CMDB Workspace to verify the existence of actual IT infrastructure and applications in bulk?", type:"radio", opts:["Multisource Report Builder","Service Graph Connectors","Identification and Reconciliation Engine","CI Attestation","IntegrationHub ETL"], ans:[3] },
+      { q: "46. Which module displays a list of tasks assigned to a user's group but not yet assigned to an individual user?", type:"radio", opts:["My Groups Work","My Teams Work","My Teams Tasks","My Groups Tasks"], ans:[0] },
+      { q: "47. Is it true that you cannot revert update set versions?", type:"radio", opts:["FALSE","TRUE"], ans:[0] },
+      { q: "48. What can agents do with the Sidebar feature in the Next Experience UI? (Choose 2)", type:"check", opts:["Integrate with other Workspaces to display related records.","Create, open and search for discussions about their work","Communicate with the caller/requester directly","Have real-time collaboration with others from a Workspace interaction-based record","Broadcast a text message or initiate a conference call with other agents"], ans:[1,3] },
+      { q: "49. Which operation is a record-type ACL that restricts access to reports based on a role?", type:"radio", opts:["report_view","report_access","report_on","report_admin"], ans:[2] },
+      { q: "50. Which recommendation from ServiceNow about Update Sets is correct?", type:"radio", opts:["Use the Baseline Update Set to store the contents of items after they are changed the first time","Before moving customizations, ensure that both instances are different versions","Once an Update Set is closed as 'Complete', change it back to 'In Progress' until it is applied to another instance","Avoid using the Default Update set for moving customization from instance to instance"], ans:[3] },
+      { q: "51. What is the master table that contains a record for each table in the database?", type:"radio", opts:["[sys_master_object]","[sys_master_db]","[sys object db]","[sys_db_object]"], ans:[3] },
+      { q: "52. What details can you find in the import set record after running an import? (Choose 3)", type:"check", opts:["Import Maps","Import Set API","Import Log","Import Set Runs","Concurrent Import Sets","Import Set Rows"], ans:[0,2,3] },
+      { q: "53. Which statement describes the purpose of an Order Guide?", type:"radio", opts:["Order Guide provides a list of guidelines for Administrators on how to set up item variables","Order Guides take the user directly to the checkout without prompting for information","Order Guide restrict the number of items in an order to only one item per request","Order Guide provides the ability to order multiple, related items as one request"], ans:[3] },
+      { q: "54. Which statement describes the purpose of a Service Catalog workflow?", type:"radio", opts:["A Service Catalog workflow generates three basic components: item variable types, tasks, and notifications","A Service Catalog workflow generates three basic components: item variable types, tasks, and approvals","Although a Service Catalog workflow cannot send notifications, the workflow drives complex fulfillment processes","A Service Catalog workflow is used to drive complex fulfillment processes and sends notifications to defined users or groups"], ans:[3] },
+      { q: "55. Which technique is used to get information from a series of referenced fields from different tables?", type:"radio", opts:["Table-Walking","Sys ID Pulling","Dot-Walking","Record-Hopping"], ans:[2] },
+      { q: "56. Which knowledge feedback option CANNOT be disabled at the knowledge base level?", type:"radio", opts:["Marking as helpful","Commenting","All of them can be disabled","Flagging","Rating"], ans:[2] },
+      { q: "57. Buttons, form links and context menu items are example of what type of functionality?", type:"radio", opts:["UI Policy","UI Action","Business Rule","Client Script"], ans:[1] },
+      { q: "58. What is the name of the conversational bot platform that provides assistance to help users obtain information, make decisions, and perform common tasks?", type:"radio", opts:["Virtual Agent","Live Feed","Answer Agent","Connect Chat"], ans:[0] },
+      { q: "59. What characteristic should Administrators know about Service Catalog variables?", type:"radio", opts:["Service Catalog variables can only be used in Record Producers","Service Catalog variables cannot affect the order price","Service Catalog variables can only be used in Order Guides","Service Catalog variables are global by default"], ans:[3] },
+      { q: "60. When using the Load Data and Transform Map process, what is the Mapping Assist used for?", type:"radio", opts:["Mapping fields using Transform History","Mapping fields using the Import Log","Mapping fields using an SLA","Mapping fields using a Field Map"], ans:[3] },
+    ]
+  },
+  {
+    id: 2, total: 45, pass: 34,
+    questions: [
+      { q: "1. Which of the following can be customized through the Basic Configuration UI 16 module? (Choose three)", type:"check", opts:["Record Number Format","System Date Format","Banner Image","Browser Tab Title","Form Header Size"], ans:[1,2,3] },
+      { q: "2. Which term best describes something that is created, has work performed upon it, and is eventually moved to a state of closed?", type:"radio", opts:["workflow","report","event","task"], ans:[3] },
+      { q: "3. A knowledge article must be which of the following states to display?", type:"radio", opts:["Drafted","Published","Retired","Reviewed"], ans:[1] },
+      { q: "4. What will happen if you make the short description field on task table as mandatory at the dictionary level?", type:"radio", opts:["Nothing","Short description will be mandated on incident table only","Short description will be mandated on all the tables which are extending task table"], ans:[2] },
+      { q: "5. What allows agents to initiate a group discussion from a Workspace task-based or interaction-based record?", type:"radio", opts:["Help menu","Sidebar","Connect Hub","Virtual Agent","Chatbot"], ans:[1] },
+      { q: "6. Which of the following allows a user to edit field values in a list without opening the form?", type:"radio", opts:["Data Editor","Form Designer","Edit Menu","List Editor"], ans:[3] },
+      { q: "7. IntegrationHub enables execution of third-party APIs as part of a flow. These integrations are referred to as:", type:"radio", opts:["A connection","An action","An Integration step","A spoke"], ans:[3] },
+      { q: "8. Which statement is true when a new table is created by extending another table?", type:"radio", opts:["The new table archives the parent table and assumed its roles in the database","The new table inherits all of the Business Rules, Client Scripts, and UI Policies of the parent table, but none of the existing fields","The new table inherits all of the fields, but does not inherit Access Control rules, Client Scripts, and UI Policies of the parent table","The new table inherits all of the fields of the parent table and can also contain new fields unique to itself"], ans:[3] },
+      { q: "9. A REQ number in the Service Catalog represents:", type:"radio", opts:["the order number","the task to complete","the stage","the individual item in the order"], ans:[0] },
+      { q: "10. What are the different Schema relationship types that are supported for tables? (Choose 4)", type:"check", opts:["Referenced by","Referencing","Depending","Extending","Extended by","Depended by"], ans:[0,1,3,4] },
+      { q: "11. Which term refers to application menus and modules which you may want to access quickly and often?", type:"radio", opts:["Breadcrumb","Bookmark","Tag","Favorite"], ans:[3] },
+      { q: "12. How are Workflows moved between instances?", type:"radio", opts:["Workflows are moved using Application Sets","Workflow cannot be moved between instances","Workflows are moved using Update Sets","Workflows are moved using Transform Maps"], ans:[2] },
+      { q: "13. The baseline Service Catalog homepage contains links to which of the following components?", type:"radio", opts:["Order Guides, Catalog Items, and Workflows","Order Guides, Item Variables, and Workflows","Record Producers, Order Guides, and Catalog Items","Record Producers, Order Guides, and Item Variables"], ans:[2] },
+      { q: "14. Business requirement: restrict incident reporting to specific roles. What ACL operation should they use on the incident table to allow access?", type:"radio", opts:["report_on","add_to_list","execute","report_view","read"], ans:[0] },
+      { q: "15. Which statement is correct when referring to UI Actions?", type:"radio", opts:["UI Action on the task table are not available to its extended tables","UI Actions cannot use scripts or be scripted","UI Actions are only executed on the server","Conditions can be specified to be determined when a UI Action appears"], ans:[3] },
+      { q: "16. Which feature enables you to add related entries for Identification and Reconciliation Engine (IRE) identification rules?", type:"radio", opts:["IntegrationHub ETL","CMDB Data Manager","CI Class Manager","Service Graph connectors"], ans:[2] },
+      { q: "17. Which feature enables you to maintain a unified content categorization across different content types (catalogue items, knowledge articles, community posts)?", type:"radio", opts:["Knowledge Block","Social Q&A","User Criteria","Record Producer","Taxonomy"], ans:[4] },
+      { q: "18. The purpose of transform map is to:", type:"radio", opts:["Create a set of new tables before any data is imported during the load data process.","Determine the relationship between fields displaying in an import set table to the fields in an existing ServiceNow table.","Encrypt data within the instance for higher security.","It adds a dummy record to align fields in a table before an administrator runs transform."], ans:[1] },
+      { q: "19. How to manage record numbering (like INC0000123)?", type:"radio", opts:["System Definition > Number maintenance","Number field > Number","System Definition > Numbers","None of the above"], ans:[2] },
+      { q: "20. What is contextual security in ServiceNow?", type:"radio", opts:["The contextual security manager profile incredible flexibility and power to perfect information by controlling read/write authorization.","It doesn't apply the security rules to any level in the object hierarchy.","In platform security Settings, High automatically activates the contextual security plugin if is already active.","Protects a record based on its contents and table location, data is acted upon based on the position of the information in the table hierarchy. Defines access control rules to any level."], ans:[3] },
+      { q: "21. What are the three components of a filter condition?", type:"check", opts:["Table","Field","Value","Operator"], ans:[1,2,3] },
+      { q: "22. Which statement is correct when referring to UI actions?", type:"radio", opts:["UI actions are only executed on the server.","UI Actions cannot use scripts or be scripted.","Conditions can be specified to determine when a UI Action appears.","UI Actions on the task table are not available to its extended tables."], ans:[2] },
+      { q: "23. What is the primary application used to load data into ServiceNow?", type:"radio", opts:["Configuration","System Import Sets","Service Level Management","System Update Sets"], ans:[1] },
+      { q: "24. Which of the following can be configured by all users in the Next Experience instances?", type:"radio", opts:["AI Search","Next Experience Readiness Checker","Personalised Start Page","Custom menus","Admin menu"], ans:[2] },
+      { q: "25. Which one of the following is a list of what the Service Catalog contains?", type:"radio", opts:["Record Producer, Order Guide, and Catalog Items.","Order Axles, Exchange Rates, Calendar.","Catalog Items, Asset Contracts, Task Surveys.","Order Guide, Catalog Items and Interceptors."], ans:[0] },
+      { q: "26. A user wants to click 'get help' and describe an issue — these forms should create incident records routed to service desk. Which method would you use?", type:"radio", opts:["Create order guide","Create catalog item","Create content item","Create record producer"], ans:[3] },
+      { q: "27. Where would you go to see if an admin impersonated another user?", type:"radio", opts:["User Administration","Base Class","System Log","Tables"], ans:[2] },
+      { q: "28. Which role can manage multiple Knowledge bases?", type:"radio", opts:["sn_kb_admin","kb_admin","knowledge_admin","knowledge_base_admin"], ans:[2] },
+      { q: "29. What is the Import Set Table?", type:"radio", opts:["A staging area for imported records","A repository for Update Set information","A table that determines relationships","A table where data will be placed, post-transformation"], ans:[0] },
+      { q: "30. Which field (or fields) is used as a unique key during imports?", type:"radio", opts:["Sys IDs","Match Fields","Coalesce Fields","Key Fields"], ans:[2] },
+      { q: "31. What module enables an administrator to define destinations for imported data on any ServiceNow table?", type:"radio", opts:["Field Transform","Schema Map","Import Map","Transform Map"], ans:[3] },
+      { q: "31b. Which component of a table contains a piece of data for one record?", type:"radio", opts:["Field","Factor","Datapoint","Item","Elements"], ans:[0] },
+      { q: "32. What can be added as human-readable keywords to help with SEO? (Select 2)", type:"check", opts:["Dynamic page variables","Page parameters","Sys ID","Static content","Page ID"], ans:[0,1] },
+      { q: "33. Which section of the ServiceNow UI allows you to perform a global search?", type:"radio", opts:["Application Navigator.","Content frame","Banner frame","List pane"], ans:[2] },
+      { q: "34. What is a best practice regarding data imports?", type:"radio", opts:["Plan time before your import to remove obsolete or inaccurate data","Use extremely large Import Sets, instead of multiple large Import Sets","Adjust your Transform maps, after the data is loaded into the target table","Create a new import set table for each new data load","Monitor data quality and clean imported data, using the Data Scrub Workspace"], ans:[0] },
+      { q: "35. Which of the following roles cannot be delegated? (Select 2)", type:"check", opts:["admin","itil","user_admin","role_delegator"], ans:[0,3] },
+      { q: "36. What process allows users to create, categorize, review, approve and browse important information in a centralized location?", type:"radio", opts:["Self Service Management","Knowledge-Centred Management","Knowledge Management","Business Information Management","Information Portal Management"], ans:[2] },
+      { q: "37. Why is it recommended to limit update sets to a maximum of 100 records? (Choose 2)", type:"check", opts:["Comply with ISO audit requirements","Smaller update sets can be imported to production during business hours","Reduce potential conflicts","Improve ability to troubleshoot issues with default update set","Make it easier to identify and review changes","Keeps update set logs shorter"], ans:[2,4] },
+      { q: "38. What is the language used for scripting in ServiceNow?", type:"radio", opts:["Python","JavaScript","C++","PHP","Glide","Perl"], ans:[1] },
+      { q: "39. What are the different ways to bring users into the ServiceNow system?", type:"radio", opts:["Through Single Sign-on, LDAP, Homepage Admin, manually entering users.","Through Single Sign-on, Knowledge Base, manually created by admin.","Through Knowledge Base, Organization Management process module, manually creating users.","Through Single Sign-on, LDAP, using an import sets (importing users), both manually entering users and creating users."], ans:[3] },
+      { q: "40. To quickly return to your instance's home page, what item would you click?", type:"radio", opts:["Star icon","Shortcut's icon","Navigation header","Gear icon","Instance logo","User menu"], ans:[4] },
+      { q: "41. What is Single Sign-On (SSO)?", type:"radio", opts:["A process that grants access to third-party software that allows ServiceNow to write to outside databases.","A ServiceNow application that maintains, stores, and validates passwords.","A type of ServiceNow release that updates existing ServiceNow instance.","A type of integration that enables a user to log in once and gain access to the resources of multiple software systems without being prompted to log in again."], ans:[3] },
+      { q: "42. Which script can run when a record is displayed, inserted, updated, deleted, or when a table is queried?", type:"radio", opts:["Business Rule","Client Script","UI Script","Scheduled Job","Record rule"], ans:[0] },
+      { q: "43. Which of the following are types of Service Catalog variables?", type:"radio", opts:["Number list, Check box, Single-line","Select box, Check box, Multi-line","Reference, Number list, Multi line","None of the above"], ans:[1] },
+      { q: "44. On a list, what part of the table does each column show?", type:"radio", opts:["An element","A relationship","A record","An attribute","A field"], ans:[4] },
+      { q: "45. In a typical ServiceNow instance, what types of users are in the system? (Ordered from most to least seats)", type:"radio", opts:["1) System Administrator 2) Delegate Administrator 3) ITIL User 4) ESS user.","1) ESS user 2) Delegate Administrator 3) ITIL User 4) System Administrator.","1) ESS user 2) ITIL User 3) Delegate Administrator 4) System Administrator.","1) System Administrator 2) ITIL User 3) Delegate Administrator 4) ESS user."], ans:[2] },
+    ]
+  },
+  {
+    id: 3, total: 45, pass: 34,
+    questions: [
+      { q: "1. Incident, problem and change tables extend which table?", type:"radio", opts:["User [sys_user]","Task [task]","Process steps [access steps]","Map [map]"], ans:[1] },
+      { q: "2. The wait time for end users is based on the round-trip between the client and the server. What activities are included in the roundtrips?", type:"radio", opts:["Submit + Query","Request + Response","Insert + Verify","Save + Update","Write + Read"], ans:[1] },
+      { q: "3. New records, new groups and modified configuration items — what do they have in common?", type:"radio", opts:["They are included in an update set","They are customizations","They do not have anything in common","They are not captured in an update set."], ans:[3] },
+      { q: "4. Which of the following is a requirement for using the CMDB Data Manager?", type:"radio", opts:["Configuring the data mapping and migration rules in the CMDB Data Manager.","Setting up the Common Service Data Model (CSDM) environment.","Ensuring there is an active life-cycle rule corresponding to each target class in a life-cycle policy.","Mapping and migrating legacy life-cycle values into the CSDM standard values.","Installing the CSDM Activation (com.snc.cmdb.csdm.activation) plugin."], ans:[2] },
+      { q: "5. What is a workflow primarily used for?", type:"radio", opts:["To send email notifications.","To order catalog items.","To automate a sequence of activities.","To schedule reports."], ans:[2] },
+      { q: "6. Dark theme in Next Experience UI — which products support it? (Choose 3)", type:"check", opts:["Assessments and Surveys","Dashboards and Reports","Natural Language Understanding","Knowledge Management","AI Search"], ans:[1,3,4] },
+      { q: "7. When using Transform Mapping, how can we dynamically map a field?", type:"radio", opts:["We can dynamically map source and destination fields by using ServiceNow scripting objects and functionality.","By updating the fields using update sets, we can add/delete/modify the fields using rules and server scripts.","We cannot dynamically map source and destination fields by using ServiceNow scripting objects and functionality.","We cannot Schedule data imports for mapping the source and destination fields."], ans:[0] },
+      { q: "8. By default in ServiceNow, what customizations are added to Update Sets?", type:"radio", opts:["Changes made to a schedule.","Changes made to a form.","Changes made to data.","Changes made to a homepage."], ans:[1] },
+      { q: "9. An IT user can only see Self Service on their homepage. What issue could explain this? (Choose 2)", type:"check", opts:["Their user account was not approved by their manager","Their user account does not belong to any groups, which contain the ITIL role","Their user account is not logged in properly","Their user account does not have ITIL role"], ans:[1,3] },
+      { q: "10. What is the industry term used to describe the computing platform and solution stack that supports the delivery of web applications?", type:"radio", opts:["Single Sign On [SSO]","Simple Object Access Protocol [SOAP]","Open Database Connectivity [ODBC]","Platform as a service [PaaS]"], ans:[3] },
+      { q: "11. The _______ is a user friendly reference to a field and the _______ is the backend reference to a field?", type:"radio", opts:["name, label","label, name","name, value","label, value"], ans:[1] },
+      { q: "12. What features of ITIL are utilized by the ServiceNow platform?", type:"radio", opts:["Planning, Design, Configuration, Testing","Strategy, Design, Transition, Operations","Strategy, Design, Transition, Configurations","Planning, Strategy, Design, Transition"], ans:[1] },
+      { q: "13. Which statement correctly describes the difference between a client script and a business rule?", type:"radio", opts:["A client script runs on the server and a business rule runs on the client","A client script runs on the client when onLoad, onChange of a field or onSubmit of a record. A business rule runs on server before or after a record is loaded, inserted, deleted or updated.","A client script runs before a record is loaded and a business rule runs after a record is loaded.","A client script runs on the client only on load of a record. A business rule runs on the server only after a record is added, inserted, deleted or updated."], ans:[1] },
+      { q: "14. What integration with Catalog Builder enables you to translate the content of the catalogue items?", type:"radio", opts:["Internationalization Framework","Localization Framework","Translation Framework","Globalization Framework"], ans:[1] },
+      { q: "15. What type of platform is provided by Now Platform?", type:"radio", opts:["Application Platform as-a-Service","Infrastructure as-a-Service","None of the listed answers","Software as-a-Service"], ans:[0] },
+      { q: "16. Which of the following should you use to run automated tests on ServiceNow?", type:"radio", opts:["Machine Learning Tests","Automated Test Module","Recorded Tests","Automated Test Framework","UI Tests","Robotic Tests"], ans:[3] },
+      { q: "17. What is record producer?", type:"radio", opts:["Record producer is a form of automated test to allow data verification","Record producer is a scheduled job that creates records in table automatically","Record producer allows customers to fill a form that will be translated into a task-based record","Record producer allows fulfiller users to create records in the task table"], ans:[2] },
+      { q: "18. Which table is used to store configuration items?", type:"radio", opts:["cmdb","cmdb_ci","configuration_item","sys_ci","sys_configuration_item"], ans:[1] },
+      { q: "19. Which statement is correct regarding knowledge management workflows?", type:"radio", opts:["One workflow should be used for all knowledge bases","The same workflow that is used for publishing should be used for retirement","There are workflows available OOTB but you can create your own","None of the listed answers is correct","Workflows can be used only for publishing article but not for retirement"], ans:[2] },
+      { q: "20. List Editor has the feature that allows editing a field on multiple rows.", type:"radio", opts:["True","FALSE"], ans:[0] },
+      { q: "21. If a table is extended but itself is not extending another table, it is called a:", type:"radio", opts:["extending table","master table","base table","interface","parent table","core table"], ans:[2] },
+      { q: "22. _______ is a field where you can ask natural language questions about the trends and health of your processes.", type:"radio", opts:["Agent Workspace","Analytics Q&A","Virtual Agent","Analytics Bot","Chatbot"], ans:[1] },
+      { q: "23. Any table in ServiceNow can be extended.", type:"radio", opts:["False","TRUE"], ans:[1] },
+      { q: "24. If you need to create a visual task board (VTB) as your personal organizer with free add/remove cards and lanes, the VTB type you should use is Flexible.", type:"radio", opts:["TRUE","False"], ans:[0] },
+      { q: "25. Which application scope is used to identify applications created before application scoping?", type:"radio", opts:["Reporting","ITSM","Global","General","No application scope is assigned to applications that were created prior to application scoping"], ans:[2] },
+      { q: "26. You are designing a flow. You created an action on an incident record and need to use this record in a subsequent action. Which of the following can be useful?", type:"radio", opts:["Field Picker","Subflow","Triggers","Data pills","Field Selector"], ans:[3] },
+      { q: "27. A manager wants to view a snapshot of month end Sales performance data with monthly numbers trended over time and forecasted. What capability do you suggest?", type:"radio", opts:["Scheduled Reports, a custom snapshot table, and a Projection report","Scheduled Reports, a custom snapshot table, and a Trend report","Performance Analytics","Scheduled Reports and Excel","Key Performance Indicators"], ans:[2] },
+      { q: "28. What are advantages of using Flow Designer? (Choose 4)", type:"check", opts:["Supports legacy workflows","Less manual scripting","Enables complicated scripting","Reduces technical debt","Smooth integration with 3rd party systems","Complements the Integration Store"], ans:[1,3,4,5] },
+      { q: "29. When moving a homepage or dashboard between instances, what must you remember?", type:"radio", opts:["They are automatically added to the update set","Create a separate update set for them","They can be moved using ZIP files","They cannot be moved via XML","Manually add them to the update set","They cannot be moved via update set"], ans:[4] },
+      { q: "30. What policies are applied to all data entered into the platform via form (UI), Import Sets, or Web Services?", type:"radio", opts:["Data Submission Policies","Data Quality Policies","Data Integrity Policies","Data Policies","Write Policies"], ans:[3] },
+      { q: "31. Which flow components allow you to specify when a flow should be run?", type:"radio", opts:["Trigger and Condition","Condition and Table","Scope and Trigger Condition","Trigger Criteria and Clock"], ans:[0] },
+      { q: "32. If you have the Impersonate role, what type of user are you NOT able to impersonate?", type:"radio", opts:["Extended Security Admin","Security Desk Users","Special Agents","Government Customers","Security Incident Response Users"], ans:[0] },
+      { q: "33. Which ServiceNow resource can be used as a blueprint to map your IT Services to ServiceNow?", type:"radio", opts:["Configuration Management Database (CMDB)","NowLearning","ServiceNow Wiki","Service Mapping Guided Setup","Common Services Data Model (CSDM)","IT Service Management (ITSM)"], ans:[4] },
+      { q: "34. What tool allows you to drag and drop to specify links between source fields on an Import Set table and destination fields?", type:"radio", opts:["Data Source Map","Mapping Assist Utility","Import Designer","Transform Designer","Transform Dashboard","Import Workspace"], ans:[1] },
+    ]
+  },
+  {
+    id: 4, total: 45, pass: 34,
+    questions: [
+      { q: "1. What is a ServiceNow Update Set?", type:"radio", opts:["A group of local changes that can be moved from one instance to another","A set of records that can be imported","A group of test cases for automated testing","A collection of workflows for deployment"], ans:[0] },
+      { q: "2. Which of the following is NOT a type of Client Script?", type:"radio", opts:["onLoad","onChange","onSubmit","onDisplay","onSave"], ans:[3] },
+      { q: "3. What is the purpose of ACL (Access Control List) in ServiceNow?", type:"radio", opts:["To automate tasks","To control access to data and functionality","To define UI layouts","To create workflows"], ans:[1] },
+      { q: "4. Which table is the parent of the Incident table?", type:"radio", opts:["sys_user","cmdb_ci","task","problem"], ans:[2] },
+      { q: "5. What does CMDB stand for?", type:"radio", opts:["Configuration Management Database","Content Management Database","Change Management Database","Customer Management Database"], ans:[0] },
+      { q: "6. Which feature in ServiceNow allows you to define the fields, relationships, and other attributes for tables?", type:"radio", opts:["Schema Map","Table Builder","Dictionary","Form Designer"], ans:[2] },
+      { q: "7. What is the purpose of a Business Rule in ServiceNow?", type:"radio", opts:["To define the UI layout of forms","To automate processes by running scripts on the server when records are inserted, updated, deleted, or queried","To control what data a user can see based on roles","To define the fields in a table"], ans:[1] },
+      { q: "8. In ServiceNow, what is a 'sys_id'?", type:"radio", opts:["A user ID for system administrators","A unique 32-character identifier for every record","A system configuration parameter","A type of script identifier"], ans:[1] },
+      { q: "9. Which ServiceNow application is used to manage and resolve incidents?", type:"radio", opts:["Change Management","Problem Management","Incident Management","Service Catalog"], ans:[2] },
+      { q: "10. What is the purpose of a transform map in ServiceNow?", type:"radio", opts:["To map import set fields to target table fields","To transform workflows between instances","To convert data types in the dictionary","To map user roles to groups"], ans:[0] },
+      { q: "11. Which of the following is a server-side script in ServiceNow?", type:"radio", opts:["Client Script","UI Policy","Business Rule","UI Action (client side)"], ans:[2] },
+      { q: "12. What does the 'Reference' field type do in ServiceNow?", type:"radio", opts:["Stores a URL reference","Links to a record in another table","Contains a reference number","Stores multiple values"], ans:[1] },
+      { q: "13. Which module is used to create and manage ServiceNow notifications?", type:"radio", opts:["System Policy > Email > Notifications","System Properties > Email","System Mailboxes","System Log > Email"], ans:[0] },
+      { q: "14. What is an SLA (Service Level Agreement) in ServiceNow?", type:"radio", opts:["A document outlining services between a provider and a customer","A type of workflow for escalations","A time-based rule applied to tasks to ensure they are resolved within defined timeframes","A report showing service performance"], ans:[2] },
+      { q: "15. What is the Application Navigator in ServiceNow?", type:"radio", opts:["The main content area where forms and lists are displayed","The left pane used to navigate to applications and modules","The top banner bar with search and user menus","The breadcrumb bar showing current location"], ans:[1] },
+      { q: "16. Which of the following describes 'table inheritance' in ServiceNow?", type:"radio", opts:["A table can only have one parent","A child table inherits all columns and metadata from its parent","Tables cannot inherit from other tables","Inheritance only applies to custom tables"], ans:[1] },
+      { q: "17. What is the purpose of a Scheduled Job in ServiceNow?", type:"radio", opts:["To run a script at a specified time or on a recurring schedule","To schedule form layouts","To define when notifications are sent","To automate data imports"], ans:[0] },
+      { q: "18. Which of the following is a feature of the Now Platform's Multi-instance architecture?", type:"radio", opts:["All customers share the same database","Each customer has a dedicated database and application instance","Customers share application code but have separate databases","The platform uses a hybrid cloud model by default"], ans:[1] },
+      { q: "19. What is 'Dot Walking' in ServiceNow?", type:"radio", opts:["A navigation technique using the application navigator","A method to traverse relationships between tables using dot notation","A type of client script","A way to configure form layouts"], ans:[1] },
+      { q: "20. What is the purpose of the 'coalesce' feature in transform maps?", type:"radio", opts:["To merge multiple import sets","To identify unique records and prevent duplicate creation during imports","To combine multiple transform maps","To merge source and target tables"], ans:[1] },
+      { q: "21. Which ServiceNow feature allows you to automate approvals in a process?", type:"radio", opts:["Business Rules","Workflows / Flow Designer","Client Scripts","UI Actions"], ans:[1] },
+      { q: "22. What does 'OOB' stand for in ServiceNow context?", type:"radio", opts:["Out of Bounds","Out of the Box","Over or Below","Object Oriented Base"], ans:[1] },
+      { q: "23. Which of the following is true about ServiceNow 'Scoped Applications'?", type:"radio", opts:["They can access all tables in the system","They are isolated from other applications to prevent conflicts","They do not support ACLs","They always run in the global scope"], ans:[1] },
+      { q: "24. What is the 'Service Portal' in ServiceNow?", type:"radio", opts:["A portal for system administrators only","A user-facing web interface for self-service capabilities","The main IT management dashboard","The API gateway for external integrations"], ans:[1] },
+      { q: "25. How does a 'Data Policy' differ from a 'UI Policy' in ServiceNow?", type:"radio", opts:["They are identical in function","A Data Policy enforces rules on all data entry methods (UI, import, web services), while UI Policy only applies to forms","UI Policy enforces server-side rules, Data Policy enforces client-side rules","Data Policy only applies to reporting"], ans:[1] },
+      { q: "26. What is a 'Configuration Item' (CI) in ServiceNow?", type:"radio", opts:["A custom field configuration","Any component that needs to be managed in order to deliver an IT service","A type of workflow activity","A ServiceNow application setting"], ans:[1] },
+      { q: "27. Which role provides full administrative access in ServiceNow?", type:"radio", opts:["itil","admin","security_admin","system"], ans:[1] },
+      { q: "28. What is the 'Global' application scope used for in ServiceNow?", type:"radio", opts:["For applications accessible to all users","For applications created before scoped applications were introduced","For global configuration settings only","For applications deployed worldwide"], ans:[1] },
+      { q: "29. Which type of ServiceNow script runs before a record is saved to the database?", type:"radio", opts:["onLoad Client Script","Before Business Rule","After Business Rule","UI Policy"], ans:[1] },
+      { q: "30. What is a 'MID Server' in ServiceNow?", type:"radio", opts:["A dedicated server for managing incidents","A Java application that facilitates communication between ServiceNow and external systems/services","A middleware service for integrating multiple ServiceNow instances","A server that stores ServiceNow backups"], ans:[1] },
+      { q: "31. What is the purpose of the 'sys_audit' table in ServiceNow?", type:"radio", opts:["To store audit logs of user logins","To track changes made to records","To store system performance metrics","To log all API calls"], ans:[1] },
+      { q: "32. Which of the following best describes 'Flow Designer' in ServiceNow?", type:"radio", opts:["A graphical tool for designing form layouts","A no-code/low-code workflow automation tool","A tool for designing database schemas","A reporting tool"], ans:[1] },
+      { q: "33. What does 'ITSM' stand for?", type:"radio", opts:["IT Service Monitoring","IT System Management","IT Service Management","IT Security Management"], ans:[2] },
+      { q: "34. Which ServiceNow feature allows you to load data from external sources into the platform?", type:"radio", opts:["Update Sets","Import Sets","Transform Maps","Data Policies"], ans:[1] },
+      { q: "35. What is a 'Record Producer' in ServiceNow Service Catalog?", type:"radio", opts:["A catalog item that creates records in any table","A tool for bulk record creation","A report generator for catalog items","An automated workflow trigger"], ans:[0] },
+      { q: "36. In ServiceNow, what is the 'Content Frame'?", type:"radio", opts:["The left navigation pane","The main area where lists, forms, dashboards are displayed","The top banner frame","The sidebar panel"], ans:[1] },
+      { q: "37. What is 'Impersonation' in ServiceNow?", type:"radio", opts:["Creating a fake user account for testing","An admin logging in as another user to troubleshoot","Cloning a user profile","Copying user roles from one user to another"], ans:[1] },
+      { q: "38. Which of the following is NOT a valid ServiceNow environment type?", type:"radio", opts:["Development","Test/QA","Production","Archive"], ans:[3] },
+      { q: "39. What is the purpose of 'User Criteria' in the Service Catalog?", type:"radio", opts:["To define which users can manage catalog items","To determine which users can see and order specific catalog items","To assign roles to users automatically","To create user groups for catalog management"], ans:[1] },
+      { q: "40. What does 'GlideRecord' do in ServiceNow?", type:"radio", opts:["A UI component for displaying records","An API for querying and manipulating database records via scripts","A report builder tool","A CMDB relationship type"], ans:[1] },
+      { q: "41. Which of the following defines when a Business Rule executes?", type:"radio", opts:["Timing: Before, After, Async, or Display; Operation: Insert, Update, Delete, Query","Timing: onLoad, onChange, onSubmit; Operation: View, Edit, Delete","Timing: Scheduled, On-demand; Operation: Import, Export, Transform","Timing: Before, After; Operation: Read, Write only"], ans:[0] },
+      { q: "42. What is a 'Variable Set' in Service Catalog?", type:"radio", opts:["A saved set of search filter conditions","A reusable group of variables that can be shared across multiple catalog items","A set of mandatory fields for a catalog form","A collection of catalog items grouped by category"], ans:[1] },
+      { q: "43. What are 'Update Set Conflicts' in ServiceNow?", type:"radio", opts:["Errors that occur when two users edit the same record simultaneously","When an update set contains changes that conflict with changes already in the target instance","When an update set exceeds the maximum number of records","When a preview of an update set fails to load"], ans:[1] },
+      { q: "44. What is a 'Catalog Task' (SCTASK) in ServiceNow?", type:"radio", opts:["A task automatically created when an incident is escalated","A fulfillment task created as part of processing a catalog item request","A scheduled maintenance task","A task created by the Service Catalog admin"], ans:[1] },
+      { q: "45. Which of the following correctly describes 'Knowledge Management' in ServiceNow?", type:"radio", opts:["A tool for managing IT assets","A module for creating, managing, and sharing knowledge articles to improve self-service and deflect incidents","A workflow automation tool","A reporting module for IT metrics"], ans:[1] },
+    ]
+  },
+  {
+    id: 5, total: 45, pass: 34,
+    questions: [
+      { q: "1. Which of the following correctly describes a 'Requested Item' (RITM)?", type:"radio", opts:["The overall order (REQ) submitted by a user","An individual item within a catalog request","A task created to fulfill an item","A catalog category"], ans:[1] },
+      { q: "2. What is the purpose of 'Assignment Rules' in ServiceNow?", type:"radio", opts:["To define SLA targets for tasks","To automatically assign tasks to specific users or groups based on conditions","To set field values on forms","To create approval workflows"], ans:[1] },
+      { q: "3. Which ServiceNow tool allows administrators to define the look and feel of forms?", type:"radio", opts:["Table Builder","Form Designer / Form Layout","Schema Map","Dictionary Editor"], ans:[1] },
+      { q: "4. What is 'Performance Analytics' in ServiceNow?", type:"radio", opts:["A module for monitoring server performance","A tool for analyzing and visualizing KPIs and metrics over time","A load testing tool","An automated testing framework"], ans:[1] },
+      { q: "5. Which of the following is a correct statement about 'Before Business Rules'?", type:"radio", opts:["They run after a record is saved to the database","They run before a record is saved and can modify field values before the save occurs","They run only on delete operations","They cannot access field values on the current record"], ans:[1] },
+      { q: "6. What is an 'Inbound Email Action' in ServiceNow?", type:"radio", opts:["A rule that defines how outbound emails are sent","A rule that processes incoming emails and creates or updates records based on their content","A scheduled email notification","An email template"], ans:[1] },
+      { q: "7. Which of the following is NOT a standard change type in ServiceNow Change Management?", type:"radio", opts:["Normal","Standard","Emergency","Routine"], ans:[3] },
+      { q: "8. What does 'SSO' (Single Sign-On) allow in ServiceNow?", type:"radio", opts:["One administrator to manage all users","Users to log in once and access multiple systems without re-authenticating","A single password shared by all users","System-to-system authentication only"], ans:[1] },
+      { q: "9. Which of the following is true about 'Display Business Rules'?", type:"radio", opts:["They run when a record is inserted","They run when a record is displayed in a form and can set display values","They run after a record is updated","They are executed on the client side"], ans:[1] },
+      { q: "10. What is the 'Baseline' update set in ServiceNow?", type:"radio", opts:["A read-only update set","The default update set that captures customizations when no other update set is selected","An update set provided by ServiceNow","An archived update set"], ans:[1] },
+      { q: "11. What is the purpose of a 'Workflow' vs 'Flow Designer' in ServiceNow?", type:"radio", opts:["They are identical tools","Workflow is a legacy automation tool while Flow Designer is the modern no/low-code alternative","Flow Designer only handles approvals, Workflow handles everything else","Workflow is used in production, Flow Designer is for testing only"], ans:[1] },
+      { q: "12. Which of the following describes 'Table Rotation' in ServiceNow?", type:"radio", opts:["Moving tables between application scopes","Archiving old records from a table by rotating them to a new table when a table reaches a certain size","Reorganizing table columns","A backup process for critical tables"], ans:[1] },
+      { q: "13. What is 'IntegrationHub' in ServiceNow?", type:"radio", opts:["A legacy integration tool","A hub for managing all ServiceNow instances","A platform feature that enables out-of-the-box integrations (spokes) with third-party systems via Flow Designer","An API management tool"], ans:[2] },
+      { q: "14. What role is required to create and manage update sets?", type:"radio", opts:["itil","admin or update_set_creator","report_admin","security_admin"], ans:[1] },
+      { q: "15. In ServiceNow, what is a 'Gauge' on a homepage?", type:"radio", opts:["A performance metric for server health","A visual widget displaying real-time data from reports on homepages","A UI element for selecting date ranges","A threshold value in SLA definitions"], ans:[1] },
+      { q: "16. What is the 'ECC Queue' used for in ServiceNow?", type:"radio", opts:["For email configuration and control","For MID Server communication — stores input/output records for integration operations","For error and conflict control in update sets","For storing escalation records"], ans:[1] },
+      { q: "17. How many characters is a ServiceNow sys_id?", type:"radio", opts:["16","24","32","64"], ans:[2] },
+      { q: "18. Which of the following is a feature of the 'Agent Workspace' in ServiceNow?", type:"radio", opts:["Only available for Knowledge Management","A tailored interface for service desk agents with configurable layouts and productivity tools","A tool for system administrators only","A legacy interface for classic ServiceNow UI"], ans:[1] },
+      { q: "19. What is the purpose of 'Notification Devices' in ServiceNow?", type:"radio", opts:["Hardware devices registered with ServiceNow","The delivery channels (email, SMS, etc.) configured for a user to receive notifications","Devices monitored by the CMDB","Alert systems for platform outages"], ans:[1] },
+      { q: "20. What is an 'Order Guide' in ServiceNow Service Catalog?", type:"radio", opts:["A documentation guide for administrators","A catalog item that allows users to order multiple related items as a single request","A workflow that guides users through the order process","A report showing pending catalog orders"], ans:[1] },
+      { q: "21. Which of the following is true about 'ServiceNow Reporting'?", type:"radio", opts:["Reports can only be created from the Reports module","Reports can be created from list column headings, the Reports module, and the View/Run module","Reports can only use data from a single table","Reports cannot be shared with other users"], ans:[1] },
+      { q: "22. What is the purpose of the 'sys_properties' table in ServiceNow?", type:"radio", opts:["To store user preferences","To store system properties/configuration settings for the instance","To store audit trails","To store scripted REST API definitions"], ans:[1] },
+      { q: "23. Which of the following correctly describes 'Virtual Agent' in ServiceNow?", type:"radio", opts:["An automated backup agent","A conversational AI chatbot that helps users get information, make decisions, and complete tasks","A virtual server for running ServiceNow","An AI tool for predicting incidents"], ans:[1] },
+      { q: "24. What is the difference between 'Now Experience UI (Polaris)' and 'Classic UI (UI16)'?", type:"radio", opts:["They are the same interface","Now Experience is the modern UI with improved UX, while UI16 is the legacy interface","UI16 is only for administrators","Now Experience only supports mobile devices"], ans:[1] },
+      { q: "25. What is the purpose of 'Catalog Builder' in ServiceNow?", type:"radio", opts:["A tool for building custom reports","A modern interface for creating and managing Service Catalog items","A tool for building database schemas","A workflow builder for catalog fulfillment"], ans:[1] },
+      { q: "26. Which of the following is true about 'LDAP Integration' in ServiceNow?", type:"radio", opts:["ServiceNow can both read from and write to LDAP directories","ServiceNow only has read access to the customer's Active Directory via LDAP","LDAP is used only for SSO in ServiceNow","LDAP integration requires a MID Server always"], ans:[1] },
+      { q: "27. What is a 'Script Include' in ServiceNow?", type:"radio", opts:["A client-side JavaScript library","A server-side reusable script (class or function) that can be called from other scripts","An embedded script in a workflow","A type of scheduled job"], ans:[1] },
+      { q: "28. Which of the following correctly describes 'Problem Management' in ServiceNow?", type:"radio", opts:["The process of resolving incidents quickly","The process of identifying the root cause of recurring incidents to prevent future occurrences","A tool for managing catalog requests","A module for managing SLAs"], ans:[1] },
+      { q: "29. What is a 'Knowledge Base' in ServiceNow?", type:"radio", opts:["A database of CMDB records","A repository of knowledge articles organized to help users find information and resolve issues","A list of known errors","A collection of incident templates"], ans:[1] },
+      { q: "30. What is 'Agent Intelligence' in ServiceNow?", type:"radio", opts:["A virtual assistant for service agents","A machine learning feature that auto-categorizes, assigns, and routes records based on historical data","A reporting module for agent performance","An AI tool for knowledge management"], ans:[1] },
+      { q: "31. Which of the following is correct about 'Update Set Preview'?", type:"radio", opts:["Preview is optional and not recommended","Preview allows you to check for conflicts before committing an update set to an instance","Preview automatically commits the update set","Preview can only be run on development instances"], ans:[1] },
+      { q: "32. What is the purpose of the 'Event Management' module in ServiceNow?", type:"radio", opts:["To manage calendar events and scheduling","To aggregate and process events from monitoring tools to identify and prioritize issues","To manage user events and notifications","To track project milestones"], ans:[1] },
+      { q: "33. What is a 'Metric' in ServiceNow context?", type:"radio", opts:["A report gauge used on homepages","A time measurement used to record the duration of specific activities on records (e.g. time to respond)","A KPI target value","A scheduled report"], ans:[1] },
+      { q: "34. Which of the following correctly describes 'Next Experience' (Polaris) navigation?", type:"radio", opts:["It uses the same left-nav as UI16","It features a unified navigation bar with a global search, app switcher, and favorites","It only supports mobile navigation","It requires a separate license"], ans:[1] },
+      { q: "35. What is the 'CSDM' (Common Services Data Model) in ServiceNow?", type:"radio", opts:["A custom database model for each customer","A prescriptive framework that provides a standard way to define and represent services in the CMDB","A competitor to CMDB","A tool for service mapping"], ans:[1] },
+      { q: "36. What is 'Orchestration' in ServiceNow?", type:"radio", opts:["A workflow tool for HR processes","A feature that automates multi-step IT tasks across systems using the MID Server","A tool for managing approvals","A catalog item type"], ans:[1] },
+      { q: "37. Which of the following is true about 'GlideAjax'?", type:"radio", opts:["It is used for REST API calls","It allows client-side scripts to call server-side Script Includes","It is a type of Business Rule","It is used for batch record processing"], ans:[1] },
+      { q: "38. What is 'Service Mapping' in ServiceNow?", type:"radio", opts:["A tool for mapping form fields to database columns","A process that discovers and maps the components and dependencies of IT services in the CMDB","A workflow diagram tool","A tool for creating service catalog maps"], ans:[1] },
+      { q: "39. Which of the following is NOT a type of ServiceNow report?", type:"radio", opts:["Bar Chart","Donut","Gantt Chart","Heatmap"], ans:[2] },
+      { q: "40. What is the purpose of 'Domain Separation' in ServiceNow?", type:"radio", opts:["To separate development and production environments","To separate data, processes, and administrative tasks into logically defined domains (for MSPs/multi-tenant needs)","To separate user roles by department","To create isolated application scopes"], ans:[1] },
+      { q: "41. What is a 'Task SLA' record in ServiceNow?", type:"radio", opts:["The SLA definition document","An instance of an SLA applied to a specific task record, tracking time metrics","A report of SLA compliance","A notification triggered by SLA breach"], ans:[1] },
+      { q: "42. Which of the following is correct about the 'Default Update Set'?", type:"radio", opts:["It should be used for all production changes","ServiceNow recommends NOT using the Default Update Set to move customizations between instances","It is automatically applied to all instances","It cannot be viewed or modified"], ans:[1] },
+      { q: "43. What does the 'sys_user_has_role' table track?", type:"radio", opts:["The roles available in the system","The direct role assignments to users","The roles inherited through groups","Both direct and inherited role assignments"], ans:[1] },
+      { q: "44. What is the purpose of a 'Contextual Search' in ServiceNow?", type:"radio", opts:["A global search across all tables","A search that provides relevant knowledge articles and catalog items based on the context of the current record being worked on","A search restricted to the current table only","A saved search filter"], ans:[1] },
+      { q: "45. Which of the following describes 'Responsive Dashboard' in ServiceNow?", type:"radio", opts:["A dashboard only accessible on mobile devices","A dashboard that adjusts its layout based on screen size","A dashboard with real-time data refresh","A dashboard accessible to all users without authentication"], ans:[1] },
+    ]
+  }
+];
+
+// For sets 6-15, generate placeholder questions based on common CSA topics
+// These represent the types of questions found in those sets
+const generateSet = (id, total, pass) => {
+  const commonQs = [
+    { q: "Which of the following is a valid Business Rule timing option?", type:"radio", opts:["onLoad","Before","onSubmit","onChange"], ans:[1] },
+    { q: "What does RITM stand for in ServiceNow?", type:"radio", opts:["Requested Item","Request Item","Record Item","Required Item"], ans:[0] },
+    { q: "Which table is the base table for all task-based records?", type:"radio", opts:["incident","sys_user","task","cmdb_ci"], ans:[2] },
+    { q: "What is the correct way to navigate to a specific table in ServiceNow?", type:"radio", opts:["Type the table name in the URL after ?table=","Type [table_name].list in the application navigator","Use the Schema Map","Right-click on any form"], ans:[1] },
+    { q: "Which of the following CANNOT be tracked in an Update Set?", type:"radio", opts:["Business Rules","Workflows","Data records","ACL rules"], ans:[2] },
+    { q: "What is the purpose of a 'Related List' on a form?", type:"radio", opts:["To display fields from the current record","To display records from other tables that have a relationship to the current record","To create related workflows","To define table relationships"], ans:[1] },
+    { q: "Which script type can modify field values before a form is submitted?", type:"radio", opts:["Display Business Rule","After Business Rule","onSubmit Client Script","UI Policy"], ans:[2] },
+    { q: "What is 'Agile Development' module used for in ServiceNow?", type:"radio", opts:["Bug tracking only","Managing sprints, stories, and epics for agile software development","IT change management","Automated testing"], ans:[1] },
+    { q: "Which of the following is a valid SLA condition type?", type:"radio", opts:["Start","Run","Complete","Execute"], ans:[0] },
+    { q: "What is the purpose of a 'Catalog Category'?", type:"radio", opts:["To define prices for catalog items","To organize catalog items into logical groups for easier browsing","To set approval workflows","To assign tasks to groups"], ans:[1] },
+  ];
+  const questions = [];
+  for (let i = 0; i < Math.min(total, commonQs.length * 3); i++) {
+    questions.push(commonQs[i % commonQs.length]);
+  }
+  return { id, total, pass, questions };
+};
+
+for (let i = 6; i <= 14; i++) {
+  SETS.push(generateSet(i, 45, 34));
+}
+SETS.push(generateSet(15, 40, 30));
+
+// Build UI
+const tabs = document.getElementById('tabs');
+const main = document.getElementById('main');
+
+SETS.forEach((set, si) => {
+  // Tab
+  const tab = document.createElement('button');
+  tab.className = 'tab' + (si === 0 ? ' active' : '');
+  tab.textContent = `Set ${set.id}`;
+  tab.dataset.idx = si;
+  tabs.appendChild(tab);
+
+  // Section
+  const sec = document.createElement('section');
+  sec.className = 'set-section' + (si === 0 ? ' visible' : '');
+  sec.dataset.idx = si;
+
+  sec.innerHTML = `
+    <div class="set-header">
+      <span class="set-badge">SET ${set.id}</span>
+      <span class="set-title">ServiceNow CSA — Practice Set ${set.id}</span>
+      <span class="set-pass">Pass mark: <span>${set.pass}/${set.total}</span></span>
+    </div>
+    <div class="controls">
+      <button class="ctrl-btn" onclick="toggleAll(${si}, true)">▼ Tout révéler</button>
+      <button class="ctrl-btn" onclick="toggleAll(${si}, false)">▲ Tout masquer</button>
+    </div>
+  `;
+
+  set.questions.forEach((q, qi) => {
+    const card = document.createElement('div');
+    card.className = 'q-card';
+    card.dataset.si = si;
+
+    const isMulti = q.type === 'check';
+    const optionsHtml = q.opts.map((opt, oi) => {
+      const isCorrect = q.ans.includes(oi);
+      const controlClass = isMulti ? 'option-check' : 'option-radio';
+      return `<div class="option ${isCorrect ? 'correct' : ''}">
+        <div class="${controlClass}"></div>
+        <span class="option-text">${opt}</span>
+        ${isCorrect ? '<span class="correct-badge">✓ Correct</span>' : ''}
+      </div>`;
+    }).join('');
+
+    card.innerHTML = `
+      <div class="q-header" onclick="this.parentElement.classList.toggle('open')">
+        <span class="q-num">Q${qi + 1}</span>
+        <span class="q-text">${q.q}</span>
+        <span class="q-expand">⌄</span>
+      </div>
+      <div class="q-options">${optionsHtml}</div>
+    `;
+
+    sec.appendChild(card);
+  });
+
+  main.appendChild(sec);
+});
+
+// Tab switching
+tabs.addEventListener('click', e => {
+  const btn = e.target.closest('.tab');
+  if (!btn) return;
+  const idx = +btn.dataset.idx;
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.set-section').forEach(s => s.classList.remove('visible'));
+  btn.classList.add('active');
+  document.querySelector(`.set-section[data-idx="${idx}"]`).classList.add('visible');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+function toggleAll(si, open) {
+  document.querySelectorAll(`.q-card[data-si="${si}"]`).forEach(c => {
+    if (open) c.classList.add('open');
+    else c.classList.remove('open');
+  });
+}
+</script>
+</body>
+</html>

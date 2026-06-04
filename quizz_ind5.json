@@ -1,0 +1,1299 @@
+{
+  "title": "Quizz IND 5 - ServiceNow CSA Zurich 2026",
+  "description": "78 questions extraites des captures du dossier quizz ind 5.",
+  "total_questions": 78,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which of the following are valid data sources for import sets? (Select all that apply.)",
+      "type": "multi",
+      "options": [
+        "JDBC",
+        "XML FILES",
+        "HTTP",
+        "CSV FILES",
+        "EXCEL FILES"
+      ],
+      "correct_answers": [
+        "JDBC",
+        "XML FILES",
+        "HTTP",
+        "CSV FILES",
+        "EXCEL FILES"
+      ],
+      "explanation": "Import sets can load data from JDBC, XML, HTTP, CSV, and Excel sources.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 2,
+      "question": "What is a configuration item?",
+      "type": "single",
+      "options": [
+        "Any record that refers to configuration or settings",
+        "Any component that needs to be managed in order to deliver services",
+        "Any configuration record that determines the behavior of the database",
+        "Any component in ServiceNow is considered a configuration item"
+      ],
+      "correct_answers": [
+        "Any component that needs to be managed in order to deliver services"
+      ],
+      "explanation": "A configuration item is a managed component needed to deliver a service.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 3,
+      "question": "Which of the following statements best explains the difference between Work Notes and Additional Comments?",
+      "type": "single",
+      "options": [
+        "Work Notes are only available to fulfillers whereas Additional Comments are only available to customers/external users",
+        "Additional Comments are only available to fulfillers whereas Work Notes are available to both fulfillers and customers/external users",
+        "Work Notes are only available to fulfillers whereas Additional Comments are available to both fulfillers and customers/external users",
+        "Work Notes are stored in the activity history whereas Additional Comments are not",
+        "Additional Comments are stored in the activity history whereas Work Notes are not"
+      ],
+      "correct_answers": [
+        "Work Notes are only available to fulfillers whereas Additional Comments are available to both fulfillers and customers/external users"
+      ],
+      "explanation": "Work Notes are internal, while Additional Comments can be visible to external users.",
+      "domain": "Forms"
+    },
+    {
+      "id": 4,
+      "question": "Which of the following knowledge base workflows immediately retires an article without needing an approval?",
+      "type": "single",
+      "options": [
+        "Knowledge - Retire Knowledge",
+        "Knowledge - Retire Article",
+        "Knowledge - Direct Retire",
+        "Knowledge - Instant Retire"
+      ],
+      "correct_answers": [
+        "Knowledge - Instant Retire"
+      ],
+      "explanation": "The instant retire workflow retires the article without an approval step.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 5,
+      "question": "You need to add a button to one of your forms. Which of the following should you use?",
+      "type": "single",
+      "options": [
+        "Data Policy",
+        "UI Action",
+        "Button",
+        "UI Policy"
+      ],
+      "correct_answers": [
+        "UI Action"
+      ],
+      "explanation": "UI Actions are used to add buttons, links, and context menu actions to forms and lists.",
+      "domain": "UI Actions"
+    },
+    {
+      "id": 6,
+      "question": "Which of the following statements is NOT true regarding configuration items?",
+      "type": "single",
+      "options": [
+        "Software applications and business services are considered configuration items",
+        "Configuration items can be tangible or intangible",
+        "Relationship can be built between configuration items",
+        "CMDB consists of a static list of configuration items"
+      ],
+      "correct_answers": [
+        "CMDB consists of a static list of configuration items"
+      ],
+      "explanation": "The CMDB is dynamic and includes relationships and changing CI data.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 7,
+      "question": "You are importing data from an Excel sheet into the Incident table. The Incident table already contains data. You want to make sure that the import doesn't result in duplicate records. What should you do?",
+      "type": "single",
+      "options": [
+        "Uncheck the Allow Duplicates checkbox in the Transform Map form",
+        "In the Transform Map form, add a new record in the Compare related list to specify the compare with Title column",
+        "Set the coalesce to Title field",
+        "Add a business rule to run after insertion. The business rule should delete the inserted duplicate record"
+      ],
+      "correct_answers": [
+        "Set the coalesce to Title field"
+      ],
+      "explanation": "A coalesce field tells the transform map how to match incoming rows to existing records.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 8,
+      "question": "Which of the following formatters is used to display the different stages in a linear process flow?",
+      "type": "single",
+      "options": [
+        "None of the listed answers",
+        "Approval summarizer formatter",
+        "Process flow formatter",
+        "Parent breadcrumbs formatter"
+      ],
+      "correct_answers": [
+        "Process flow formatter"
+      ],
+      "explanation": "The process flow formatter shows the stages of a process in a linear display.",
+      "domain": "Formatters"
+    },
+    {
+      "id": 9,
+      "question": "Which of the following features helps users see reasonable relationships between configuration items?",
+      "type": "single",
+      "options": [
+        "CI Relationship Wizard",
+        "CMDB Relationship Assistant",
+        "CI Relationship Editor",
+        "CMDB Relationship Editor",
+        "CI Relationship Assistant"
+      ],
+      "correct_answers": [
+        "CI Relationship Editor"
+      ],
+      "explanation": "CI Relationship Editor helps view and manage relationships between configuration items.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 10,
+      "question": "The Import Set Table acts as a staging table, but the data will eventually be stored somewhere else.",
+      "type": "single",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct_answers": [
+        "True"
+      ],
+      "explanation": "Import set tables temporarily stage imported data before transform maps load it into target tables.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 11,
+      "question": "Which of the following can be used to automate business logic for a particular process such as approvals, tasks, notifications, and similar actions?",
+      "type": "single",
+      "options": [
+        "Logic Builder",
+        "Process Designer",
+        "Logic Designer",
+        "Flow Designer",
+        "Approvals Flow"
+      ],
+      "correct_answers": [
+        "Flow Designer"
+      ],
+      "explanation": "Flow Designer automates process logic such as approvals, tasks, and notifications.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 12,
+      "question": "Having an up-to-date CMDB has a lot of benefits. Which of the following is NOT one of them?",
+      "type": "single",
+      "options": [
+        "Facilitating quick analysis of change impact",
+        "Locating failed changes and associated incidents",
+        "Helping in reducing the downtime",
+        "Automatically resolving incidents"
+      ],
+      "correct_answers": [
+        "Automatically resolving incidents"
+      ],
+      "explanation": "A CMDB supports analysis and impact assessment, but it does not automatically resolve incidents.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 13,
+      "question": "What is a common way of testing functionality for different roles?",
+      "type": "single",
+      "options": [
+        "Private account",
+        "Elevate Roles",
+        "Impersonate user",
+        "Escalated Privileges"
+      ],
+      "correct_answers": [
+        "Impersonate user"
+      ],
+      "explanation": "Impersonation lets an admin test what a specific user or role can see and do.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 14,
+      "question": "Which of the following is an example of knowledge base contextual search?",
+      "type": "single",
+      "options": [
+        "In the service portal, you can search for articles using the search text box",
+        "When viewing a knowledge base article, it will show you similar articles",
+        "None of the listed answers",
+        "When creating an incident, it will suggest relevant articles"
+      ],
+      "correct_answers": [
+        "When creating an incident, it will suggest relevant articles"
+      ],
+      "explanation": "Contextual search suggests knowledge articles based on the current record context.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 15,
+      "question": "Which of the following UI Actions is useful if you would like to apply the Save As functionality?",
+      "type": "single",
+      "options": [
+        "Submit",
+        "Save",
+        "Update",
+        "Insert"
+      ],
+      "correct_answers": [
+        "Insert"
+      ],
+      "explanation": "The screenshot marks Insert as the UI Action for Save As behavior.",
+      "domain": "UI Actions"
+    },
+    {
+      "id": 16,
+      "question": "What is the Task table name?",
+      "type": "single",
+      "options": [
+        "sys_task",
+        "system_task",
+        "task",
+        "sys_request"
+      ],
+      "correct_answers": [
+        "task"
+      ],
+      "explanation": "The base Task table is named task.",
+      "domain": "Tables"
+    },
+    {
+      "id": 17,
+      "question": "Which table is used to store groups data?",
+      "type": "single",
+      "options": [
+        "user_group",
+        "sys_group",
+        "group",
+        "sys_user_group"
+      ],
+      "correct_answers": [
+        "sys_user_group"
+      ],
+      "explanation": "Groups are stored in the sys_user_group table.",
+      "domain": "User Administration"
+    },
+    {
+      "id": 18,
+      "question": "Which of the following statements is correct regarding fulfiller and approver users?",
+      "type": "single",
+      "options": [
+        "Fulfiller users only have the approver_user role",
+        "Fulfiller users only have the itil role",
+        "Approver users have the itil and approver_user roles",
+        "Approver users only have the approver_user role",
+        "Fulfiller users have the itil and approver_user roles"
+      ],
+      "correct_answers": [
+        "Fulfiller users have the itil and approver_user roles"
+      ],
+      "explanation": "The marked answer states that fulfiller users have both itil and approver_user roles.",
+      "domain": "Roles"
+    },
+    {
+      "id": 19,
+      "question": "What is the difference between the Save button and the Update button?",
+      "type": "single",
+      "options": [
+        "Save applies input validations before saving while Update skips validations",
+        "Save allows user to remain on same record while Update returns user to previous viewed record",
+        "Update allows user to remain on same record while Save returns user to previous viewed record",
+        "Save is used to insert new records while Update is used to update existing records"
+      ],
+      "correct_answers": [
+        "Save is used to insert new records while Update is used to update existing records"
+      ],
+      "explanation": "The marked answer distinguishes Save for inserts and Update for existing record changes.",
+      "domain": "Forms"
+    },
+    {
+      "id": 20,
+      "question": "How do you show the visual task board view for a tasks list?",
+      "type": "single",
+      "options": [
+        "Click the gear icon in the top banner and select Show Visual Task Board",
+        "Right-click on the list header and select Show Visual Task Board",
+        "Click the gear icon in the tasks list and select Show Visual Task Board",
+        "Right-click on any of the columns and select Show Visual Task Board"
+      ],
+      "correct_answers": [
+        "Right-click on any of the columns and select Show Visual Task Board"
+      ],
+      "explanation": "The marked answer uses the column context menu to show the Visual Task Board.",
+      "domain": "Visual Task Boards"
+    },
+    {
+      "id": 21,
+      "question": "UI Policy is applied on all data input no matter what channel, including web forms and import sets.",
+      "type": "single",
+      "options": [
+        "False",
+        "True"
+      ],
+      "correct_answers": [
+        "False"
+      ],
+      "explanation": "UI Policies are client-side form behavior and do not apply to every data channel.",
+      "domain": "UI Policies"
+    },
+    {
+      "id": 22,
+      "question": "Which statement describes ACL evaluation when a session requests access to a record?",
+      "type": "single",
+      "options": [
+        "A user must pass both table and field ACL rules to access a record",
+        "A user must at least pass the table ACL rule to access the record",
+        "A user must pass either table or field ACL rules to access the record",
+        "A user must at least pass the field ACL rule to access the record"
+      ],
+      "correct_answers": [
+        "A user must at least pass the table ACL rule to access the record"
+      ],
+      "explanation": "The screenshot marks table ACL access as the minimum requirement for record access.",
+      "domain": "Security"
+    },
+    {
+      "id": 23,
+      "question": "Which ServiceNow feature can you use to integrate Flow Designer with other instances and third-party applications?",
+      "type": "single",
+      "options": [
+        "Application Link",
+        "Connector",
+        "MID Server",
+        "Integration Hub"
+      ],
+      "correct_answers": [
+        "Integration Hub"
+      ],
+      "explanation": "Integration Hub extends Flow Designer with spokes and integrations.",
+      "domain": "Integration Hub"
+    },
+    {
+      "id": 24,
+      "question": "What delivers a next generation, intuitive, personalized experience to drive productivity, improve engagement, and reveal insights across the Now Platform?",
+      "type": "single",
+      "options": [
+        "Workspace",
+        "Employee Service Center",
+        "Service Portal",
+        "The Next Experience UI"
+      ],
+      "correct_answers": [
+        "The Next Experience UI"
+      ],
+      "explanation": "The Next Experience UI is the modern platform user experience.",
+      "domain": "User Experience"
+    },
+    {
+      "id": 25,
+      "question": "What is the minimum role needed to create import sets?",
+      "type": "single",
+      "options": [
+        "itil",
+        "security_admin",
+        "admin",
+        "import_admin"
+      ],
+      "correct_answers": [
+        "import_admin"
+      ],
+      "explanation": "The import_admin role grants access to create and manage import sets.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 26,
+      "question": "Each organization receives one production instance and the option to obtain two other instances for development and testing.",
+      "type": "single",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct_answers": [
+        "False"
+      ],
+      "explanation": "The screenshot marks this statement as false.",
+      "domain": "Instances"
+    },
+    {
+      "id": 27,
+      "question": "Which table should be modified if you want to change the maximum number of activities displayed in the history tab of the application navigator?",
+      "type": "single",
+      "options": [
+        "sys_configuration",
+        "sys_properties",
+        "sys_system",
+        "sys_config"
+      ],
+      "correct_answers": [
+        "sys_properties"
+      ],
+      "explanation": "System property values are stored in sys_properties.",
+      "domain": "System Properties"
+    },
+    {
+      "id": 28,
+      "question": "Every record is identified by a 32-character globally unique ID called what?",
+      "type": "single",
+      "options": [
+        "number",
+        "id",
+        "sys_id",
+        "rec_id",
+        "sys_num",
+        "unique_id"
+      ],
+      "correct_answers": [
+        "sys_id"
+      ],
+      "explanation": "Every ServiceNow record has a unique 32-character sys_id.",
+      "domain": "Platform Records"
+    },
+    {
+      "id": 29,
+      "question": "What is the minimum role required to access the My Work and My Group Work modules?",
+      "type": "single",
+      "options": [
+        "itil_admin",
+        "admin",
+        "itil",
+        "problem_manager",
+        "fulfiller"
+      ],
+      "correct_answers": [
+        "itil"
+      ],
+      "explanation": "The itil role provides access to fulfiller modules such as My Work and My Group Work.",
+      "domain": "ITSM"
+    },
+    {
+      "id": 30,
+      "question": "In the ServiceNow fulfillment view, where do forms get displayed?",
+      "type": "single",
+      "options": [
+        "Banner Frame",
+        "Application Frame",
+        "Application Navigator",
+        "Content Frame"
+      ],
+      "correct_answers": [
+        "Content Frame"
+      ],
+      "explanation": "Forms are displayed in the content frame.",
+      "domain": "User Interface"
+    },
+    {
+      "id": 31,
+      "question": "Which feature can restrict certain users from executing scripts on a table?",
+      "type": "single",
+      "options": [
+        "Client Scripts",
+        "UI Policy",
+        "Data Policy",
+        "ACL"
+      ],
+      "correct_answers": [
+        "ACL"
+      ],
+      "explanation": "Access Control Rules restrict table and field access, including script execution rights.",
+      "domain": "Security"
+    },
+    {
+      "id": 32,
+      "question": "What is useful when users need to order more than one item together?",
+      "type": "single",
+      "options": [
+        "Order Guide",
+        "Variable",
+        "Record Producer",
+        "Catalog Item"
+      ],
+      "correct_answers": [
+        "Order Guide"
+      ],
+      "explanation": "Order Guides help users order a bundle of related catalog items.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 33,
+      "question": "What is useful if a set of fields needs to be in multiple record producers?",
+      "type": "single",
+      "options": [
+        "User Control",
+        "Fields Set",
+        "Variable Set",
+        "Fields Container",
+        "Variables Container"
+      ],
+      "correct_answers": [
+        "Variable Set"
+      ],
+      "explanation": "A Variable Set lets the same variables be reused across catalog items and record producers.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 34,
+      "question": "Which of the following are supported types of client scripts? (Select all that apply.)",
+      "type": "multi",
+      "options": [
+        "onChange",
+        "onLoad",
+        "onClick",
+        "onAction",
+        "onCellEdit",
+        "onMouseOver"
+      ],
+      "correct_answers": [
+        "onChange",
+        "onLoad",
+        "onCellEdit"
+      ],
+      "explanation": "Supported client script types include onLoad, onChange, onSubmit, and onCellEdit.",
+      "domain": "Client Scripts"
+    },
+    {
+      "id": 35,
+      "question": "What task form section shows the full history of updates and comments made on a task?",
+      "type": "single",
+      "options": [
+        "Archive",
+        "Updates List",
+        "Activity",
+        "Notes",
+        "History"
+      ],
+      "correct_answers": [
+        "Activity"
+      ],
+      "explanation": "The Activity section shows comments, work notes, and update history.",
+      "domain": "Forms"
+    },
+    {
+      "id": 36,
+      "question": "A ServiceNow instance can be hosted on cloud or on-premises.",
+      "type": "single",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct_answers": [
+        "True"
+      ],
+      "explanation": "The screenshot marks this statement as true.",
+      "domain": "Platform Architecture"
+    },
+    {
+      "id": 37,
+      "question": "If a session passes the table ACL but fails a field ACL, what happens?",
+      "type": "single",
+      "options": [
+        "The user will be granted access to the table but won't see the field which he doesn't have access to",
+        "None of the listed answers",
+        "The user is denied access to the entire table",
+        "The user is granted access to the entire table because the table ACL rule will override the field rule"
+      ],
+      "correct_answers": [
+        "The user will be granted access to the table but won't see the field which he doesn't have access to"
+      ],
+      "explanation": "Passing table access does not override restricted field ACLs.",
+      "domain": "Security"
+    },
+    {
+      "id": 38,
+      "question": "Which field type can be used to hold letters, numbers, and special characters?",
+      "type": "single",
+      "options": [
+        "Text",
+        "Text Box",
+        "Data",
+        "String"
+      ],
+      "correct_answers": [
+        "String"
+      ],
+      "explanation": "A String field can store letters, numbers, and special characters.",
+      "domain": "Field Types"
+    },
+    {
+      "id": 39,
+      "question": "What defines the conditions that determine which users can create, read, write, and retire knowledge articles?",
+      "type": "single",
+      "options": [
+        "Knowledge Roles",
+        "ACL",
+        "User Criteria",
+        "Article Permissions",
+        "KB Permissions",
+        "HR Criteria"
+      ],
+      "correct_answers": [
+        "User Criteria"
+      ],
+      "explanation": "User Criteria define access conditions for knowledge bases and articles.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 40,
+      "question": "If a table is extended but itself is not extending another table, it is called a what?",
+      "type": "single",
+      "options": [
+        "extending table",
+        "master table",
+        "base table",
+        "interface",
+        "parent table",
+        "core table"
+      ],
+      "correct_answers": [
+        "base table"
+      ],
+      "explanation": "A table that is extended by others but does not extend another table is a base table.",
+      "domain": "Tables"
+    },
+    {
+      "id": 41,
+      "question": "Which statement is correct regarding knowledge manager workflows?",
+      "type": "single",
+      "options": [
+        "One workflow should be used for all knowledge bases",
+        "The same workflow that is used for publishing should be used for retirement",
+        "There are workflows available OOTB but you can create your own",
+        "None of the listed answers is correct",
+        "Workflows can be used only for publishing article but not for retirement"
+      ],
+      "correct_answers": [
+        "There are workflows available OOTB but you can create your own"
+      ],
+      "explanation": "ServiceNow provides out-of-the-box knowledge workflows, and custom workflows can also be created.",
+      "domain": "Knowledge Management"
+    },
+    {
+      "id": 42,
+      "question": "Which application scope is used to identify applications created before application scoping?",
+      "type": "single",
+      "options": [
+        "Reporting",
+        "ITSM",
+        "Global",
+        "General",
+        "No application scope is assigned to applications that were created prior to application scoping"
+      ],
+      "correct_answers": [
+        "Global"
+      ],
+      "explanation": "Applications created before application scoping are in the Global scope.",
+      "domain": "Application Scope"
+    },
+    {
+      "id": 43,
+      "question": "Which table is used to store configuration items?",
+      "type": "single",
+      "options": [
+        "cmdb",
+        "cmdb_ci",
+        "configuration_item",
+        "sys_ci",
+        "sys_configuration_item"
+      ],
+      "correct_answers": [
+        "cmdb_ci"
+      ],
+      "explanation": "Configuration items are stored in the cmdb_ci table hierarchy.",
+      "domain": "CMDB"
+    },
+    {
+      "id": 44,
+      "question": "What is a field where you can ask natural language questions about trends and the health of your processes?",
+      "type": "single",
+      "options": [
+        "Agent Workspace",
+        "Analytics Q&A",
+        "Virtual Agent",
+        "Analytics Bot",
+        "Chatbot"
+      ],
+      "correct_answers": [
+        "Analytics Q&A"
+      ],
+      "explanation": "Analytics Q&A supports natural language questions about analytics and trends.",
+      "domain": "Analytics"
+    },
+    {
+      "id": 45,
+      "question": "What is a record producer?",
+      "type": "single",
+      "options": [
+        "Record producer is a form of automated test to allow data verification",
+        "Record producer is a scheduled job that creates records in table automatically",
+        "Record producer allows customers to fill a form that will be translated into a task-based record",
+        "Record producer allows fulfiller users to create records in the task table"
+      ],
+      "correct_answers": [
+        "Record producer allows customers to fill a form that will be translated into a task-based record"
+      ],
+      "explanation": "Record producers create records from catalog-style forms.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 46,
+      "question": "What type of platform is provided by the Now Platform?",
+      "type": "single",
+      "options": [
+        "Application Platform as-a-Service",
+        "Infrastructure as-a-Service",
+        "None",
+        "Software as-a-Service"
+      ],
+      "correct_answers": [
+        "Application Platform as-a-Service"
+      ],
+      "explanation": "The Now Platform is an application platform as a service.",
+      "domain": "Platform Overview"
+    },
+    {
+      "id": 47,
+      "question": "What should you use to run automated tests on ServiceNow?",
+      "type": "single",
+      "options": [
+        "Machine Learning Tests",
+        "Automated Test Module",
+        "Recorded Tests",
+        "Automated Test Framework",
+        "UI Tests",
+        "Robotic Tests"
+      ],
+      "correct_answers": [
+        "Automated Test Framework"
+      ],
+      "explanation": "Automated Test Framework is used to create and run automated ServiceNow tests.",
+      "domain": "Automated Test Framework"
+    },
+    {
+      "id": 48,
+      "question": "If you need to create a flexible Visual Task Board as a personal organizer, create tasks of any type, and freely add and remove cards and lanes, the board type should be Flexible.",
+      "type": "single",
+      "options": [
+        "TRUE",
+        "False"
+      ],
+      "correct_answers": [
+        "TRUE"
+      ],
+      "explanation": "A Flexible VTB lets users freely add and remove tasks and lanes.",
+      "domain": "Visual Task Boards"
+    },
+    {
+      "id": 49,
+      "question": "If you create a flow action on an incident record and need to use this record in a subsequent action, what is useful?",
+      "type": "single",
+      "options": [
+        "Field Picker",
+        "Subflow",
+        "Triggers",
+        "Data pills",
+        "Field Selector"
+      ],
+      "correct_answers": [
+        "Data pills"
+      ],
+      "explanation": "Data pills let a flow reuse data from triggers and previous actions.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 50,
+      "question": "The List Editor feature allows editing a field on multiple rows.",
+      "type": "single",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct_answers": [
+        "True"
+      ],
+      "explanation": "List editing can update values directly from list rows.",
+      "domain": "Lists"
+    },
+    {
+      "id": 51,
+      "question": "Any table in ServiceNow can be extended.",
+      "type": "single",
+      "options": [
+        "True",
+        "FALSE"
+      ],
+      "correct_answers": [
+        "FALSE"
+      ],
+      "explanation": "Not every table is extensible.",
+      "domain": "Tables"
+    },
+    {
+      "id": 52,
+      "question": "A manager wants to have a month-end snapshot, compare it against targets, trend it over time, and forecast values. What would you suggest?",
+      "type": "single",
+      "options": [
+        "Scheduled Reports, a custom snapshot table, and a Projection report",
+        "Scheduled Reports, a custom snapshot table, and a Trend report",
+        "Performance Analytics",
+        "Scheduled Reports and Excel",
+        "Key Performance Indicators"
+      ],
+      "correct_answers": [
+        "Performance Analytics"
+      ],
+      "explanation": "Performance Analytics supports snapshots, targets, trends, and forecasting.",
+      "domain": "Performance Analytics"
+    },
+    {
+      "id": 53,
+      "question": "Which of the following are advantages of Flow Designer? (Choose 4.)",
+      "type": "multi",
+      "options": [
+        "Supports legacy workflows",
+        "Less manual scripting",
+        "Enables complicated scripting",
+        "Reduces technical debt",
+        "Smooth integration with 3rd party systems",
+        "Complements the Integration Store"
+      ],
+      "correct_answers": [
+        "Less manual scripting",
+        "Reduces technical debt",
+        "Smooth integration with 3rd party systems",
+        "Complements the Integration Store"
+      ],
+      "explanation": "Flow Designer reduces manual scripting, lowers technical debt, and supports integrations.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 54,
+      "question": "When moving a homepage or dashboard between instances, what do you need to remember?",
+      "type": "single",
+      "options": [
+        "They are automatically added to the update set",
+        "Create separate update set",
+        "They can be moved using ZIP",
+        "They cannot be moved via XML",
+        "Manually add them to the update set",
+        "They cannot be moved via update set"
+      ],
+      "correct_answers": [
+        "Manually add them to the update set"
+      ],
+      "explanation": "Homepages and dashboards must be manually added to update sets.",
+      "domain": "Update Sets"
+    },
+    {
+      "id": 55,
+      "question": "What policies are applied to all data entered into the platform via form, import sets, or web services?",
+      "type": "single",
+      "options": [
+        "Data Submission Policies",
+        "Data Quality Policies",
+        "Data Integrity Policies",
+        "Data Policies",
+        "Write Policies"
+      ],
+      "correct_answers": [
+        "Data Policies"
+      ],
+      "explanation": "Data Policies enforce rules across multiple data entry channels.",
+      "domain": "Data Policies"
+    },
+    {
+      "id": 56,
+      "question": "Which flow components allow you to specify when a flow should be run?",
+      "type": "single",
+      "options": [
+        "Trigger and Condition",
+        "Condition and Table",
+        "Scope and Trigger Condition",
+        "Trigger Criteria and Clock"
+      ],
+      "correct_answers": [
+        "Trigger and Condition"
+      ],
+      "explanation": "Triggers and conditions define when a flow runs.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 57,
+      "question": "If you have the Impersonate role, what type of user are you not able to impersonate?",
+      "type": "single",
+      "options": [
+        "Extended Security Admin",
+        "Security Desk Users",
+        "Special Agents",
+        "Government Customers",
+        "Security Incident Response Users"
+      ],
+      "correct_answers": [
+        "Extended Security Admin"
+      ],
+      "explanation": "The screenshot marks Extended Security Admin as the user type that cannot be impersonated.",
+      "domain": "Impersonation"
+    },
+    {
+      "id": 58,
+      "question": "What ServiceNow resource blueprint can be used to map IT services in ServiceNow?",
+      "type": "single",
+      "options": [
+        "Configuration Management Database (CMDB)",
+        "NowLearning",
+        "ServiceNow Wiki",
+        "Service Mapping Guided Setup",
+        "Common Services Data Model (CSDM)",
+        "IT Service Management (ITSM)"
+      ],
+      "correct_answers": [
+        "Common Services Data Model (CSDM)"
+      ],
+      "explanation": "CSDM is ServiceNow's blueprint for mapping services and related data.",
+      "domain": "CSDM"
+    },
+    {
+      "id": 59,
+      "question": "What tool allows drag-and-drop links between source fields on an Import Set table and destination fields on any ServiceNow table?",
+      "type": "single",
+      "options": [
+        "Data Source Map",
+        "Mapping Assist Utility",
+        "Import Designer",
+        "Transform Designer",
+        "Transform Dashboard",
+        "Import Workspace"
+      ],
+      "correct_answers": [
+        "Mapping Assist Utility"
+      ],
+      "explanation": "Mapping Assist Utility helps map source fields to target fields in transform maps.",
+      "domain": "Transform Maps"
+    },
+    {
+      "id": 60,
+      "question": "A catalog item is being developed for purchasing a desktop computer. The requester can choose a color, RAM, keyboard, and monitor size. How should these options be added?",
+      "type": "single",
+      "options": [
+        "Add choices",
+        "Add UI options",
+        "Add variables",
+        "Add fields"
+      ],
+      "correct_answers": [
+        "Add variables"
+      ],
+      "explanation": "Catalog item options are built using variables.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 61,
+      "question": "A user criteria record includes Companies: ACME North America, Departments: HR, Groups: ACME Managers, and Match All: Yes. Which user has access?",
+      "type": "single",
+      "options": [
+        "Members of ACME Managers group, and HR department, regardless of geography",
+        "Employee of ACME North America, who are members of HR Department or ACME Managers group",
+        "Members of the ACME Manager group, who are also members of the HR Department and part of ACME North America",
+        "Users which are members of either ACME North America, or HR Department, or ACME Managers group"
+      ],
+      "correct_answers": [
+        "Members of the ACME Manager group, who are also members of the HR Department and part of ACME North America"
+      ],
+      "explanation": "Match All requires the user to satisfy all listed criteria.",
+      "domain": "User Criteria"
+    },
+    {
+      "id": 62,
+      "question": "A customer requests an inventory application. Inventory staff need inventory ticket fields assigned to the inventory support team. How should the application start?",
+      "type": "single",
+      "options": [
+        "Create inventory table as a new base Table. Then add inventory specifications fields, as needed",
+        "Create inventory table with inventory specification fields. Then create view between inventory and Task table",
+        "Create inventory table with inventory specification fields. Then create many to many relationships between inventory and Task table",
+        "Create inventory table as an extended table from the Task Table. Then add the inventory specification fields as needed."
+      ],
+      "correct_answers": [
+        "Create inventory table as an extended table from the Task Table. Then add the inventory specification fields as needed."
+      ],
+      "explanation": "Extending Task gives the new inventory table task behavior such as assignment and workflow support.",
+      "domain": "Tables"
+    },
+    {
+      "id": 63,
+      "question": "Which type of scripts run in the browser?",
+      "type": "single",
+      "options": [
+        "Flow Designer Actions",
+        "Script Includes",
+        "Business Rules",
+        "ACL Scripts",
+        "Transform Maps",
+        "UI Policies and Client Scripts"
+      ],
+      "correct_answers": [
+        "UI Policies and Client Scripts"
+      ],
+      "explanation": "UI Policies and Client Scripts run on the client side in the browser.",
+      "domain": "Client Scripts"
+    },
+    {
+      "id": 64,
+      "question": "What attributes can you manage using System Properties > Basic Configuration UI16? (Choose 5.)",
+      "type": "multi",
+      "options": [
+        "Default calendar",
+        "Browser tab title",
+        "Base Theme",
+        "Module text color",
+        "Header background color",
+        "Banner Image"
+      ],
+      "correct_answers": [
+        "Browser tab title",
+        "Base Theme",
+        "Module text color",
+        "Header background color",
+        "Banner Image"
+      ],
+      "explanation": "Basic Configuration UI16 manages branding and UI16 visual settings such as title, theme, colors, and banner image.",
+      "domain": "System Properties"
+    },
+    {
+      "id": 65,
+      "question": "Which field type allows free letters, numbers, and special characters?",
+      "type": "single",
+      "options": [
+        "Multi line text",
+        "Single line text",
+        "Open text",
+        "Text",
+        "String"
+      ],
+      "correct_answers": [
+        "String"
+      ],
+      "explanation": "A String field stores free text values.",
+      "domain": "Field Types"
+    },
+    {
+      "id": 66,
+      "question": "What is a set of conditions applied to a table list to show a subset of the data?",
+      "type": "single",
+      "options": [
+        "Mask",
+        "Divisor",
+        "Filter",
+        "Funnel",
+        "Query"
+      ],
+      "correct_answers": [
+        "Filter"
+      ],
+      "explanation": "A filter applies conditions to limit which list records are displayed.",
+      "domain": "Lists"
+    },
+    {
+      "id": 67,
+      "question": "When importing data with coalescing, which statement is true?",
+      "type": "single",
+      "options": [
+        "If a match is not found using the coalesce fields, the system does not create a Transform",
+        "If a match is found using the coalesce fields, the system creates a new record",
+        "If a match is found using the coalesce fields, the existing record is updated with the information being imported",
+        "If a match is not found using the coalesce fields, the existing record is updated with the information being imported"
+      ],
+      "correct_answers": [
+        "If a match is found using the coalesce fields, the existing record is updated with the information being imported"
+      ],
+      "explanation": "Coalescing updates an existing matching record instead of creating a duplicate.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 68,
+      "question": "When importing data, what happens to imported rows if no coalesce field is specified?",
+      "type": "single",
+      "options": [
+        "All rows are treated as new records, but errors will be flagged in import log",
+        "Duplicate rows are rejected from import",
+        "All rows are treated as new records. No existing records are updated",
+        "All rows are rejected from import, as coalesce field is required"
+      ],
+      "correct_answers": [
+        "All rows are treated as new records. No existing records are updated"
+      ],
+      "explanation": "Without a coalesce field, the transform does not match existing records, so rows insert as new records.",
+      "domain": "Import Sets"
+    },
+    {
+      "id": 69,
+      "question": "What can be used to automatically populate fields in a form?",
+      "type": "single",
+      "options": [
+        "Template",
+        "Formatters",
+        "Assignment Rules",
+        "Reference Qualifiers"
+      ],
+      "correct_answers": [
+        "Template"
+      ],
+      "explanation": "Templates can prefill form fields with predefined values.",
+      "domain": "Templates"
+    },
+    {
+      "id": 70,
+      "question": "A customer has 80 catalog items and four variables that should be mandatory on every form: Requested for, Requested by, Approving manager, and Delivery Instructions. Other variables are specific to the individual items. What feature should be used when designing the catalog item form?",
+      "type": "single",
+      "options": [
+        "Create an Order Guide, which includes all variables, then copy and hide variables as needed.",
+        "Create one Variable Set for the four variables, then add that variable set to each of the 80 catalog items",
+        "Create a Variable Set Template, then apply to all of the catalog items",
+        "Create a Record Producer that contains the four fields, then add to the record producer related list on the catalog items",
+        "Create a Flow Designer Action, with Variable Set Data Pill, then apply flow to all of the 80 catalog items"
+      ],
+      "correct_answers": [
+        "Create one Variable Set for the four variables, then add that variable set to each of the 80 catalog items"
+      ],
+      "explanation": "A Variable Set lets the shared mandatory variables be reused across all 80 catalog items.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 71,
+      "question": "What protects applications by identifying and restricting access to available files and data?",
+      "type": "single",
+      "options": [
+        "Application Configuration",
+        "Access Control Rules",
+        "Verbose Log",
+        "Application Scope"
+      ],
+      "correct_answers": [
+        "Application Scope"
+      ],
+      "explanation": "Application Scope separates and protects application files and data access.",
+      "domain": "Application Scope"
+    },
+    {
+      "id": 72,
+      "question": "A manager wants a report showing Service Requests fulfilled for Business Cards since the beginning of the year. Which table should be used?",
+      "type": "single",
+      "options": [
+        "Request [sc_req]",
+        "Requested Item [sc_req_item]",
+        "Task [task]",
+        "Catalog Item [sc_cat_item]",
+        "Catalog Task [sc_task]",
+        "Service Catalog [sc_catalog]"
+      ],
+      "correct_answers": [
+        "Requested Item [sc_req_item]"
+      ],
+      "explanation": "Requested Item records represent individual requested catalog items.",
+      "domain": "Reporting"
+    },
+    {
+      "id": 73,
+      "question": "Which feature assists with understanding the Service Portal user experience better?",
+      "type": "single",
+      "options": [
+        "Employee Centre Portal",
+        "Service Portal Usage Overview Dashboard",
+        "Performance Analytics",
+        "User Experience Analytics"
+      ],
+      "correct_answers": [
+        "User Experience Analytics"
+      ],
+      "explanation": "User Experience Analytics helps analyze how users experience portals and pages.",
+      "domain": "Service Portal"
+    },
+    {
+      "id": 74,
+      "question": "Which operation is a record type ACL that governs reports and dashboards and is enabled by default?",
+      "type": "single",
+      "options": [
+        "security_admin",
+        "report_view",
+        "pa_admin",
+        "report_access"
+      ],
+      "correct_answers": [
+        "report_view"
+      ],
+      "explanation": "The report_view operation controls access to viewing reports and dashboards.",
+      "domain": "Security"
+    },
+    {
+      "id": 75,
+      "question": "Which role can admins grant users to view configuration and execution details of only flows and subflows?",
+      "type": "single",
+      "options": [
+        "fd_read",
+        "fd_read_operations",
+        "fd_read_flows",
+        "fd_admin_designer"
+      ],
+      "correct_answers": [
+        "fd_read_flows"
+      ],
+      "explanation": "The fd_read_flows role grants read access to flow and subflow configuration and execution details.",
+      "domain": "Flow Designer"
+    },
+    {
+      "id": 76,
+      "question": "In a Service Catalog Item, what controls the display sequence of variables?",
+      "type": "single",
+      "options": [
+        "Default Value field in Catalog Item form",
+        "Sequence field in Catalog Item form",
+        "The Order field in the Variable form",
+        "Choice field in Variable form"
+      ],
+      "correct_answers": [
+        "The Order field in the Variable form"
+      ],
+      "explanation": "The Order field on each variable controls variable display order.",
+      "domain": "Service Catalog"
+    },
+    {
+      "id": 77,
+      "question": "Which chatbot on the Now Platform allows you to send notifications directly to Slack and Microsoft Teams users?",
+      "type": "single",
+      "options": [
+        "ChatGPT",
+        "Connect Chat",
+        "Now Notifications",
+        "Sidebar",
+        "Virtual Agent"
+      ],
+      "correct_answers": [
+        "Virtual Agent"
+      ],
+      "explanation": "Virtual Agent supports conversational interactions and messaging integrations.",
+      "domain": "Virtual Agent"
+    },
+    {
+      "id": 78,
+      "question": "When a flow runs an action, it generates a runtime value that stays the same for the duration of the flow. What is this called?",
+      "type": "single",
+      "options": [
+        "Data pill runtime value",
+        "Sequence runtime value",
+        "Starting runtime value",
+        "Trigger runtime value",
+        "Input runtime value"
+      ],
+      "correct_answers": [
+        "Data pill runtime value"
+      ],
+      "explanation": "A data pill runtime value is generated during flow execution and remains available for the flow run.",
+      "domain": "Flow Designer"
+    }
+  ]
+}
